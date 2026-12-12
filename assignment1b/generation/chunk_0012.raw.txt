@@ -1,0 +1,42 @@
+[
+  {
+    "instruction": "Under the BIS Basel III Framework 2011, how should the cash flow hedge reserve related to items that are not fair valued on the balance sheet be treated in the calculation of Common Equity Tier 1?",
+    "response": "Positive amounts should be deducted and negative amounts should be added back, thereby derecognising that portion of the cash flow hedge reserve for prudential purposes."
+  },
+  {
+    "instruction": "According to the BIS Basel III Framework 2011, what deduction is required for a shortfall of the stock of provisions to expected losses under the IRB approach in Common Equity Tier 1?",
+    "response": "The full amount of the shortfall must be deducted from Common Equity Tier 1 and should not be reduced by any tax effects that could be expected if provisions were to rise to the level of expected losses."
+  },
+  {
+    "instruction": "In the BIS Basel III Framework 2011, how should gains on sale related to securitisation transactions be treated in the calculation of Common Equity Tier 1?",
+    "response": "Any increase in equity capital resulting from a securitisation transaction, such as expected future margin income (FMI) that leads to a gain‑on‑sale, must be derecognised in the calculation of Common Equity Tier 1."
+  },
+  {
+    "instruction": "What does the BIS Basel III Framework 2011 require regarding cumulative unrealised gains and losses from changes in own credit risk on fair valued financial liabilities for Common Equity Tier 1?",
+    "response": "All unrealised gains and losses that have resulted from changes in the fair value of liabilities due to changes in the bank’s own credit risk must be derecognised in the calculation of Common Equity Tier 1."
+  },
+  {
+    "instruction": "How are defined benefit pension fund liabilities and assets treated in the BIS Basel III Framework 2011 for Common Equity Tier 1 calculation?",
+    "response": "Liabilities must be fully recognised (i.e., cannot be derecognised) in Common Equity Tier 1, while each defined benefit pension fund asset should be deducted net of any associated deferred tax liability; assets with unrestricted access may be offset with supervisory approval and given the risk weight they would receive if owned directly."
+  },
+  {
+    "instruction": "Under the BIS Basel III Framework 2011, what is the treatment of a bank’s investments in its own common shares for Common Equity Tier 1?",
+    "response": "All investments in the bank’s own common shares, whether held directly or indirectly, are deducted (unless already derecognised under the relevant accounting standards), and any own stock the bank could be contractually obliged to purchase is also deducted."
+  },
+  {
+    "instruction": "According to the BIS Basel III Framework 2011, when can gross long positions in own shares be netted against short positions in the same underlying exposure?",
+    "response": "Gross long positions may be deducted net of short positions only if the short positions involve no counterparty risk; otherwise, short positions are subject to the relevant counterparty credit risk charge."
+  },
+  {
+    "instruction": "What does the BIS Basel III Framework 2011 specify about the deduction of investments in a bank’s own Additional Tier 1 and Tier 2 capital?",
+    "response": "Banks must deduct investments in their own Additional Tier 1 in the calculation of Additional Tier 1 capital and must deduct investments in their own Tier 2 in the calculation of Tier 2 capital."
+  },
+  {
+    "instruction": "How does the BIS Basel III Framework 2011 address reciprocal cross holdings of capital in other banking, financial, or insurance entities?",
+    "response": "Reciprocal cross holdings designed to artificially inflate capital are deducted in full, applying a “corresponding deduction approach” so the deduction matches the component of capital for which the investment would qualify if issued by the bank itself."
+  },
+  {
+    "instruction": "In the BIS Basel III Framework 2011, what is the rationale for derecognising the cash flow hedge reserve element that relates to non‑fair‑valued items?",
+    "response": "It removes the element that gives rise to artificial volatility in common equity, as the reserve only reflects the fair value of the derivative but not the changes in fair value of the hedged future cash flow."
+  }
+]

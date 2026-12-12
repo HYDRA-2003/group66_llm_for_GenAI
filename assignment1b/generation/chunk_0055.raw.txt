@@ -1,0 +1,42 @@
+[
+  {
+    "instruction": "Under FATF Recommendation 10, what must a financial institution do if it suspects that a transaction relates to money laundering or terrorist financing during the establishment of a customer relationship?",
+    "response": "It should normally seek to identify and verify the identity of the customer and the beneficial owner, whether permanent or occasional, irrespective of any exemption or designated threshold, and make a suspicious transaction report (STR) to the financial intelligence unit (FIU) in accordance with Recommendation 20."
+  },
+  {
+    "instruction": "According to FATF Recommendation 21, what are financial institutions and their staff prohibited from doing regarding a suspicious transaction report?",
+    "response": "Recommendation 21 prohibits financial institutions, their directors, officers and employees from disclosing the fact that an STR or related information is being reported to the FIU."
+  },
+  {
+    "instruction": "What guidance does the FATF interpretive note give to a financial institution that reasonably believes that performing CDD will tip‑off a customer?",
+    "response": "If the institution reasonably believes that performing the CDD process will tip‑off the customer or potential customer, it may choose not to pursue that process and should file an STR."
+  },
+  {
+    "instruction": "Under FATF Recommendation 10, what verification is required for a person acting on behalf of a customer?",
+    "response": "Financial institutions should verify that any person purporting to act on behalf of the customer is authorised and should identify and verify the identity of that person."
+  },
+  {
+    "instruction": "When conducting CDD on a legal person or arrangement, what identification data must a financial institution obtain according to the FATF interpretive note?",
+    "response": "The institution must identify and verify the customer’s name, legal form and proof of existence (e.g., certificate of incorporation), the powers that regulate and bind the legal person (e.g., memorandum and articles of association), the names of senior management or trustees, and the address of the registered office and principal place of business."
+  },
+  {
+    "instruction": "What are the two purposes of the identification and verification requirements for customers and beneficial owners under FATF Recommendation 10?",
+    "response": "The purposes are first, to prevent unlawful use of legal persons and arrangements by gaining sufficient understanding to assess money‑laundering and terrorist‑financing risks, and second, to take appropriate steps to mitigate those risks."
+  },
+  {
+    "instruction": "According to the FATF interpretive note, what information should be used to verify the identity of beneficial owners of a legal person?",
+    "response": "Financial institutions should obtain the identity of the natural persons who ultimately have a controlling ownership interest in the legal person, if any, and take reasonable measures to verify their identity."
+  },
+  {
+    "instruction": "What does the FATF define as “identification data” in the context of CDD for legal persons and arrangements?",
+    "response": "Identification data refers to reliable, independent source documents, data or information used to identify and verify the identity of the customer and its beneficial owners."
+  },
+  {
+    "instruction": "In the FATF interpretive note, how are trusts treated when they are customers of a financial institution?",
+    "response": "When a trust is the customer, the normal CDD requirements for natural or legal persons apply, plus additional requirements regarding the trust and its beneficial owners as defined, with the trustee establishing the business relationship on behalf of the beneficiaries."
+  },
+  {
+    "instruction": "What does the FATF interpretive note say about the risk of tipping‑off when a financial institution is performing CDD?",
+    "response": "The note states that a risk exists that customers could be unintentionally tipped off when the institution is seeking to perform its CDD obligations, and that such awareness could compromise future investigations into suspected money‑laundering or terrorist‑financing operations."
+  }
+]

@@ -1,0 +1,42 @@
+[
+  {
+    "instruction": "Under the SEBI Insider Trading Regulations 2015, what is the permissible range for the upper price limit for a buy trade in a trading plan?",
+    "response": "The upper price limit for a buy trade shall be between the closing price on the day before submission of the trading plan and up to twenty per cent higher than such closing price."
+  },
+  {
+    "instruction": "Under the SEBI Insider Trading Regulations 2015, what is the permissible range for the lower price limit for a sell trade in a trading plan?",
+    "response": "The lower price limit for a sell trade shall be between the closing price on the day before submission of the trading plan and up to twenty per cent lower than such closing price."
+  },
+  {
+    "instruction": "According to the SEBI Insider Trading Regulations 2015, is the price limit parameter mandatory in a trading plan?",
+    "response": "No, the parameter in sub‑clause (iv) – the price limit – shall be optional."
+  },
+  {
+    "instruction": "Under the SEBI Insider Trading Regulations 2015, how must the price limit be expressed when included in a trading plan?",
+    "response": "The price limit shall be rounded off to the nearest numeral."
+  },
+  {
+    "instruction": "Under the SEBI Insider Trading Regulations 2015, can an insider adjust the number of securities or price limit after a corporate action such as a bonus issue or stock split?",
+    "response": "Yes, the insider may make adjustments, with the approval of the compliance officer, in the number of securities and price limit in the event of corporate actions related to bonus issue and stock split."
+  },
+  {
+    "instruction": "According to the SEBI Insider Trading Regulations 2015, does a pre‑clearance of trades apply when a trade is executed under an approved trading plan?",
+    "response": "No, pre‑clearance of trades shall not be required for a trade executed as per an approved trading plan."
+  },
+  {
+    "instruction": "Under the SEBI Insider Trading Regulations 2015, are trading window norms applicable to trades carried out in accordance with an approved trading plan?",
+    "response": "Trading window norms shall not be applicable for trades carried out in accordance with an approved trading plan."
+  },
+  {
+    "instruction": "According to the SEBI Insider Trading Regulations 2015, can an insider deviate from an approved trading plan after it has become irrevocable?",
+    "response": "The insider may deviate only due to permanent incapacity, bankruptcy, or operation of law; otherwise the plan is irrevocable and must be implemented without deviation."
+  },
+  {
+    "instruction": "Under the SEBI Insider Trading Regulations 2015, what condition must be satisfied before the implementation of a trading plan can commence?",
+    "response": "Implementation shall not be commenced if any unpublished price sensitive information in possession of the insider at the time of formulation of the plan has not become generally available at the time of commencement."
+  },
+  {
+    "instruction": "According to the SEBI Insider Trading Regulations 2015, what responsibilities does the compliance officer have regarding a trading plan?",
+    "response": "The compliance officer shall review the trading plan to assess potential regulatory violations, may seek express undertakings, approve the plan, and monitor its implementation."
+  }
+]

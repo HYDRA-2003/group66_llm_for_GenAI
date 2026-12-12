@@ -1,0 +1,42 @@
+[
+  {
+    "instruction": "Under the SEBI Insider Trading Regulations 2015, how is a “connected person” defined with respect to possession of unpublished price sensitive information?",
+    "response": "A “connected person” is one who has a connection with the company that is expected to put him in possession of unpublished price sensitive information; relatives and other categories specified are presumed to be connected persons, but this presumption is a rebuttable legal fiction."
+  },
+  {
+    "instruction": "According to the SEBI Insider Trading Regulations 2015, what does the term “immediate relative” mean after the Third Amendment Regulations effective December 06, 2024?",
+    "response": "“Immediate relative” means a spouse of a person, and includes the parent, sibling, and child of such person or of the spouse, any of whom is either financially dependent on the person or consults the person in taking decisions relating to trading in securities."
+  },
+  {
+    "instruction": "What is the definition of “generally available information” in the SEBI Insider Trading Regulations 2015?",
+    "response": "“Generally available information” means information that is accessible to the public on a non‑discriminatory basis and shall not include unverified event or information reported in print or electronic media; information published on the website of a stock exchange would ordinarily be considered generally available."
+  },
+  {
+    "instruction": "How does the SEBI Insider Trading Regulations 2015 define an “insider”?",
+    "response": "An “insider” means any person who is: i) a connected person; or ii) in possession of or having access to unpublished price sensitive information."
+  },
+  {
+    "instruction": "According to the SEBI Insider Trading Regulations 2015, are immediate relatives of a connected person automatically considered connected persons?",
+    "response": "The prior text noted that immediate relatives of a “connected person” become connected persons for purposes of the regulations, but this was omitted by the Third Amendment Regulations effective December 06, 2024, so the automatic inclusion no longer applies."
+  },
+  {
+    "instruction": "What amendment date is associated with the substitution of the word “immediate” in the SEBI Insider Trading Regulations 2015?",
+    "response": "The word “immediate” was omitted by the Securities and Exchange Board of India (Prohibition of Insider Trading) (Third Amendment) Regulations, 2024, effective December 06, 2024."
+  },
+  {
+    "instruction": "Under the SEBI Insider Trading Regulations 2015, does the definition of “generally available information” include unverified events reported in the media?",
+    "response": "No, the definition expressly states that “generally available information” shall not include unverified event or information reported in print or electronic media."
+  },
+  {
+    "instruction": "What is the intended purpose of defining “generally available information” in the SEBI Insider Trading Regulations 2015?",
+    "response": "It is intended to define what constitutes generally available information so that it is easier to crystallize and appreciate what constitutes unpublished price sensitive information."
+  },
+  {
+    "instruction": "According to the SEBI Insider Trading Regulations 2015, can a person who merely has regular touch with a company and its officers be deemed a connected person?",
+    "response": "Yes, the definition is intended to bring within its ambit persons who may seemingly not occupy any position in a company but are in regular touch with the company and its officers and are involved in the know of the company’s operations, thereby potentially accessing unpublished price sensitive information."
+  },
+  {
+    "instruction": "What does the SEBI Insider Trading Regulations 2015 state about the onus of proving possession of unpublished price sensitive information in insider trading cases?",
+    "response": "The onus of showing that a certain person was in possession of or had access to unpublished price sensitive information at the time of trading is on the person leveling the charge, after which the accused may demonstrate that he was not in such possession or that his trading was covered by exonerating circumstances."
+  }
+]

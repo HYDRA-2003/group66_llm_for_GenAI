@@ -1,0 +1,42 @@
+[
+  {
+    "instruction": "Under the RBI Commercial Banks - Governance Amendment Directions, 2026, what actions are card‑issuers prohibited from taking that would humiliate or intrude upon the privacy of credit cardholders’ family members, referees and friends?",
+    "response": "Card‑issuers must not publicly humiliate or intrude upon the privacy of credit cardholders’ family members, referees and friends, including making threatening and anonymous calls or making false and misleading representations."
+  },
+  {
+    "instruction": "According to the RBI guidelines, what limitation is placed on the disclosure of customer information to DSAs, DMAs or recovery agents?",
+    "response": "Disclosure of customers’ information to DSAs/DMAs/recovery agents shall be limited to the extent that enables them to discharge their duties, and personal information not required for recovery purposes shall not be released by the card‑issuer."
+  },
+  {
+    "instruction": "What responsibilities do card‑issuers have regarding the conduct of DSAs, DMAs or recovery agents during marketing of credit card products?",
+    "response": "The card‑issuer shall ensure that DSAs/DMAs/recovery agents do not transfer or misuse any customer information during marketing of credit card products."
+  },
+  {
+    "instruction": "Under the RBI Directions, what must card‑issuers ensure when outsourcing credit card related operations to service providers?",
+    "response": "Card‑issuers must ensure that outsourcing does not compromise customer service quality or the issuer’s ability to manage credit, liquidity and operational risks, and must choose providers that guarantee confidentiality of customer records, respect privacy, and adhere to fair debt‑collection practices."
+  },
+  {
+    "instruction": "What system must card‑issuers implement to monitor agent compliance with customer handling standards?",
+    "response": "Card‑issuers shall have a system of random checks and mystery shopping to verify that agents are properly briefed and trained on soliciting customers, calling hours, privacy of information, and correct conveyance of terms and conditions."
+  },
+  {
+    "instruction": "What actions must a card‑issuer take when repetitive complaints of mis‑selling are received against an employee or agent?",
+    "response": "Repetitive complaints shall be taken on record and appropriate action, including blacklisting of the employee/agent, must be initiated by the card‑issuer."
+  },
+  {
+    "instruction": "Under Chapter III of the RBI Directions, what types of accounts are eligible for debit card issuance?",
+    "response": "Debit cards shall only be issued to customers having Savings Bank or Current Accounts."
+  },
+  {
+    "instruction": "According to the RBI Directions, can a bank link a debit card to an overdraft facility on a Pradhan Mantri Jan Dhan Yojana account or a Kisan Credit Card account?",
+    "response": "Yes, the bank may link the overdraft facility provided with a Pradhan Mantri Jan Dhan Yojana account or a Kisan Credit Card account to a debit card."
+  },
+  {
+    "instruction": "What is the frequency required for banks to review their debit card operations, and what key aspect must the review include?",
+    "response": "Banks shall undertake a review of their debit card operations on a half‑yearly basis, including card usage analysis such as cards not used for long durations and the inherent risks."
+  },
+  {
+    "instruction": "Under Chapter V, is prior RBI approval required for issuing co‑branded debit, prepaid, or credit cards?",
+    "response": "Prior approval of the Reserve Bank is not necessary for the issuance of co‑branded debit cards, co‑branded prepaid cards and co‑branded credit cards, subject to the conditions stipulated in the chapter."
+  }
+]

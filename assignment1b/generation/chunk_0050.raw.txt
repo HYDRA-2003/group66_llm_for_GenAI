@@ -1,0 +1,42 @@
+[
+  {
+    "instruction": "Under the RBI Credit Debit Cards 2025 guidelines, how is a refund processed when it occurs within the same billing cycle before the bill is generated?",
+    "response": "If a refund is received before the bill is generated, as in the example where a purchase on October 15, 2023 was refunded on October 19, 2023, the refund amount shall be adjusted with other debits prior to calculation of the Total Amount Due."
+  },
+  {
+    "instruction": "According to the RBI Credit Debit Cards 2025, what happens to a refund received after the bill is generated but before the cardholder makes payment?",
+    "response": "When a refund is received after bill generation but before payment, the refund amount is adjusted towards the Total Amount Due, and the cardholder pays only the remaining outstanding amount (Remaining outstanding = TAD – Refund amount), as illustrated by the refund on November 04, 2023 for a purchase on October 29, 2023."
+  },
+  {
+    "instruction": "What is required from a cardholder for adjusting a refund after the dues have already been paid, per the RBI Credit Debit Cards 2025?",
+    "response": "The card‑issuer must obtain explicit consent from the cardholder to adjust the refund; if consent is given, the refund is adjusted, otherwise the refund is credited to the cardholder’s bank account in line with paragraph 31."
+  },
+  {
+    "instruction": "If a cardholder does not respond to a request for refund adjustment after payment of dues, how must the refund be handled under the RBI Credit Debit Cards 2025?",
+    "response": "If the cardholder does not provide consent or no response is received, the refund amount will be credited to the cardholder’s bank account as per paragraph 31, irrespective of the cut‑off defined under that paragraph."
+  },
+  {
+    "instruction": "What does the RBI Credit Debit Cards 2025 state about the timeframe for payment of dues and refund adjustment for business credit cards?",
+    "response": "For business credit cards where liability rests fully with the corporate or business entity, the timeframe for payment of dues and adjustment of refunds may be as agreed between the card‑issuer and the principal account holder."
+  },
+  {
+    "instruction": "Under the RBI Credit Debit Cards 2025, what is prohibited regarding unsolicited credit facilities and what penalty may apply?",
+    "response": "Unsolicited loans or other credit facilities shall not be offered without explicit consent; if offered without written/explicit consent and the cardholder objects, the card‑issuer must withdraw the facility and may be liable to pay a penalty as deemed appropriate by the RBI Ombudsman."
+  },
+  {
+    "instruction": "According to the RBI Credit Debit Cards 2025, what must a card‑issuer do before unilaterally upgrading a credit card or enhancing the credit limit?",
+    "response": "The card‑issuer must obtain explicit consent of the cardholder whenever there is any change in terms and conditions, including upgrades or credit limit enhancements."
+  },
+  {
+    "instruction": "What notification requirement does the RBI Credit Debit Cards 2025 impose when a card‑issuer reports a cardholder’s credit history to a Credit Information Company?",
+    "response": "The card‑issuer shall explicitly bring to the notice of the customer that such information is being provided in terms of the Credit Information Companies (Regulation) Act, 2005."
+  },
+  {
+    "instruction": "How soon must a card‑issuer update a Credit Information Company after a cardholder settles dues that were previously reported as default, per the RBI Credit Debit Cards 2025?",
+    "response": "The card‑issuer shall update the status with the CIC within 30 days from the date of settlement."
+  },
+  {
+    "instruction": "What information must recovery agents provide in their communications to cardholders under the RBI Credit Debit Cards 2025 Fair Practices Code?",
+    "response": "All communications issued by recovery agents must contain the name, email‑id, telephone number and address of the concerned senior officer of the card‑issuer, and the card‑issuer must provide the name and contact details of the recovery agent to the cardholder immediately upon assignment."
+  }
+]

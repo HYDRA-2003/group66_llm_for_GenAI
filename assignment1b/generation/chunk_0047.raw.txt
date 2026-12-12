@@ -1,0 +1,42 @@
+[
+  {
+    "instruction": "Under the SEBI LODR Regulations 2015, how is the term “quarterly/quarter” interpreted for a listed entity that has listed its specified securities on the SME Exchange?",
+    "response": "For a listed entity with securities on the SME Exchange, “quarterly/quarter” shall be read as “half yearly/half year”, and the requirement to submit ‘year-to-date’ financial results does not apply."
+  },
+  {
+    "instruction": "According to the SEBI LODR Regulations 2015, what audit review must the statutory auditor perform for a listed entity’s consolidated accounts?",
+    "response": "The statutory auditor shall undertake a limited review of the audit of all entities whose accounts are to be consolidated with the listed entity as per AS 21, in accordance with guidelines issued by the Board."
+  },
+  {
+    "instruction": "What are the submission deadlines for the annual report copy and any revised copy under the SEBI LODR Regulations 2015?",
+    "response": "The listed entity shall submit a copy of the annual report sent to shareholders along with the AGM notice on or before the commencement of dispatch to shareholders; any revised copy due to changes must be sent not later than 48 hours after the AGM."
+  },
+  {
+    "instruction": "Under the SEBI LODR Regulations 2015, list the components that must be included in the annual report of a listed entity.",
+    "response": "The annual report must contain: (a) audited financial statements and, if applicable, the Statement on Impact of Audit Qualifications; (b) consolidated financial statements audited by statutory auditors; (c) cash flow statement presented only under the indirect method as prescribed in AS‑3 or Ind AS‑7; (d) directors report; (e) management discussion and analysis report."
+  },
+  {
+    "instruction": "What specific reporting requirement applies to the top one thousand listed entities based on market capitalization under the SEBI LODR Regulations 2015?",
+    "response": "The top one thousand listed entities must prepare a Business Responsibility and Sustainability Report on ESG disclosures in the format specified by the Board, and obtain assessment or assurance of the specified parameters as may be prescribed."
+  },
+  {
+    "instruction": "According to the SEBI LODR Regulations 2015, are entities listed on the SME Exchange required to prepare the Business Responsibility and Sustainability Report?",
+    "response": "Entities listed on the SME Exchange may voluntarily disclose the Business Responsibility and Sustainability Report; it is not mandatory for them."
+  },
+  {
+    "instruction": "When did the amendment that substituted the requirement for submitting the annual report within twenty‑one working days of AGM approval take effect, according to the SEBI LODR Regulations 2015?",
+    "response": "The substitution took effect for annual reports filed for the year ended March 31, 2019 and thereafter, as per the amendment w.e.f. 1.4.2019."
+  },
+  {
+    "instruction": "What change regarding the phrase “not later than the day of” was made by the SEBI Third Amendment Regulations 2024 in the SEBI LODR Regulations 2015?",
+    "response": "The phrase “not later than the day of” was substituted by the SEBI Listing Obligations and Disclosure Requirements (Third Amendment) Regulations, 2024, w.e.f. 13.12.2024."
+  },
+  {
+    "instruction": "Under the SEBI LODR Regulations 2015, what method must be used for presenting the cash flow statement in the annual report?",
+    "response": "The cash flow statement must be presented only under the indirect method as prescribed in Accounting Standard‑3 or Indian Accounting Standard 7, as applicable."
+  },
+  {
+    "instruction": "What is the effect of the SEBI Listing Obligations and Disclosure Requirements (Amendment) Regulations, 2016 on the terms ‘Form A’ and ‘Form B’ in the SEBI LODR Regulations 2015?",
+    "response": "The terms ‘Form A (for audit report with unmodified opinion)’ and ‘Form B (for audit report with modified opinion)’ were substituted by the SEBI Listing Obligations and Disclosure Requirements (Amendment) Regulations, 2016, w.e.f. 01.04.2016."
+  }
+]

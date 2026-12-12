@@ -1,0 +1,42 @@
+[
+  {
+    "instruction": "Under the SEBI Insider Trading Regulations 2015, what must the board of directors of every listed company publish on its official website regarding unpublished price sensitive information?",
+    "response": "The board must formulate and publish a code of practices and procedures for fair disclosure of unpublished price sensitive information, adhering to each principle in Schedule A, without diluting the regulations."
+  },
+  {
+    "instruction": "According to the SEBI Insider Trading Regulations 2015, to whom must a listed company promptly intimate any code of practices for fair disclosure and its amendments?",
+    "response": "The company must promptly intimate the stock exchanges where its securities are listed."
+  },
+  {
+    "instruction": "Under the SEBI Insider Trading Regulations 2015, who is responsible for formulating a code of conduct to regulate trading by designated persons and their immediate relatives in a listed company?",
+    "response": "The board of directors, together with the chief executive officer or managing director, must formulate the code of conduct with board approval."
+  },
+  {
+    "instruction": "What minimum standards must a listed company's code of conduct adopt according to the SEBI Insider Trading Regulations 2015?",
+    "response": "It must adopt the minimum standards set out in Schedule B for listed companies."
+  },
+  {
+    "instruction": "Under the SEBI Insider Trading Regulations 2015, what additional schedule applies to an intermediary's code of conduct for trading in other securities?",
+    "response": "The code must adopt the minimum standards set out in Schedule C for trading in other securities."
+  },
+  {
+    "instruction": "According to the SEBI Insider Trading Regulations 2015, what entities are classified as fiduciaries and required to formulate a code of conduct?",
+    "response": "Professional firms such as auditors, accountancy firms, law firms, analysts, insolvency professional entities, consultants, banks, and others assisting listed companies are classified as fiduciaries."
+  },
+  {
+    "instruction": "Under the SEBI Insider Trading Regulations 2015, what must the board of directors or head(s) of a fiduciary formulate regarding unpublished price sensitive information?",
+    "response": "They must formulate a code of conduct to regulate, monitor and report trading by their designated persons and immediate relatives, adopting the minimum standards in Schedule C."
+  },
+  {
+    "instruction": "What is the purpose of the code of practices and procedures required by the SEBI Insider Trading Regulations 2015 for listed companies?",
+    "response": "The purpose is to provide a stated framework and policy for fair disclosure of events that could impact price discovery, ensuring equality of access to information and transparency."
+  },
+  {
+    "instruction": "Under the SEBI Insider Trading Regulations 2015, does the code of conduct for listed companies need to be diluted in any manner?",
+    "response": "No, the code of conduct must be formulated without diluting the provisions of the regulations."
+  },
+  {
+    "instruction": "According to the SEBI Insider Trading Regulations 2015, from which date did the amendments substituting terms like “market intermediary” and “employees and other connected persons” become effective?",
+    "response": "The amendments became effective w.e.f. April 01, 2019."
+  }
+]

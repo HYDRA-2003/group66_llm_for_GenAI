@@ -1,0 +1,42 @@
+[
+  {
+    "instruction": "Under the SEBI LODR Regulations 2015, what is the maximum time allowed for the board of directors to analyze a promoter's reclassification request and place it before shareholders?",
+    "response": "The board of directors must analyze the request in the immediately next board meeting or within three months from the date of receipt of the request, whichever is earlier, and then place it before the shareholders in a general meeting."
+  },
+  {
+    "instruction": "According to the SEBI LODR Regulations 2015, what is the required time gap between the board meeting and the shareholders’ meeting for a promoter reclassification request?",
+    "response": "There shall be a time gap of at least one month but not exceeding three months between the dates of the board meeting and the shareholders’ meeting."
+  },
+  {
+    "instruction": "Under the SEBI LODR Regulations 2015, what voting condition must be met for the approval of a promoter’s reclassification request in the general meeting?",
+    "response": "The request must be approved by an ordinary resolution in which the promoter(s) seeking reclassification and the persons related to him/her/it have not voted to approve such reclassification request."
+  },
+  {
+    "instruction": "When does the SEBI LODR Regulations 2015 exempt the voting condition for promoter reclassification approval?",
+    "response": "The exemption applies if (a) the promoter(s) seeking reclassification and persons related to them together do not hold more than one percent of the total voting rights in the listed entity, or (b) the reclassification is pursuant to a divorce."
+  },
+  {
+    "instruction": "What are the conditions listed in clause (b) of sub‑regulation 3 that the promoter(s) seeking re‑classification and related persons must not satisfy under the SEBI LODR Regulations 2015?",
+    "response": "They must not (i) together hold more than ten percent of the total voting rights, (ii) exercise control over the affairs of the listed entity, (iii) have any special rights through formal or informal arrangements, (iv) be represented on the board of directors, (v) act as key managerial personnel, (vi) be a ‘wilful defaulter’ as per RBI Guidelines, or (vii) be a fugitive economic offender."
+  },
+  {
+    "instruction": "According to the SEBI LODR Regulations 2015, what compliance requirements must the listed entity satisfy before a promoter reclassification request can be placed before shareholders?",
+    "response": "The listed entity must be compliant with the minimum public shareholding requirement under regulation 38, must not have trading in its shares suspended by the stock exchanges, and must not have any outstanding dues to the Board, the stock exchanges or the depositories."
+  },
+  {
+    "instruction": "Under the SEBI LODR Regulations 2015, within how many days must the listed entity submit an application for no‑objection to the recognized stock exchange after the board’s consideration of a reclassification request?",
+    "response": "The listed entity shall submit the application within five days of consideration of the request by the board of directors."
+  },
+  {
+    "instruction": "What is the time limit for a recognized stock exchange to decide on a reclassification application under the SEBI LODR Regulations 2015?",
+    "response": "The recognized stock exchange shall decide on the application within a period of thirty days, excluding any time taken by the listed entity to respond to queries, from the date of receipt of the application."
+  },
+  {
+    "instruction": "After receiving a no‑objection letter from the recognized stock exchange, within what period must the listed entity place the reclassification request before shareholders under the SEBI LODR Regulations 2015?",
+    "response": "The listed entity shall place the request before shareholders in a general meeting for approval within sixty days of receipt of the no‑objection letter."
+  },
+  {
+    "instruction": "Post‑reclassification as public, what conditions must a promoter continue to comply with for at least three years under the SEBI LODR Regulations 2015?",
+    "response": "The promoter must comply with conditions (iv) and (v) of clause (b) of sub‑regulation 3 for a period of not less than three years from the date of re‑classification; failure results in automatic reclassification as promoter or persons belonging to the promoter group."
+  }
+]

@@ -1,0 +1,42 @@
+[
+  {
+    "instruction": "Under the RBI KYC Commercial Banks 2025 Directions, what is the required mode of payment for demand drafts, pay orders, banker’s cheques, or travellers’ cheques of value ₹50,000 and above?",
+    "response": "The payment must be effected by debit to the customer’s account or against cheques, and not against cash payment."
+  },
+  {
+    "instruction": "According to the RBI KYC Commercial Banks 2025 Directions, from which date must the name of the purchaser be incorporated on the face of demand drafts, pay orders, and banker’s cheques?",
+    "response": "The requirement applies to instruments issued on or after September 15, 2018."
+  },
+  {
+    "instruction": "Under the RBI KYC Commercial Banks 2025 Directions, what must banks obtain and verify from customers for transactions as per Income Tax Rule 114B, and what form is required for persons without PAN?",
+    "response": "Banks must obtain and verify the PAN or equivalent e‑document of customers, and must obtain Form 60 from persons who do not have PAN or equivalent e‑document."
+  },
+  {
+    "instruction": "In the RBI KYC Commercial Banks 2025 Directions, what verification is required for walk‑in customers purchasing third‑party products above ₹50,000?",
+    "response": "The identity and address of the walk‑in customer must be verified for transactions above ₹50,000 as required under clause (5) of paragraph 21 of these Directions."
+  },
+  {
+    "instruction": "According to the RBI KYC Commercial Banks 2025 Directions, what records must be maintained for the sale of third‑party products?",
+    "response": "Transaction details of the sale of third‑party products and related records must be maintained as prescribed in paragraph 50 of Chapter VII."
+  },
+  {
+    "instruction": "Under the RBI KYC Commercial Banks 2025 Directions, what are the two conditions that must be satisfied for transactions involving third‑party products of ₹50,000 and above?",
+    "response": "Transactions must be (i) debit to customers’ account or against cheques, and (ii) obtained and verified PAN of both account‑based and walk‑in customers."
+  },
+  {
+    "instruction": "What does the RBI KYC Commercial Banks 2025 Directions state about the applicability of the conditions in point (4) to the bank’s own products and credit‑card dues of ₹50,000 and above?",
+    "response": "The instruction at (4) also applies to the sale of the bank’s own products, payment of credit‑card dues, and sale/reloading of prepaid or travel cards for ₹50,000 and above."
+  },
+  {
+    "instruction": "According to the RBI KYC Commercial Banks 2025 Directions, what monitoring responsibilities does a bank have for the ‘at‑par’ cheque facility offered to co‑operative banks?",
+    "response": "The bank must monitor the facility and review arrangements to assess credit and reputational risks, and retain the right to verify the records of the cooperative banks for KYC and AML compliance."
+  },
+  {
+    "instruction": "What screening mechanism must a bank implement as per the RBI KYC Commercial Banks 2025 Directions when hiring employees?",
+    "response": "The bank must put in place an adequate screening mechanism, including a Know Your Employee/Staff policy, as an integral part of its personnel recruitment/hiring process."
+  },
+  {
+    "instruction": "Under the RBI KYC Commercial Banks 2025 Directions, what is the effect of the repeal of earlier KYC directions on actions already taken under those repealed directions?",
+    "response": "Any action taken, approvals granted, or penalties incurred under the repealed directions continue to be governed by the provisions of those directions as if they had not been repealed."
+  }
+]

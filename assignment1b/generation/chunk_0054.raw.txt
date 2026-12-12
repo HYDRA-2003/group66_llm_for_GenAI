@@ -1,0 +1,42 @@
+[
+  {
+    "instruction": "Under the BIS Basel III Framework 2011, what must a bank do when it determines that the inherent risk of an unrated exposure is significantly higher than the risk weight assigned to it?",
+    "response": "The bank should consider the higher degree of credit risk in the evaluation of its overall capital adequacy."
+  },
+  {
+    "instruction": "According to the BIS Basel III Framework 2011, what four areas should a sophisticated bank's credit review assessment of capital adequacy cover at a minimum?",
+    "response": "It should cover risk rating systems, portfolio analysis/aggregation, securitisation/complex credit derivatives, and large exposures and risk concentrations."
+  },
+  {
+    "instruction": "What are the six eligibility criteria that an external credit assessment institution (ECAI) must satisfy under paragraph 91 of the BIS Basel III Framework 2011?",
+    "response": "The criteria are Objectivity, Independence, International access/Transparency, Disclosure, Resources, and Credibility."
+  },
+  {
+    "instruction": "Under the BIS Basel III Framework 2011, what specific information must an ECAI disclose according to the Disclosure criterion?",
+    "response": "It must disclose its code of conduct, the general nature of its compensation arrangements with assessed entities, its assessment methodologies (including definition of default, time horizon, and meaning of each rating), the actual default rates experienced in each assessment category, and the transitions of the assessments, such as the likelihood of AA ratings becoming A over time."
+  },
+  {
+    "instruction": "In the BIS Basel III Framework 2011, what operational requirement does paragraph 565(b) impose on external credit assessments used in the standardised and IRB approaches of the securitisation framework?",
+    "response": "The external credit assessments must be from an eligible ECAI recognised by the bank’s national supervisor, and the assessments, procedures, methodologies, assumptions, and key elements must be publicly available on a non‑selective basis and free of charge, including the rating, transition matrix, loss and cash‑flow analysis, and sensitivity of ratings to assumption changes."
+  },
+  {
+    "instruction": "According to the BIS Basel III Framework 2011, which entities’ credit protection will be recognised under the Credit Risk Mitigation Standardised Approach?",
+    "response": "Credit protection from sovereign entities, PSEs, banks, securities firms with a lower risk weight than the counterparty, and other externally rated entities (except when protecting a securitisation exposure) will be recognised."
+  },
+  {
+    "instruction": "Under the BIS Basel III Framework 2011, what rating thresholds apply to other entities providing credit protection to a securitisation exposure?",
+    "response": "Only entities that were externally rated BBB‑ or better, and that were externally rated A‑ or better at the time the credit protection was provided, are eligible."
+  },
+  {
+    "instruction": "What additional eligibility does the Foundation IRB approach provide for guarantors under the BIS Basel III Framework 2011?",
+    "response": "Companies that are internally rated may also be recognised as eligible guarantors, provided the requirements in paragraphs 189 to 194 are met."
+  },
+  {
+    "instruction": "What does paragraph 94 of the BIS Basel III Framework 2011 require of banks regarding the use of chosen ECAIs?",
+    "response": "Banks must use the chosen ECAIs and their ratings consistently for each type of claim for both risk weighting and risk management purposes, and they may not “cherry‑pick” assessments from different ECAIs or arbitrarily change the use of ECAIs."
+  },
+  {
+    "instruction": "According to paragraph 108 of the BIS Basel III Framework 2011, what type of ratings should banks generally use?",
+    "response": "As a general rule, banks should use solicited ratings from eligible ECAIs."
+  }
+]

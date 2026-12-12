@@ -1,0 +1,42 @@
+[
+  {
+    "instruction": "Under FATF Recommendation 10, what cascading measures must be applied when identifying beneficial owners and when is each measure used?",
+    "response": "Measures (i.i) to (i.iii) are cascading, not alternative; each is used where the previous measure has been applied and has not identified a beneficial owner."
+  },
+  {
+    "instruction": "According to FATF Recommendation 10, how is a controlling ownership interest defined in terms of percentage threshold?",
+    "response": "A controlling ownership interest may be based on a threshold, e.g., any person owning more than a certain percentage of the company (e.g., 25%)."
+  },
+  {
+    "instruction": "Under FATF Recommendation 10, what identification information must be obtained for the senior managing official when no natural person is identified as a beneficial owner?",
+    "response": "Financial institutions should identify and take reasonable measures to verify the identity of the relevant natural person who holds the position of senior managing official."
+  },
+  {
+    "instruction": "In FATF Recommendation 10, what persons must be identified for trusts as part of customer due diligence?",
+    "response": "For trusts, the identity of the settlor, the trustee(s), the protector (if any), the beneficiaries or class of beneficiaries, and any other natural person exercising ultimate effective control over the trust must be identified."
+  },
+  {
+    "instruction": "According to FATF Recommendation 10, when is it not necessary to identify and verify shareholders or beneficial owners of a listed company?",
+    "response": "If the customer or controlling interest owner is a company listed on a stock exchange and subject to disclosure requirements that ensure adequate transparency of beneficial ownership, or is a majority‑owned subsidiary of such a company, identification and verification of shareholders or beneficial owners is not necessary."
+  },
+  {
+    "instruction": "Under FATF Recommendation 11, when should the identity of a life insurance beneficiary be verified?",
+    "response": "Verification of the identity of the beneficiary should occur at the time of the payout."
+  },
+  {
+    "instruction": "What additional CDD measures are required for beneficiaries of life insurance policies that are identified by characteristics or class, according to FATF Recommendation 11?",
+    "response": "Financial institutions must obtain sufficient information concerning the beneficiary to satisfy that they will be able to establish the beneficiary’s identity at the time of the payout or when the beneficiary intends to exercise vested rights."
+  },
+  {
+    "instruction": "How should a financial institution treat a beneficiary who is a legal person or legal arrangement that presents a higher risk under FATF Recommendation 11?",
+    "response": "Enhanced CDD measures should include reasonable measures to identify and verify the identity of the beneficial owner of the beneficiary at the time of payout."
+  },
+  {
+    "instruction": "If a financial institution cannot comply with the CDD requirements for life insurance beneficiaries under FATF Recommendations 6‑8, what action should it consider?",
+    "response": "The institution should consider making a suspicious transaction report."
+  },
+  {
+    "instruction": "According to FATF Recommendation 11, in which situations is it permissible to complete verification after establishing the business relationship?",
+    "response": "Verification may be completed after the business relationship when it is essential not to interrupt normal conduct of business, such as in non face‑to‑face business or securities transactions."
+  }
+]

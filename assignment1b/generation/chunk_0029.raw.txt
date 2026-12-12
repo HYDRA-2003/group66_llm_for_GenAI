@@ -1,0 +1,42 @@
+[
+  {
+    "instruction": "Under the SEBI (Listing Obligations and Disclosure Requirements) (Amendment) Regulations, 2018, from what date did the inserted provisions become effective?",
+    "response": "The provisions inserted by the SEBI (Listing Obligations and Disclosure Requirements) (Amendment) Regulations, 2018 became effective w.e.f. 1.4.2019."
+  },
+  {
+    "instruction": "According to the SEBI (Listing Obligations and Disclosure Requirements) (Second Amendment) Regulations, 2021, when did the inserted clauses become effective?",
+    "response": "The clauses inserted by the SEBI (Listing Obligations and Disclosure Requirements) (Second Amendment) Regulations, 2021 became effective w.e.f. 5.5.2021."
+  },
+  {
+    "instruction": "What disclosures regarding remuneration of directors are required in addition to those under the Companies Act, 2013, as per clause (6) after substitution?",
+    "response": "In addition to disclosures required under the Companies Act, 2013, the following must be disclosed: (i) all elements of the remuneration package of individual directors summarized under major groups such as salary, benefits, bonuses, stock options, pension etc; (ii) details of fixed component and performance‑linked incentives along with the performance criteria; (iii) service contracts, notice period, severance fees; (iv) stock option details, if any, whether issued at a discount and the period over which accrued and exercisable."
+  },
+  {
+    "instruction": "What information must be disclosed about the Risk Management Committee under clause (5A)?",
+    "response": "The disclosure must include a brief description of the terms of reference, the composition with names of members and the chairperson, and details of meetings and attendance during the year."
+  },
+  {
+    "instruction": "What particulars of senior management need to be disclosed under clause (5B)?",
+    "response": "The disclosure must contain particulars of senior management, including any changes therein since the close of the previous financial year."
+  },
+  {
+    "instruction": "What details are required for General Body Meetings under clause (7)?",
+    "response": "The required details are: (a) location and time of the last three annual general meetings; (b) whether any special resolutions were passed in those meetings; (c) whether any special resolution was passed last year through postal ballot and the voting pattern; (d) the person who conducted the postal ballot exercise; (e) whether any special resolution is proposed to be conducted through postal ballot."
+  },
+  {
+    "instruction": "Under clause (8), what elements constitute the means of communication for quarterly results?",
+    "response": "The means of communication must disclose: (a) quarterly results; (b) newspapers wherein results are normally published; (c) any website where results are displayed; (d) whether the website also displays official news releases; and (e) presentations made to institutional investors or analysts."
+  },
+  {
+    "instruction": "What general shareholder information is required under clause (9)(a) to (d)?",
+    "response": "The required information includes: (a) annual general meeting date, time and venue; (b) financial year; (c) dividend payment date; (d) the name and address of each stock exchange where the securities are listed and confirmation of payment of the annual listing fee to each such exchange."
+  },
+  {
+    "instruction": "What must be disclosed about credit ratings under clause (q) of clause (9)?",
+    "response": "All credit ratings obtained by the entity, along with any revisions during the relevant financial year, must be listed for all debt instruments, any fixed deposit programme, or any scheme or proposal involving mobilisation of funds, whether in India or abroad."
+  },
+  {
+    "instruction": "What disclosures are required for materially significant related party transactions under clause (10)(a)?",
+    "response": "Disclosures must be made on materially significant related party transactions that may have a potential conflict with the interests of the listed entity at large."
+  }
+]

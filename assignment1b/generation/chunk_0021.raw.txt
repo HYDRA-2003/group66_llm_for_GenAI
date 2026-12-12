@@ -1,0 +1,42 @@
+[
+  {
+    "instruction": "Under the RBI KYC Commercial Banks 2025 directions, what must a bank do when dealing with transactions involving persons from jurisdictions listed in FATF Statements or countries that do not adequately apply FATF Recommendations?",
+    "response": "The bank shall examine the background and purpose of such transactions, retain written findings together with all documents, and make them available to the RBI or other relevant authorities on request."
+  },
+  {
+    "instruction": "According to the RBI KYC Commercial Banks 2025, what are the four exceptions that allow a bank to disclose customer information despite secrecy obligations?",
+    "response": "Disclosure is permitted (i) when compelled by law, (ii) when there is a duty to the public to disclose, (iii) when the bank’s interest requires disclosure, and (iv) when disclosure is made with the express or implied consent of the customer."
+  },
+  {
+    "instruction": "What is the timeline for a bank to capture a customer's KYC records and upload them to the Central KYC Records Registry (CKYCR) after commencing an account‑based relationship, as per Rule 9(1A) of the PML Rules?",
+    "response": "The bank shall capture the customer's KYC records and upload them onto CKYCR within 10 days of commencement of an account‑based relationship with the customer."
+  },
+  {
+    "instruction": "When did the ‘live run’ of the CKYCR start for new individual accounts, and what is the deadline for Scheduled Commercial Banks to upload KYC data for individual accounts opened on or after January 1, 2017?",
+    "response": "The live run started on July 15, 2016, and Scheduled Commercial Banks must upload KYC data for all new individual accounts opened on or after January 1, 2017, with a grace period up to February 1, 2017, for accounts opened in January 2017."
+  },
+  {
+    "instruction": "What is the effective date for banks to upload KYC records of legal entities (LEs) opened on or after, according to the RBI KYC Commercial Banks 2025 directions?",
+    "response": "Banks shall upload KYC records pertaining to accounts of legal entities opened on or after April 1, 2021, with CKYCR."
+  },
+  {
+    "instruction": "If a bank receives additional or updated KYC information from a customer, within what period must it furnish the updated information to CKYCR?",
+    "response": "The bank must furnish the updated information to CKYCR within seven days, or within such period as may be notified by the Central Government."
+  },
+  {
+    "instruction": "What must a bank do when CKYCR electronically informs it of an update in a customer's KYC record?",
+    "response": "The bank shall retrieve the updated KYC records from CKYCR and update the KYC record maintained by the bank."
+  },
+  {
+    "instruction": "Under the RBI KYC Commercial Banks 2025, how should a bank treat information collected from customers for the purpose of opening an account?",
+    "response": "The bank shall treat such information as confidential and shall not divulge details for cross‑selling or any other purpose without the express permission of the customer."
+  },
+  {
+    "instruction": "What compliance obligations does the RBI KYC Commercial Banks 2025 impose on banks regarding the Foreign Contribution (Regulation) Act, 2010?",
+    "response": "The bank shall ensure adherence to the provisions of the Foreign Contribution (Regulation) Act, 2010 and its rules, and must also comply meticulously with any RBI instructions or communications issued based on advice from the Ministry of Home Affairs."
+  },
+  {
+    "instruction": "During periodic updation, what requirement does the RBI KYC Commercial Banks 2025 place on banks concerning the migration of customers?",
+    "response": "During periodic updation, the bank shall ensure that customers are migrated to the current Customer Due Diligence (CDD) standard."
+  }
+]

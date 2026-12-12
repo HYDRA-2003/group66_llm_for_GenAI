@@ -1,0 +1,42 @@
+[
+  {
+    "instruction": "Under the RBI Credit Debit Cards 2025, what is the definition of Minimum Amount Due?",
+    "response": "Minimum Amount Due is the minimum amount of money, as a part of the total bill amount, that a cardholder has to pay to not be treated as an overdue bill."
+  },
+  {
+    "instruction": "According to the RBI Credit Debit Cards 2025, who qualifies as a Principal Cardholder?",
+    "response": "Principal Cardholder means the customer who has been issued credit card by a card-issuer and on whose name the card account has been opened."
+  },
+  {
+    "instruction": "What are the eligibility criteria for banks to undertake credit card business under the RBI Credit Debit Cards 2025?",
+    "response": "Banks with net worth of ₹100 crore and above are permitted to undertake credit card business either independently or in tie‑up arrangement with other card issuing banks / NBFCs with the approval of their Boards, and banks desirous of setting up separate subsidiaries shall require prior approval of the Reserve Bank."
+  },
+  {
+    "instruction": "Under the RBI Credit Debit Cards 2025, what must a card‑issuer’s policy cover regarding interest rates and charges?",
+    "response": "The policy shall cover (1) Interest rate ceiling and other charges."
+  },
+  {
+    "instruction": "What is the required frequency for the Audit Committee to review credit card operations as per the RBI Credit Debit Cards 2025?",
+    "response": "Card‑issuers shall put in place a mechanism for review of their credit card operations on half‑yearly basis by the Audit Committee of the Board of Directors."
+  },
+  {
+    "instruction": "According to the RBI Credit Debit Cards 2025, what information must be provided in the one‑page Key Fact Statement during customer acquisition?",
+    "response": "The one‑page Key Fact Statement must contain important aspects of the card such as rate of interest, quantum of charges, among others."
+  },
+  {
+    "instruction": "What are the conditions under which an Unsolicited Credit Card is permitted, as defined in the RBI Credit Debit Cards 2025?",
+    "response": "Unsolicited Credit Card is a credit card issued without a specific written / digital request or an application therefor, but issuance for renewal or replacement shall not be treated as an unsolicited card."
+  },
+  {
+    "instruction": "Under the RBI Credit Debit Cards 2025, what must a card‑issuer do if a credit card application is rejected?",
+    "response": "The card‑issuer shall convey in writing the specific reason/s which led to the rejection of the application."
+  },
+  {
+    "instruction": "What are the requirements for providing the Most Important Terms and Conditions (MITC) to customers according to the RBI Credit Debit Cards 2025?",
+    "response": "The MITC shall be highlighted and published / sent separately to the customers at the acceptance stage (welcome kit) and in important subsequent communications, provided preferably in English, Hindi and the local language at onboarding and each time a condition is modified, and sent to the registered email address or postal address as per the customer’s choice."
+  },
+  {
+    "instruction": "What is the RBI Credit Debit Cards 2025’s stance on the issue of unsolicited cards or upgradation?",
+    "response": "The issue of unsolicited cards / upgradation is strictly prohibited."
+  }
+]

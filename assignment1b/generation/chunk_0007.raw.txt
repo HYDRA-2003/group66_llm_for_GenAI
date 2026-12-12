@@ -1,0 +1,42 @@
+[
+  {
+    "instruction": "Under Recommendation 24, what new definitions were added to the Glossary to strengthen beneficial ownership standards for legal persons?",
+    "response": "The Glossary added the definitions “nominator” and “nominee shareholder or director” to strengthen the standards on beneficial ownership of legal persons."
+  },
+  {
+    "instruction": "Under Recommendation 25, which Glossary definitions were revised to strengthen beneficial ownership standards for legal arrangements?",
+    "response": "The Glossary definitions of “beneficial owner”, “beneficiary” and “legal arrangements” were revised."
+  },
+  {
+    "instruction": "What were the focus areas of the October 2023 revisions to Recommendations 4, 30, 31, and 38 and their Interpretive Notes?",
+    "response": "The revisions updated FATF’s asset recovery standards and the Glossary definitions related to asset recovery."
+  },
+  {
+    "instruction": "What clarificatory amendments were made to Recommendation 8 and its Interpretive Note in October 2023?",
+    "response": "Clarificatory amendments were introduced to strengthen the implementation of focused, targeted and risk‑based measures on non‑profit organisations."
+  },
+  {
+    "instruction": "In the February 2025 revision of Recommendation 1 and its Interpretive Notes, what new emphasis was placed on the risk‑based approach?",
+    "response": "The revisions increased focus on proportionality of measures and required countries to allow and encourage simplified measures in lower‑risk areas."
+  },
+  {
+    "instruction": "What changes were introduced in the June 2025 revision of Recommendation 16 and its Interpretive Note regarding payment transparency?",
+    "response": "The standards were revised to adapt to changes in payment business models and messaging standards, and new specific terms were added to the Glossary; footnote 46 of paragraph 7 of INR.15 was updated to refer to the applicable paragraph number of R.16."
+  },
+  {
+    "instruction": "What clarification was made to Interpretive Note 16 in October 2025 concerning beneficiary financial institutions?",
+    "response": "Paragraph 31 was updated to clarify that a beneficiary financial institution must have effective risk‑based policies and procedures for deciding when to execute, reject, or suspend any payment or value transfer lacking required originator or beneficiary information, regardless of whether it is above or below the applicable threshold, or when they identify potentially misdirected payments."
+  },
+  {
+    "instruction": "What interpretive note clarification was issued for Recommendation 7 in October 2025, and what reference updates were made to the Glossary?",
+    "response": "INR.7 was clarified and the Glossary was updated to refer to the appropriate UN Security Council resolutions applying targeted financial sanctions related to the financing of proliferation of weapons of mass destruction concerning Iran."
+  },
+  {
+    "instruction": "Which sections were subject to amendment in the 2012‑2025 amendment timeline for FATF Recommendations?",
+    "response": "Amendments covered Recommendation 24 and INR.24, Recommendation 25 and INR.25, Recommendations 4, 30, 31, 38 and INR.4, INR.30, INR.38, INR.40, Recommendation 8 and INR.8, Recommendation 1 and INR.1, INR.10, INR.15, Recommendation 16 and INR.16, and Interpretive Notes 7 and 16."
+  },
+  {
+    "instruction": "What new Glossary definitions were introduced in the June 2025 revision of Recommendation 16?",
+    "response": "New definitions of specific terms related to payment transparency were added to the Glossary as part of the June 2025 revision of Recommendation 16."
+  }
+]

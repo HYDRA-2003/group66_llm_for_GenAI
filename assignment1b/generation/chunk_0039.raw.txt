@@ -1,0 +1,42 @@
+[
+  {
+    "instruction": "Under the RBI KYC Commercial Banks 2025 guidelines, what baseline cyber security requirement must a bank satisfy before undertaking V-CIP?",
+    "response": "The bank shall have complied with the RBI guidelines on minimum baseline cyber security and resilience framework for banks, as updated from time to time, as well as other general guidelines on IT risks."
+  },
+  {
+    "instruction": "According to the RBI KYC Commercial Banks 2025, where must the V-CIP technology infrastructure be housed and how must the connection originate?",
+    "response": "The bank shall house the technology infrastructure in its own premises and the V-CIP connection and interaction shall necessarily originate from its own secured network domain."
+  },
+  {
+    "instruction": "What data ownership and transfer obligations apply to a bank using a cloud deployment model for V-CIP under the RBI KYC Commercial Banks 2025?",
+    "response": "The bank shall ensure that ownership of data rests with the bank only and all data, including video recordings, is transferred to the bank’s exclusively owned or leased server(s) – including cloud server, if any – immediately after the V-CIP process is completed, and the cloud service provider or third‑party technology provider shall retain no data."
+  },
+  {
+    "instruction": "Under the RBI KYC Commercial Banks 2025, what encryption and consent recording requirements are stipulated for V-CIP?",
+    "response": "The bank shall ensure end‑to‑end encryption of data between the customer device and the hosting point of the V‑CIP application as per appropriate encryption standards, and shall record the customer consent in an auditable and alteration‑proof manner."
+  },
+  {
+    "instruction": "What geographic IP restrictions must the V-CIP application enforce according to the RBI KYC Commercial Banks 2025?",
+    "response": "The V‑CIP infrastructure/application shall be capable of preventing connection from IP addresses outside India or from spoofed IP addresses."
+  },
+  {
+    "instruction": "What video recording details are required by the RBI KYC Commercial Banks 2025 for V-CIP sessions?",
+    "response": "The video recordings shall contain the live GPS coordinates (geo‑tagging) of the customer, as well as date and time stamp, and the live video quality must be adequate to allow identification of the customer beyond doubt."
+  },
+  {
+    "instruction": "According to the RBI KYC Commercial Banks 2025, what liveness‑check features must the V-CIP application include and are specific facial gestures mandatory?",
+    "response": "The application shall have components with face liveness/spoof detection and face matching technology with high accuracy; however, making specific facial gestures such as blinking, smiling, or frowning is not mandatory for the liveness check."
+  },
+  {
+    "instruction": "What testing and remediation steps are mandated by the RBI KYC Commercial Banks 2025 before a bank can roll out its V-CIP infrastructure?",
+    "response": "The bank shall subject the V‑CIP infrastructure to Vulnerability Assessment, Penetration testing and a Security Audit by empanelled auditors of CERT‑In, mitigate any critical gap before implementation, and also test application software and APIs for functional, performance and maintenance strength, closing any critical gaps before live use."
+  },
+  {
+    "instruction": "Under the RBI KYC Commercial Banks 2025, how should a bank handle a V-CIP session that experiences a call drop or disconnection?",
+    "response": "In case of a call drop/disconnection, the bank shall initiate a fresh session; otherwise, if disruption does not create multiple video files, the bank may continue without starting a new session."
+  },
+  {
+    "instruction": "What identification methods are permissible for the authorised official performing V-CIP according to the RBI KYC Commercial Banks 2025?",
+    "response": "The official may obtain identification using (a) OTP‑based Aadhaar e‑KYC authentication, (b) offline verification of Aadhaar, (c) KYC records downloaded from CKYCR per paragraph 65 using the customer‑provided KYC identifier, or (d) an equivalent e‑document of Officially Valid Documents (OVDs) including DigiLocker documents."
+  }
+]

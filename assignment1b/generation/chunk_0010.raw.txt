@@ -1,0 +1,34 @@
+[
+  {
+    "instruction": "Under the SEBI Insider Trading Regulations 2015, what is meant by a ‘legitimate purpose’ for sharing unpublished price sensitive information?",
+    "response": "The term “legitimate purpose” includes sharing unpublished price sensitive information in the ordinary course of business by an insider with partners, collaborators, lenders, customers, suppliers, merchant bankers, legal advisors, auditors, insolvency professionals or other advisors or consultants, provided that such sharing has not been carried out to evade or circumvent the prohibitions of these regulations."
+  },
+  {
+    "instruction": "According to the SEBI Insider Trading Regulations 2015, who is considered an ‘insider’ when receiving unpublished price sensitive information for a legitimate purpose?",
+    "response": "Any person in receipt of unpublished price sensitive information pursuant to a “legitimate purpose” shall be considered an “insider” for purposes of these regulations and must be given notice to maintain confidentiality of such information."
+  },
+  {
+    "instruction": "Under the SEBI Insider Trading Regulations 2015, when may unpublished price sensitive information be communicated in connection with a transaction that entails an open offer under the takeover regulations?",
+    "response": "It may be communicated when the board of directors of the listed company is of informed opinion that sharing the information is in the best interests of the company."
+  },
+  {
+    "instruction": "Under the SEBI Insider Trading Regulations 2015, what are the conditions for communicating unpublished price sensitive information in a transaction that does not attract an open‑offer obligation?",
+    "response": "The board of directors of the listed company must be of informed opinion that sharing the information is in the best interests of the company, and the information must be disseminated to be made generally available at least two trading days prior to the proposed transaction in a form the board determines to be adequate and fair."
+  },
+  {
+    "instruction": "What confidentiality obligations does sub‑regulation (4) of the SEBI Insider Trading Regulations 2015 impose on parties receiving unpublished price sensitive information?",
+    "response": "The board of directors shall require the parties to execute agreements imposing confidentiality and non‑disclosure obligations, and such parties shall keep the information confidential, except for the purpose of sub‑regulation (3), and shall not trade in securities of the company while in possession of the information."
+  },
+  {
+    "instruction": "According to the SEBI Insider Trading Regulations 2015, what must the board of directors or head(s) of the organisation maintain regarding unpublished price sensitive information?",
+    "response": "They must ensure that a structured digital database is maintained containing the nature of unpublished price sensitive information, the names of persons who have shared the information, the names of persons with whom the information is shared, and the Permanent Account Number or any other identifier authorized by law where PAN is not available."
+  },
+  {
+    "instruction": "Under the SEBI Insider Trading Regulations 2015, does the amendment effective April 01, 2019 change the wording regarding the board’s opinion on sharing information for the best interests of the company?",
+    "response": "Yes, the amendment substitutes the words “the proposed transaction” with “that sharing of such information” to clarify that the board’s informed opinion that sharing is in the best interests of the company applies to both open‑offer and non‑open‑offer transactions."
+  },
+  {
+    "instruction": "What is the purpose of the note accompanying sub‑regulation (3)(i) in the SEBI Insider Trading Regulations 2015?",
+    "response": "The note acknowledges the necessity of communicating, providing, allowing access to or procuring UPSI for substantial transactions such as takeovers, mergers and acquisitions involving trading in securities and change of control, to assess a potential investment and ensure all shareholders receive the same price and necessary information in the offer letter."
+  }
+]

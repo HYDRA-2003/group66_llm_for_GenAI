@@ -1,0 +1,42 @@
+[
+  {
+    "instruction": "Under the RBI Credit Debit Cards 2025 guidelines, what must a co-branding partner display in all marketing and advertising material for a co-branded card?",
+    "response": "The name of the card‑issuer shall be clearly shown in all marketing and advertising material."
+  },
+  {
+    "instruction": "According to the RBI Credit Debit Cards 2025 policy, what information must be indicated to the cardholder and displayed on the card‑issuer’s website regarding revenue sharing?",
+    "response": "The information relating to revenue sharing between the card‑issuer and the co‑branding partner entity shall be indicated to the cardholder and also displayed on the website of the card‑issuer."
+  },
+  {
+    "instruction": "What due‑diligence requirement does the RBI Credit Debit Cards 2025 place on card‑issuers when the proposed co‑branding partner is a financial entity?",
+    "response": "Card‑issuers shall ensure that the financial entity has obtained necessary approvals from its regulator for entering into the co‑branding arrangement."
+  },
+  {
+    "instruction": "Under the RBI Credit Debit Cards 2025 outsourcing directions, who is liable for delays or non‑delivery of cash backs, discounts, and other offers advertised by a co‑branding partner?",
+    "response": "The card‑issuer shall be liable for any delay or nondelivery of the same to the cardholders."
+  },
+  {
+    "instruction": "What role is the co‑branding partner entity limited to under the RBI Credit Debit Cards 2025 guidelines?",
+    "response": "The role is limited to marketing/distribution of the cards and providing access to the cardholder for the goods/services offered."
+  },
+  {
+    "instruction": "According to RBI Credit Debit Cards 2025, can a co‑branding partner access transaction information of the co‑branded card?",
+    "response": "No, the co‑branding partner shall not have access to information relating to transactions undertaken through the co‑branded card."
+  },
+  {
+    "instruction": "What must card‑issuers ensure when they block, deactivate, or suspend a debit or credit card as per RBI Credit Debit Cards 2025?",
+    "response": "They must follow a standard operating procedure laid down in the approved policy and immediately intimate the cardholder of the action and reasons through electronic means (SMS, email, etc.) and other available modes."
+  },
+  {
+    "instruction": "Under RBI Credit Debit Cards 2025, how soon must a card‑issuer block a lost card after being informed by the cardholder?",
+    "response": "The card‑issuer shall block a lost card immediately on being informed by the cardholder."
+  },
+  {
+    "instruction": "What record must be provided to the cardholder immediately after a transaction according to RBI Credit Debit Cards 2025?",
+    "response": "The cardholder shall be provided with a record of the transaction immediately in the form of a receipt or another form such as a bank statement, email, or SMS."
+  },
+  {
+    "instruction": "Do banks need prior approval to become a co‑branding partner of card‑issuers under RBI Credit Debit Cards 2025?",
+    "response": "Prior approval shall not be required by the banks to become a co‑branding partner of card‑issuers."
+  }
+]

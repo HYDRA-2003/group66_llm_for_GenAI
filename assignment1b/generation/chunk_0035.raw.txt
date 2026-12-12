@@ -1,0 +1,42 @@
+[
+  {
+    "instruction": "Under the SEBI LODR Regulations 2015, when does the sale, disposal or leasing of assets require prior shareholder approval by special resolution?",
+    "response": "If assets amounting to more than twenty percent of the assets of the material subsidiary are sold, disposed or leased on an aggregate basis during a financial year, prior shareholder approval by special resolution is required, unless the transaction is under a court‑approved scheme of arrangement or an Insolvency Code resolution plan disclosed within one day."
+  },
+  {
+    "instruction": "Under the SEBI LODR Regulations 2015, are transactions between wholly‑owned subsidiaries of a listed entity subject to the special resolution requirement?",
+    "response": "No, the requirement for prior shareholder approval does not apply if the sale, disposal or lease of assets is between two wholly‑owned subsidiaries of the listed entity."
+  },
+  {
+    "instruction": "Under the SEBI LODR Regulations 2015, to whom does the provision on asset disposal apply when a listed entity has a listed subsidiary that is itself a holding company?",
+    "response": "The provisions apply to the listed subsidiary with respect to its own subsidiaries."
+  },
+  {
+    "instruction": "Under the SEBI LODR Regulations 2015, who may conduct the Secretarial Audit for a listed entity and its material unlisted subsidiaries incorporated in India?",
+    "response": "A Secretarial Auditor, defined as a Company Secretary in Practice or a firm of Company Secretaries in practice, must conduct the Secretarial Audit."
+  },
+  {
+    "instruction": "Under the SEBI LODR Regulations 2015, what are the eligibility criteria for a person to be appointed as Secretarial Auditor of a listed entity?",
+    "response": "The person must be a Peer Reviewed Company Secretary and must not have incurred any disqualifications specified by the Board; a firm whose majority of partners meet these criteria may be appointed by its firm name."
+  },
+  {
+    "instruction": "Under the SEBI LODR Regulations 2015, what is the maximum term for an individual Secretarial Auditor appointed on the basis of board recommendation?",
+    "response": "An individual may be appointed for not more than one term of five consecutive years."
+  },
+  {
+    "instruction": "Under the SEBI LODR Regulations 2015, what is the maximum term for a Secretarial Audit firm appointed on the basis of board recommendation?",
+    "response": "A Secretarial Audit firm may be appointed for not more than two terms of five consecutive years, subject to shareholder approval at the Annual General Meeting."
+  },
+  {
+    "instruction": "Under the SEBI LODR Regulations 2015, after completing its term, how long is an individual Secretarial Auditor ineligible for re‑appointment in the same entity?",
+    "response": "The individual is ineligible for re‑appointment for five years from the completion of the term."
+  },
+  {
+    "instruction": "Under the SEBI LODR Regulations 2015, within what period must the board fill a casual vacancy arising from resignation, death or disqualification of a Secretarial Auditor?",
+    "response": "The board must fill the vacancy within three months, and the appointed auditor holds office until the conclusion of the next Annual General Meeting."
+  },
+  {
+    "instruction": "Under the SEBI LODR Regulations 2015, what restriction applies to appointing a Secretarial Audit firm that shares a common partner with a firm whose tenure has just expired?",
+    "response": "No Secretarial Audit firm having a common partner or partners to the other firm whose tenure expired immediately preceding the financial year may be appointed for a period of five years."
+  }
+]

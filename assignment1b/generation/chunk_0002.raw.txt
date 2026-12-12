@@ -1,0 +1,42 @@
+[
+  {
+    "instruction": "Under the RBI Commercial Banks – Responsible Business Conduct Directions, 2025, what is the liability of a cardholder in case of loss, theft, or misuse of a card?",
+    "response": "The liability of the cardholder in case of loss, theft, or misuse of a card is governed by the Reserve Bank of India (Commercial Banks – Responsible Business Conduct) Directions, 2025, as specified in clause (7)(iii) of the document."
+  },
+  {
+    "instruction": "According to the RBI Credit Debit Cards Directions, 2025, what fees must be disclosed for primary and add‑on cardholders?",
+    "response": "The disclosed fees include joining fees for primary and add‑on cardholders, annual membership fees for primary and add‑on cardholders, cash advance fee, service charges for transactions, finance charges for revolving credit and cash advances, overdue interest charges (monthly and annualised), and charges in case of default."
+  },
+  {
+    "instruction": "What are the drawal limits that must be specified under the RBI Credit Debit Cards Directions, 2025?",
+    "response": "The drawal limits to be specified are the credit limit, the available credit limit, and the cash withdrawal limit."
+  },
+  {
+    "instruction": "Under the RBI Credit Debit Cards Directions, 2025, what information must be included in the billing statements regarding dispute resolution?",
+    "response": "Billing statements must include the procedure for billing disputes resolution, the periodicity and mode of sending statements, the minimum amount payable, the method of payment, the complete postal address of the card‑issuer, and contact details such as toll‑free number, email‑id, and dedicated telephone number for SMS for customer care services."
+  },
+  {
+    "instruction": "What is the procedure for reporting a cardholder as a defaulter according to the RBI Credit Debit Cards Directions, 2025?",
+    "response": "The procedure includes a notice period for reporting a cardholder as a defaulter, a process for withdrawal of the default report after settlement of dues within a specified period, and a recovery procedure in case of default, including recovery of dues in case of death or permanent incapacitation of the cardholder."
+  },
+  {
+    "instruction": "According to the RBI Credit Debit Cards Directions, 2025, what steps must a cardholder follow to close a card that has not been used for more than one year?",
+    "response": "The cardholder must follow the procedure for closure of a card account if the card has not been used for more than one year, using the exclusive website link provided, and may contact the issuer via email‑id, dedicated telephone number for SMS, or IVRS as detailed in the termination/ revocation section."
+  },
+  {
+    "instruction": "What are the disclosure requirements at the marketing stage under the MITC as per the RBI Credit Debit Cards Directions, 2025?",
+    "response": "During marketing, the issuer must disclose Item no: 91 (1) as specified in the MITC disclosure schedule."
+  },
+  {
+    "instruction": "Under the RBI Credit Debit Cards Directions, 2025, what font size is mandated for the MITC information?",
+    "response": "The font size of the MITC shall be a minimum of Arial‑12."
+  },
+  {
+    "instruction": "What does Clause 94 of the RBI Credit Debit Cards Directions, 2025 state about actions taken under repealed directions?",
+    "response": "Clause 94 states that any action taken, purported to have been taken, or initiated under the repealed directions, instructions, or guidelines shall continue to be governed by the provisions thereof, and all approvals or acknowledgments granted under those repealed lists shall be deemed as governed by these Directions."
+  },
+  {
+    "instruction": "According to the RBI Credit Debit Cards Directions, 2025, what is the timeline for redressal of grievances?",
+    "response": "The timeline for redressal of grievances is outlined in the Grievance Redressal and Compensation Framework section, which specifies the period within which grievances must be addressed, though the exact number of days is not detailed in the provided text."
+  }
+]

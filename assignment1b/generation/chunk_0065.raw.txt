@@ -1,0 +1,42 @@
+[
+  {
+    "instruction": "Under the SEBI LODR Regulations 2015, what is the minimum notice period for scheduling an analyst or institutional investor meet?",
+    "response": "The schedule of an analyst or institutional investor meet must be given at least two working days in advance, excluding the date of the intimation and the date of the meet."
+  },
+  {
+    "instruction": "According to the SEBI LODR Regulations 2015, when must presentations prepared by the listed entity for analysts or institutional investors be made available relative to the event?",
+    "response": "Presentations prepared by the listed entity for analysts or institutional investors meet, post earnings or quarterly calls must be made available prior to the beginning of such events."
+  },
+  {
+    "instruction": "Under the SEBI LODR Regulations 2015, what are the timelines for making audio recordings of post‑earnings or quarterly calls available on the listed entity’s website?",
+    "response": "Audio recordings shall be promptly made available on the website and in any case before the next trading day or within twenty‑four hours from the conclusion of such calls, whichever is earlier."
+  },
+  {
+    "instruction": "What is the deadline for uploading video recordings of post‑earnings or quarterly calls on the website according to the SEBI LODR Regulations 2015?",
+    "response": "Video recordings, if any, shall be made available on the website within forty‑eight hours from the conclusion of such calls."
+  },
+  {
+    "instruction": "How long must audio and video recordings be hosted on the listed entity’s website under the current SEBI LODR Regulations?",
+    "response": "The information under sub‑clause (i) and (ii) shall be hosted on the website of the listed entity for a minimum period of two years and thereafter as per the preservation policy of the listed entity in terms of clause (b) of regulation 9."
+  },
+  {
+    "instruction": "What is the required hosting period for transcripts of post‑earnings or quarterly calls on the website per the SEBI LODR Regulations 2015?",
+    "response": "The transcripts shall be hosted on the website of the listed entity for a minimum period of five years and preserved in accordance with clause (b) of regulation 9."
+  },
+  {
+    "instruction": "When did the requirement for voluntary disclosure of audio/video recordings and transcripts become mandatory under the SEBI LODR Regulations?",
+    "response": "The requirement for disclosure of audio/video recordings and transcript was voluntary with effect from April 01, 2021 and became mandatory with effect from April 01, 2022."
+  },
+  {
+    "instruction": "According to the SEBI LODR Regulations 2015, from which date must all credit ratings obtained by a listed entity be updated immediately upon any revision?",
+    "response": "With effect from October 1, 2018, all credit ratings obtained by the entity for all its outstanding instruments must be updated immediately as and when there is any revision in any of the ratings."
+  },
+  {
+    "instruction": "What is the earliest time a listed entity must upload separate audited financial statements of each subsidiary before the annual general meeting under the SEBI LODR Regulations?",
+    "response": "Separate audited financial statements of each subsidiary must be uploaded at least 21 days prior to the date of the annual general meeting."
+  },
+  {
+    "instruction": "If a listed entity’s subsidiary is incorporated outside India and is not required to have its financial statements audited, what disclosure options are permitted under the SEBI LODR Regulations 2015?",
+    "response": "The holding Indian listed entity may place the unaudited financial statement on its website, and if the statement is in a language other than English, a translated English copy must also be placed on the website."
+  }
+]

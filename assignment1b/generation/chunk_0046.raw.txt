@@ -1,0 +1,42 @@
+[
+  {
+    "instruction": "Under the SEBI Insider Trading Regulations 2015, does merely furnishing information give the informant a right to receive a reward?",
+    "response": "No, the informant accepts that mere furnishing of information does not by itself confer a right to get a reward and may not get any reward at all."
+  },
+  {
+    "instruction": "According to the SEBI Insider Trading Regulations 2015, what type of payment is the informant reward and who decides it?",
+    "response": "The reward is an ex‑gratia payment that shall be granted at the absolute discretion of the competent authority, subject to the SEBI Prohibition of Insider Trading Regulations, 2015."
+  },
+  {
+    "instruction": "What is the informant’s obligation if the Securities and Exchange Board of India requests the original Voluntary Information Disclosure Form?",
+    "response": "The informant’s legal representative must provide the original Voluntary Information Disclosure Form without demur within seven (7) calendar days of receiving such a request."
+  },
+  {
+    "instruction": "Under the SEBI Insider Trading Regulations 2015, can the informant challenge the competent authority’s decision on reward in any litigation or appeal?",
+    "response": "No, the informant must accept the decision of the authority and shall not challenge it in any litigation, appeal, adjudication, etc."
+  },
+  {
+    "instruction": "If an informant dies before the reward is paid, what does the SEBI Insider Trading Regulations 2015 specify?",
+    "response": "In the event of the informant’s death before the reward is paid, it may be paid to the nominee whose details are to be provided."
+  },
+  {
+    "instruction": "What penalties does the SEBI Insider Trading Regulations 2015 mention for knowingly making false statements in the information submitted?",
+    "response": "The informant may be subject to action under securities laws as well as Section 182 of the Indian Penal Code, 1860, and will be ineligible for reward if they knowingly and wilfully make false, fictitious, or fraudulent statements or use false documents."
+  },
+  {
+    "instruction": "What declaration must an informant make regarding their knowledge of the SEBI Prohibition of Insider Trading Regulations, 2015?",
+    "response": "The informant must declare that they have read and understood the SEBI Prohibition of Insider Trading Regulations, 2015."
+  },
+  {
+    "instruction": "According to the SEBI Insider Trading Regulations 2015, is SEBI obligated to correspond about actions taken as a result of the informant’s information?",
+    "response": "SEBI is under no obligation to enter into any correspondence regarding action or inaction taken as a result of the informant’s information."
+  },
+  {
+    "instruction": "What indemnity does the informant agree to provide under the SEBI Insider Trading Regulations, 2015?",
+    "response": "The informant agrees to indemnify the Board if the information is found not to be true, correct, and complete, or if it was obtained from the categories of persons indicated in sub‑regulation (2) and sub‑regulation (6) of regulation 7G."
+  },
+  {
+    "instruction": "When must the Form for Informant’s Reward be submitted to SEBI according to the regulations?",
+    "response": "The Form for Informant’s Reward must be submitted to the Board within the time specified in the intimation of prima facie eligibility to receive an Informant Reward."
+  }
+]

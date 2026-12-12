@@ -1,0 +1,42 @@
+[
+  {
+    "instruction": "Under the RBI KYC Commercial Banks 2025 guidelines, what daily check must banks and other regulated entities perform regarding designated individuals/entities?",
+    "response": "They must maintain updated designated lists in electronic form and run a daily check on the given parameters to verify whether individuals or entities listed in the Schedule to the Order are holding any funds, financial assets, economic resources or related services in the form of bank accounts, stocks, insurance policies, etc., with them."
+  },
+  {
+    "instruction": "According to the RBI KYC Commercial Banks 2025, to which contact details must banks immediately inform full particulars of matched customers?",
+    "response": "They must inform the Central designated Nodal Officer for the UAPA at Fax No. 01123092551, convey over telephone No. 011-23092548, and also send the particulars by email to jsctcr-mha@gov.in."
+  },
+  {
+    "instruction": "What additional parties must receive a copy of the communication mentioned in paragraph 5.1(ii) under the RBI KYC Commercial Banks 2025?",
+    "response": "A copy must be sent to the UAPA Nodal Officer of the State/UT where the account is held, to the Regulators, and to FIU‑IND, without delay."
+  },
+  {
+    "instruction": "Under the RBI KYC Commercial Banks 2025, what action must be taken if a match with designated individuals/entities is beyond doubt?",
+    "response": "The banks, stock exchanges/depositories, intermediaries regulated by SEBI and insurance companies shall prevent such designated persons from conducting financial transactions, intimation to the Central designated Nodal Officer for the UAPA at Fax No. 011-23092551, convey over telephone No. 011-23092548, and also send the particulars by email to jsctcr-mha@gov.in without delay."
+  },
+  {
+    "instruction": "What reporting requirement is imposed on banks and other regulated entities when a match is found, as per RBI KYC Commercial Banks 2025?",
+    "response": "They shall file a Suspicious Transaction Report (STR) with FIU‑IND covering all transactions in the accounts mentioned in paragraph 5.1(ii), using the prescribed format."
+  },
+  {
+    "instruction": "According to RBI KYC Commercial Banks 2025, what verification process follows receipt of particulars by the Central designated Nodal Officer for the UAPA?",
+    "response": "The Central designated Nodal Officer will cause verification by the State Police and/or the Central Agencies to ensure the identified individuals/entities are those listed as designated and that the reported assets are held by them, and this verification must be completed expeditiously from the date of receipt."
+  },
+  {
+    "instruction": "What order is issued under Section 51A of the UAPA when verification confirms ownership by designated individuals/entities, per RBI KYC Commercial Banks 2025?",
+    "response": "An order to freeze the assets is issued by the Central designated Nodal Officer for the UAPA without delay and conveyed electronically to the concerned bank branch, depository and insurance company, with intimation to the respective Regulators and FIU‑IND."
+  },
+  {
+    "instruction": "Under RBI KYC Commercial Banks 2025, to whom must the Central designated Nodal Officer forward a copy of the freeze order?",
+    "response": "A copy must be forwarded to all Principal Secretaries/Secretaries, Home Department of the States/UTs, all UAPA nodal officers in the country, and all Directors General of Police/Commissioners of Police of all States/UTs."
+  },
+  {
+    "instruction": "What procedure is outlined in RBI KYC Commercial Banks 2025 for verifying immovable property holdings of designated individuals/entities?",
+    "response": "The Central designated Nodal Officer shall electronically forward the designated list to the UAPA Nodal Officers of all States and UTs, requesting verification of names against the Registrar’s records of immovable property registrations, without delay."
+  },
+  {
+    "instruction": "If a match is found for immovable property holdings, what communication steps are required under RBI KYC Commercial Banks 2025?",
+    "response": "The State/UT UAPA Nodal Officer must send complete particulars of the individual/entity and the immovable property details to the Central designated Nodal Officer for the UAPA without delay at Fax No. 011-23092551, convey over telephone No. 011-23092548, and also send the particulars by email to jsctcr-mha@gov.in."
+  }
+]

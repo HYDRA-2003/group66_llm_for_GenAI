@@ -1,0 +1,42 @@
+[
+  {
+    "instruction": "Under the RBI Credit Debit Cards 2025 guidelines, what must card-issuers display on their website regarding grievance redressal?",
+    "response": "Card-issuers must display the grievance redressal procedure and the approved policy on their website with a clearly visible link on the homepage."
+  },
+  {
+    "instruction": "According to the RBI Credit Debit Cards 2025, what training requirement is imposed on call centre staff of card-issuers?",
+    "response": "Card-issuers shall ensure that their call centre staff are trained adequately to competently handle and, if necessary, escalate a complaint."
+  },
+  {
+    "instruction": "What is the escalation mechanism for unresolved complaints as per the RBI Credit Debit Cards 2025 regulations?",
+    "response": "The grievance redressal process shall have a provision for automatic escalation of unresolved complaints from a call centre/base level to higher authorities."
+  },
+  {
+    "instruction": "Under the RBI Credit Debit Cards 2025, within what time frame must a card-issuer respond to a complaint before the customer may approach the Ombudsman?",
+    "response": "If the card-issuer does not respond within a period of 30 days after filing of the complaint, the customer can lodge a complaint with the Ombudsman."
+  },
+  {
+    "instruction": "What compensation obligations do card-issuers have if a grievance is not redressed in time according to RBI Credit Debit Cards 2025?",
+    "response": "Card-issuers shall be liable to compensate the complainant for loss of time, expenses, financial loss, harassment and mental anguish suffered due to the fault of the card-issuer."
+  },
+  {
+    "instruction": "How can a customer lodge a complaint with the RBI Ombudsman under the Credit Debit Cards 2025 scheme?",
+    "response": "The customer can lodge a complaint online at https://cms.rbi.org.in or by physical complaint (letter/post) using the form in Annexure ‘A’ of the Integrated Ombudsman Scheme, 2021 addressed to the Centralised Receipt and Processing Centre, 4th Floor, RBI, Sector‑17, Central Vista, Chandigarh‑160017."
+  },
+  {
+    "instruction": "What confidentiality requirement is imposed on card-issuers regarding customer information in the RBI Credit Debit Cards 2025 guidelines?",
+    "response": "Card-issuers shall not reveal any customer information obtained at account opening or card issuance to any other person or organization without the customer's explicit consent specifying the purpose and the organizations with whom the information will be shared."
+  },
+  {
+    "instruction": "Under a co‑branding arrangement, what restriction does the RBI Credit Debit Cards 2025 place on the co‑branding entity?",
+    "response": "The co‑branding entity shall not be permitted to access any details of the customer’s accounts that may violate the card‑issuer’s secrecy obligations."
+  },
+  {
+    "instruction": "What are the data‑sharing conditions with outsourcing partners as per RBI Credit Debit Cards 2025 Directions on Managing Risks in Outsourcing?",
+    "response": "Card‑issuers shall not share card data (including transaction data) with outsourcing partners unless essential for the assigned functions, and must obtain explicit consent from the cardholder; storage and ownership of card data must remain with the card‑issuer."
+  },
+  {
+    "instruction": "What KYC/AML/CFT obligations apply to co‑branded cards under the RBI Credit Debit Cards 2025 framework?",
+    "response": "The instructions/directions on KYC, AML, and CFT issued by RBI from time to time shall be strictly adhered to for all cards issued, including co‑branded cards."
+  }
+]

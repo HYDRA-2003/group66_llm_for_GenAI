@@ -1,0 +1,42 @@
+[
+  {
+    "instruction": "Under the SEBI LODR Regulations 2015, what amendment was made on March 09, 2000 regarding the Listing Agreement?",
+    "response": "On March 09, 2000, SMDRP/POLICY/CIR-13/2000 was issued as an amendment to the Listing Agreement."
+  },
+  {
+    "instruction": "According to the SEBI LODR Regulations 2015, which circular reduced the no delivery period at exchanges and when was it released?",
+    "response": "SMDRP/POLICY/CIR-15/2000, dated April 10, 2000, reduced the no delivery period at exchanges."
+  },
+  {
+    "instruction": "What is the reference number and date of the circular that introduced the Electronic Data Information Filing And Retrieval (EDIFAR) system in June 2002?",
+    "response": "The EDIFAR system was introduced by SMD/Policy/Cir-17/02 on July 3, 2002."
+  },
+  {
+    "instruction": "Under the SEBI LODR Regulations 2015, which circular dated August 26, 2003 deals with Corporate Governance in listed Companies – Clause 49 of the Listing Agreement?",
+    "response": "SEBI/MRD/SE/31/2003/26/08, dated August 26, 2003, addresses Corporate Governance in listed Companies – Clause 49 of the Listing Agreement."
+  },
+  {
+    "instruction": "What amendment concerning the requirement of Notice Period was made to Clause 16 of the Equity Listing Agreement and on what date?",
+    "response": "SEBI/DNPD/CIR-28/2004/12/07, dated December 08, 2004, amended Clause 16 of the Equity Listing Agreement to require a Notice Period."
+  },
+  {
+    "instruction": "Which circular issued on July 21, 2009 amended Clause 28A of the Equity Listing Agreement?",
+    "response": "SEBI/CFD/DIL/LA/2/2009/21/7, dated July 21, 2009, amended Clause 28A of the Equity Listing Agreement."
+  },
+  {
+    "instruction": "Under the SEBI LODR Regulations 2015, what change did the circular dated October 29, 2004 make regarding the Model Listing Agreement for listing of Debt Securities?",
+    "response": "SEBI/CFD/DIL/CG/1/2004/11/01, dated November 01, 2004, introduced the Model Listing Agreement for listing of Debt Securities."
+  },
+  {
+    "instruction": "What is the circular number and date that announced the abolition of the no‑delivery period for all types of corporate actions?",
+    "response": "MRD/DoP/SE/Cir-07/2009, dated July 21, 2009, abolished the no‑delivery period for all types of corporate actions."
+  },
+  {
+    "instruction": "According to the SEBI LODR Regulations 2015, which circular on May 07, 2010 dealt with making annual reports of listed companies easily accessible?",
+    "response": "Cir/ CFD /DCR/5 /2010, dated May 07, 2010, addressed making annual reports of listed companies easily accessible."
+  },
+  {
+    "instruction": "What amendment to Clause 49 of the Listing Agreement was issued on September 30, 2003 concerning secondary market for corporate debt securities?",
+    "response": "SEBI/MRD/SE/AT/46/2003, dated December 22, 2003, provided clarifications on the secondary market for corporate debt securities and amended Clause 49 of the Listing Agreement."
+  }
+]

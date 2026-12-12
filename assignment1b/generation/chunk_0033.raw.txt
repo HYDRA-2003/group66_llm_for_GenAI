@@ -1,0 +1,42 @@
+[
+  {
+    "instruction": "Under the Reserve Bank of India (Commercial Banks – Know Your Customer) Directions, 2025, what is the short title of these directions and when do they come into effect?",
+    "response": "The directions shall be called the Reserve Bank of India (Commercial Banks – Know Your Customer) Directions, 2025, and they shall come into effect on the day they are placed on the official website of the RBI."
+  },
+  {
+    "instruction": "According to the RBI KYC Directions, 2025, which types of banks are excluded from the definition of ‘Commercial Banks’?",
+    "response": "‘Commercial Banks’ exclude Small Finance Banks, Payment Banks, and Local Area Banks."
+  },
+  {
+    "instruction": "Under the RBI KYC Directions, 2025, to which foreign entities do the directions apply, and what condition must be met regarding local host‑country laws?",
+    "response": "The directions apply to branches and majority‑owned subsidiaries of the bank located abroad, provided they are not contradictory to the local laws in the host country."
+  },
+  {
+    "instruction": "If a host‑country regulator prohibits implementation of RBI KYC guidelines, what must a bank do according to the RBI KYC Directions, 2025?",
+    "response": "The bank shall bring the prohibition to the notice of the RBI, which may advise the bank to take further necessary action, including application of additional measures to manage the ML/TF risks."
+  },
+  {
+    "instruction": "When there is a variance between RBI KYC/AML standards and host‑country regulations, which standard should a bank’s foreign branch adopt as per the RBI KYC Directions, 2025?",
+    "response": "The branch/subsidiary shall adopt the more stringent regulation of the two."
+  },
+  {
+    "instruction": "For a foreign‑incorporated bank’s overseas branch, how does the RBI KYC Directions, 2025 dictate the choice of standards?",
+    "response": "The branch may adopt the more stringent regulation of the two, i.e., the standards prescribed by RBI and those of its home‑country regulators."
+  },
+  {
+    "instruction": "According to the RBI KYC Directions, 2025, are ‘small accounts’ covered by the rule that foreign branches must adopt the more stringent regulation?",
+    "response": "No, the rule shall not apply to ‘small accounts’ referred to in paragraph 28 of Chapter VI."
+  },
+  {
+    "instruction": "In the RBI KYC Directions, 2025, how is the term ‘Aadhaar number’ defined?",
+    "response": "‘Aadhaar number’ shall have the meaning assigned to it in clause (a) of section 2 of the Aadhaar (Targeted Delivery of Financial and Other Subsidies, Benefits and Services) Act, 2016 (18 of 2016)."
+  },
+  {
+    "instruction": "What statutes are referred to by the terms ‘Act’ and ‘Rules’ in the RBI KYC Directions, 2025?",
+    "response": "‘Act’ and ‘Rules’ mean the Prevention of Money‑Laundering Act, 2002 and the Prevention of Money‑Laundering (Maintenance of Records) Rules, 2005, respectively, and amendments thereto."
+  },
+  {
+    "instruction": "Which legal provisions empower the RBI to issue the Commercial Banks – Know Your Customer Directions, 2025?",
+    "response": "The RBI issues the directions under the powers conferred by sections 35A of the Banking Regulation Act, 1949; section 10(2) read with section 18 of the Payment and Settlement Systems Act 2007 (Act 51 of 2007); section 11(1) of the Foreign Exchange Management Act, 1999; Rule 9(14) of the Prevention of Money‑Laundering (Maintenance of Records) Rules, 2005; and all other laws enabling the Reserve Bank in this regard."
+  }
+]

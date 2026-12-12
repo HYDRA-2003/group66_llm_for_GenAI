@@ -1,0 +1,42 @@
+[
+  {
+    "instruction": "Under the FATF Recommendations, what year did the FATF expand its mandate to include the funding of terrorist acts and create the Special Recommendations on Terrorist Financing?",
+    "response": "In October 2001 the FATF expanded its mandate to deal with the issue of the funding of terrorist acts and terrorist organisations, and took the important step of creating the Eight (later expanded to Nine) Special Recommendations on Terrorist Financing."
+  },
+  {
+    "instruction": "According to the FATF Recommendations, which specific Recommendations are unique to terrorist financing and where are they listed?",
+    "response": "The Recommendations that are unique to terrorist financing are set out in Section C of the FATF Recommendations and are Recommendation 5 (the criminalisation of terrorist financing); Recommendation 6 (targeted financial sanctions related to terrorism & terrorist financing); and Recommendation 8 (measures to prevent the misuse of nonprofit organisations)."
+  },
+  {
+    "instruction": "What is the purpose of Recommendation 7 introduced by the FATF in 2008?",
+    "response": "Recommendation 7 was adopted to ensure consistent and effective implementation of targeted financial sanctions when these are called for by the UN Security Council, addressing the financing of proliferation of weapons of mass destruction."
+  },
+  {
+    "instruction": "How many countries have endorsed the FATF Recommendations and Special Recommendations as the international standard for AML/CFT?",
+    "response": "The FATF Recommendations, together with the Special Recommendations, have been endorsed by over 180 countries and are universally recognised as the international standard for anti‑money laundering and countering the financing of terrorism (AML/CFT)."
+  },
+  {
+    "instruction": "What does Recommendation 1 of the FATF Recommendations require countries to do regarding risk assessment?",
+    "response": "Recommendation 1 requires countries to identify, assess, and understand the money laundering and terrorist financing risks for the country, designate an authority or mechanism to coordinate actions to assess risks, and apply a risk‑based approach to ensure measures are proportionate to the identified risks."
+  },
+  {
+    "instruction": "According to the FATF, what is the role of the risk‑based approach (RBA) in AML/CFT regimes?",
+    "response": "The risk‑based approach should be an essential foundation to efficient allocation of resources across the AML/CFT regime and the implementation of risk‑based measures throughout the FATF Recommendations, ensuring that preventive measures are proportionate to the nature of risks."
+  },
+  {
+    "instruction": "What are the components of the FATF Standards as described in the text?",
+    "response": "The FATF Standards comprise the Recommendations themselves and their Interpretive Notes, together with the applicable definitions in the Glossary."
+  },
+  {
+    "instruction": "How are the FATF Standards assessed for compliance by member countries?",
+    "response": "Implementation of the FATF Standards is assessed rigorously through Mutual Evaluation processes and through the assessment processes of the International Monetary Fund and the World Bank, using the FATF’s common assessment methodology."
+  },
+  {
+    "instruction": "What types of additional FATF documents are provided for guidance but are not mandatory for compliance assessment?",
+    "response": "The FATF also produces Guidance, Best Practice Papers, and other advice; these documents are not mandatory for assessing compliance with the Standards, though countries may find them valuable when implementing the FATF Standards."
+  },
+  {
+    "instruction": "What commitment does the FATF make regarding dialogue with external stakeholders?",
+    "response": "The FATF is committed to maintaining a close and constructive dialogue with the private sector, civil society and other interested parties, as important partners in ensuring the integrity of the financial system."
+  }
+]

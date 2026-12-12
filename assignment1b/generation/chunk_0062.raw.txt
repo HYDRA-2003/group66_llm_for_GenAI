@@ -1,0 +1,42 @@
+[
+  {
+    "instruction": "Under the Reserve Bank of India (Commercial Banks - Credit Cards and Debit Cards: Issuance and Conduct) Directions, 2025, what is the short title and the commencement date of these Directions?",
+    "response": "The Directions shall be called the Reserve Bank of India (Commercial Banks - Credit Cards and Debit Cards: Issuance and Conduct) Directions, 2025 and they come into force with immediate effect."
+  },
+  {
+    "instruction": "According to the RBI Directions 2025, which entities are excluded from the definition of ‘Commercial Banks’?",
+    "response": "The definition excludes Small Finance Banks, Payment Banks, and Local Area Banks."
+  },
+  {
+    "instruction": "In the RBI Directions 2025, how is an ‘Add‑on Credit Card’ defined?",
+    "response": "An Add‑on Credit Card is a supplementary credit card to the principal or primary credit card, issued to persons with a predefined relationship with the primary cardholder, within the credit limits and liability of the latter, subject to terms and conditions stipulated by the card‑issuer."
+  },
+  {
+    "instruction": "What does the RBI Directions 2025 specify as the meaning of ‘Annual Percentage Rate’?",
+    "response": "Annual Percentage Rate is the annual cost of credit to the cardholder which includes interest rate and all other charges associated with the credit card under different scenarios based on card features."
+  },
+  {
+    "instruction": "Define ‘Billing Cycle / Billing Period’ as per the RBI Directions 2025.",
+    "response": "Billing Cycle / Billing Period is the regular length of time between closing dates of two consecutive bills raised by the card‑issuer."
+  },
+  {
+    "instruction": "How does the RBI Directions 2025 describe a ‘Charge Card’?",
+    "response": "A Charge Card is a type of credit card where the user must pay the billed amount in full on the due date after the billing cycle, and no rolling over of credit to the next billing cycle is permitted."
+  },
+  {
+    "instruction": "What is the definition of ‘Co‑branded Card’ in the RBI Directions 2025?",
+    "response": "A Co‑branded Card is a card that is issued jointly by a card‑issuer and a co‑branding entity bearing the names of both the partnering entities."
+  },
+  {
+    "instruction": "According to the RBI Directions 2025, what does ‘Convenience Fee’ refer to?",
+    "response": "Convenience Fee is a fixed or pro‑rata charge on use of credit / debit cards as one of the alternative forms of payment which is not ordinarily accepted vis‑à‑vis other forms of payment."
+  },
+  {
+    "instruction": "What is meant by ‘Interest‑Free Credit Period’ in the RBI Directions 2025?",
+    "response": "Interest‑Free Credit Period is the time period from the date of transaction to the due date of payment, wherein interest‑free payment can be made, subject to the payment of entire outstanding on or before the payment due date by the cardholder."
+  },
+  {
+    "instruction": "How does the RBI Directions 2025 define a ‘Debit Card’?",
+    "response": "A Debit Card is a physical or virtual payment instrument containing a means of identification, linked to a Savings Bank / Current Account which can be used to withdraw cash, make online payments, do PoS terminal / QR code transactions, fund transfer, etc., subject to prescribed terms and conditions."
+  }
+]

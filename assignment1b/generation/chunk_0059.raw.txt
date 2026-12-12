@@ -1,0 +1,42 @@
+[
+  {
+    "instruction": "Under the SEBI LODR Regulations 2015, what is the time limit for a listed entity to issue a letter of confirmation, receipt, or advice in dematerialised form after lodgement?",
+    "response": "The listed entity must issue the letter of confirmation, receipt, or advice in dematerialised form within a period of thirty days from the date of such lodgement."
+  },
+  {
+    "instruction": "According to the SEBI LODR Regulations 2015, how must a listed entity issue securities for a Scheme of Arrangement or any sub‑division, split or consolidation?",
+    "response": "The listed entity shall issue securities only in dematerialised form, and must open a separate demat account for investors who do not have a demat account."
+  },
+  {
+    "instruction": "What procedural requirement does the SEBI LODR Regulations 2015 impose on a listed entity when dealing with unclaimed securities or securities lying in an escrow account?",
+    "response": "The listed entity shall comply with the procedural requirements specified in Schedule VI while dealing with securities issued pursuant to a public issue or any other issue, physical or otherwise, that remain unclaimed and/or are lying in the escrow account, as applicable."
+  },
+  {
+    "instruction": "Under the SEBI LODR Regulations 2015, when can a listed entity process a request for transfer of securities?",
+    "response": "Requests for effecting transfer of securities shall not be processed unless the securities are held in dematerialised form with a depository."
+  },
+  {
+    "instruction": "What does the SEBI LODR Regulations 2015 state about transmission or transposition of securities held in physical or dematerialised form?",
+    "response": "Transmission or transposition of securities held in physical or dematerialised form shall be effected only in dematerialised form, except that clause (a) does not prevent registration of transfers executed before April 01, 2019 and still held in physical form, subject to conditions specified by the Board."
+  },
+  {
+    "instruction": "According to the SEBI LODR Regulations 2015, what is the deadline for a listed entity to submit information regarding loss of share certificates and issuance of duplicate certificates to the stock exchange (prior to its omission)?",
+    "response": "The listed entity shall submit the information to the stock exchange within two days of its getting information."
+  },
+  {
+    "instruction": "What restriction does the SEBI LODR Regulations 2015 place on registering a transfer when a statutory prohibition or attachment exists?",
+    "response": "The listed entity shall not register the transfer when any statutory prohibition or any attachment or prohibitory order of a competent authority restrains it from transferring the securities from the name of the transferor(s)."
+  },
+  {
+    "instruction": "Under the SEBI LODR Regulations 2015, what must a listed entity do if the transferor objects to a transfer and serves a prohibitory court order?",
+    "response": "The listed entity shall not register the transfer in the name of the transferee(s) when the transferor objects, provided that the transferor serves a prohibitory order of a Court of competent jurisdiction within sixty working days of raising the objection."
+  },
+  {
+    "instruction": "What timeline does the SEBI LODR Regulations 2015 prescribe for a listed entity to issue certificates, receipts, or advices, or to raise an objection, after receiving a proper transfer request (prior to omission)?",
+    "response": "The listed entity shall issue certificates, receipts, or advices, or raise any valid objection or intimation within fifteen days from the date of receipt of the request for transfer."
+  },
+  {
+    "instruction": "According to the SEBI LODR Regulations 2015 (prior to omission), within how many days must transmission requests be processed after receipt of the specified documents?",
+    "response": "Transmission requests must be processed within seven days after receipt of the specified documents."
+  }
+]

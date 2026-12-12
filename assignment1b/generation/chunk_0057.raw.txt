@@ -1,0 +1,42 @@
+[
+  {
+    "instruction": "Under the RBI KYC Commercial Banks 2025 instructions, what must the ordering bank ensure for all cross‑border and qualifying domestic wire transfers?",
+    "response": "The ordering bank shall ensure that all cross‑border and qualifying domestic wire transfers contain required and accurate originator information and required beneficiary information as indicated in the instructions."
+  },
+  {
+    "instruction": "According to the RBI KYC Commercial Banks 2025, when must the ordering bank perform Customer Identification for a non‑account holder?",
+    "response": "Customer Identification shall be made if a customer, who is not an account holder of the ordering bank, is intentionally structuring domestic wire transfers below ₹50,000 to avoid reporting or monitoring."
+  },
+  {
+    "instruction": "What action must the ordering bank take if it cannot comply with the originator and beneficiary information requirements for a wire transfer under the RBI KYC Commercial Banks 2025?",
+    "response": "The ordering bank shall not execute the wire transfer if it is not able to comply with the requirements stipulated in the paragraph."
+  },
+  {
+    "instruction": "Under the RBI KYC Commercial Banks 2025, how long must an intermediary bank retain originator or beneficiary information when technical limitations prevent it from remaining with a related domestic wire transfer?",
+    "response": "The intermediary bank shall keep a record, for at least five years, of all the information received from the ordering financial institution or another intermediary bank."
+  },
+  {
+    "instruction": "What risk‑based policies must an intermediary bank have according to the RBI KYC Commercial Banks 2025 when dealing with wire transfers lacking required information?",
+    "response": "The intermediary bank shall have effective risk‑based policies and procedures for determining when to execute, reject, or suspend a wire transfer lacking required originator or beneficiary information, and for the appropriate follow‑up action including seeking further information and reporting to FIU‑IND if the transaction is suspicious."
+  },
+  {
+    "instruction": "According to the RBI KYC Commercial Banks 2025, what monitoring measures should a beneficiary bank apply to identify cross‑border wire transfers that lack required information?",
+    "response": "The beneficiary bank shall take reasonable measures, including post‑event monitoring or real‑time monitoring where feasible, to identify cross‑border wire transfers and qualifying domestic wire transfers that lack required originator or beneficiary information."
+  },
+  {
+    "instruction": "What obligations does the RBI KYC Commercial Banks 2025 impose on a bank that controls both the ordering and beneficiary sides of a wire transfer?",
+    "response": "The bank shall take into account all information from both sides to determine whether an STR has to be filed, and file an STR with FIU, in accordance with the PML Rules, if a transaction is found to be suspicious."
+  },
+  {
+    "instruction": "Under the RBI KYC Commercial Banks 2025, what must a bank do regarding agreements with unregulated entities involved in wire transfers within three months?",
+    "response": "Existing agreements or arrangements with unregulated entities shall be reviewed within three months to ensure that they provide for unhindered flow of complete wire transfer information, stipulate the obligations under the wire transfer instructions, and include a termination clause if the entities cannot support the information requirements."
+  },
+  {
+    "instruction": "What prohibition does the RBI KYC Commercial Banks 2025 place on banks concerning designated persons and entities in cross‑border transactions?",
+    "response": "The bank is prohibited from conducting transactions with designated persons and entities and must ensure, in addition to compliance with Chapter IX of the Directions, that they do not process cross‑border transactions of designated persons and entities."
+  },
+  {
+    "instruction": "According to the RBI KYC Commercial Banks 2025, what record‑management requirement applies to complete originator and beneficiary information for wire transfers?",
+    "response": "Complete originator and beneficiary information relating to wire transfers shall be preserved by the bank involved in the wire transfer, in accordance with paragraph 50 of the Directions."
+  }
+]

@@ -1,0 +1,42 @@
+[
+  {
+    "instruction": "Under the BIS Basel III Framework 2011, what are the minimum original maturity requirements for an instrument to be included in Tier 2 capital?",
+    "response": "The instrument must have a minimum original maturity of at least five years."
+  },
+  {
+    "instruction": "According to the BIS Basel III Framework 2011, can a Tier 2 instrument be callable before five years have elapsed?",
+    "response": "No, the instrument may be callable at the initiative of the issuer only after a minimum of five years."
+  },
+  {
+    "instruction": "Under the BIS Basel III Framework 2011, what supervisory approval is required for a bank to exercise a call option on a Tier 2 instrument after five years?",
+    "response": "To exercise a call option a bank must receive prior supervisory approval."
+  },
+  {
+    "instruction": "In the BIS Basel III Framework 2011, what conditions must a bank meet before exercising a call on a Tier 2 instrument?",
+    "response": "The bank must either replace the called instrument with capital of the same or better quality under sustainable income conditions, or demonstrate that its capital position remains well above the regulator’s prescribed minimum requirement after the call."
+  },
+  {
+    "instruction": "According to the BIS Basel III Framework 2011, are Tier 2 instruments allowed to have credit‑sensitive dividend features?",
+    "response": "No, the instrument cannot have a credit sensitive dividend feature, i.e., a dividend/coupon that is reset periodically based in whole or in part on the banking organisation’s credit standing."
+  },
+  {
+    "instruction": "Under the BIS Basel III Framework 2011, may the bank or a related party that the bank controls purchase a Tier 2 instrument?",
+    "response": "Neither the bank nor a related party over which the bank exercises control or significant influence can have purchased the instrument, nor can the bank directly or indirectly have funded the purchase of the instrument."
+  },
+  {
+    "instruction": "In the BIS Basel III Framework 2011, what is the treatment of proceeds if a Tier 2 instrument is issued by a special purpose vehicle (SPV) rather than an operating entity or holding company?",
+    "response": "If the instrument is not issued out of an operating entity or the holding company in the consolidated group (e.g., an SPV), proceeds must be immediately available without limitation to an operating entity or the holding company in the consolidated group in a form that meets or exceeds all other criteria for inclusion in Tier 2 Capital."
+  },
+  {
+    "instruction": "According to the BIS Basel III Framework 2011, what are the subordination requirements for a Tier 2 instrument?",
+    "response": "The instrument must be subordinated to depositors and general creditors of the bank."
+  },
+  {
+    "instruction": "Under the BIS Basel III Framework 2011, can a Tier 2 instrument be secured or guaranteed by the issuer or a related entity?",
+    "response": "No, the instrument must be neither secured nor covered by a guarantee of the issuer or related entity or any arrangement that legally or economically enhances the seniority of the claim vis‑à‑vis depositors and general bank creditors."
+  },
+  {
+    "instruction": "In the BIS Basel III Framework 2011, what is the amortisation requirement for Tier 2 instruments in the five years before maturity?",
+    "response": "Recognition in regulatory capital in the remaining five years before maturity will be amortised on a straight line basis."
+  }
+]

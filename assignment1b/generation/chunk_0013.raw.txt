@@ -1,0 +1,42 @@
+[
+  {
+    "instruction": "Under FATF Recommendation 2012, what is the maximum de‑minimis threshold that countries may adopt for domestic payments or value transfers?",
+    "response": "Countries may adopt a de‑minimis threshold no higher than USD/EUR 1 000 for domestic payments or value transfers."
+  },
+  {
+    "instruction": "According to FATF Recommendation 2012, what information must be included for domestic payments or value transfers that are below the de‑minimis threshold?",
+    "response": "For transfers below the threshold, financial institutions must include (a) the name of the originator and (b) the account number of the originator, or a unique transaction reference number that permits tracing to the originator or beneficiary."
+  },
+  {
+    "instruction": "Under FATF Recommendation 2012, within how many business days must the ordering financial institution provide requested information to the beneficiary or competent authorities?",
+    "response": "The ordering financial institution must make the information available within three business days of receiving the request."
+  },
+  {
+    "instruction": "What information is required to accompany cross‑border payments or value transfers according to FATF Recommendation 2012 paragraph 9?",
+    "response": "The required information includes the originator’s name, account number (or unique transaction reference number), address, date of birth if a natural person, and for legal persons the BIC, LEI, or unique official identifier."
+  },
+  {
+    "instruction": "Under FATF Recommendation 2012, what information must accompany card‑based transfers for purchases of goods or services?",
+    "response": "The credit, debit, or prepaid card number must accompany all such transfers, and the name and location of the card‑issuing and merchant‑acquiring financial institutions should be made available upon request."
+  },
+  {
+    "instruction": "According to FATF Recommendation 2012, what is the information requirement for domestic cash withdrawals?",
+    "response": "No information beyond the account number or card number is required to accompany domestic cash withdrawals."
+  },
+  {
+    "instruction": "Under FATF Recommendation 2012, are originator details required for financial institution‑to‑financial institution transfers where both parties act on their own behalf?",
+    "response": "No information is required to accompany financial institution‑to‑financial institution transfers and settlements when both originator and beneficiary are financial institutions acting on their own behalf."
+  },
+  {
+    "instruction": "What exemption does FATF Recommendation 2012 provide for batch files containing several cross‑border payments from a single originator?",
+    "response": "Batch files may be exempt from paragraphs 8 and 9 if they include the originator’s account number or unique transaction reference number, contain accurate originator information, and full beneficiary information that is fully traceable within the beneficiary country."
+  },
+  {
+    "instruction": "In FATF Recommendation 2012, what should be provided when the originator’s full date of birth is unavailable?",
+    "response": "When the full date of birth is not available, only the year of birth is required."
+  },
+  {
+    "instruction": "According to FATF Recommendation 2012, what information must be included when funds are drawn from a financial institution other than the ordering financial institution?",
+    "response": "The account number and the name of the financial institution from which the funds are drawn must be included."
+  }
+]

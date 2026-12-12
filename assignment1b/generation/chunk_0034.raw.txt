@@ -1,0 +1,42 @@
+[
+  {
+    "instruction": "Under the SEBI Insider Trading Regulations 2015, how is “employee” defined for the purpose of this Chapter?",
+    "response": "“Employee” means any individual who during employment may become privy to information relating to violation of insider trading laws and files a Voluntary Information Disclosure Form, and is a director, partner, regular or contractual employee, but does not include an advocate."
+  },
+  {
+    "instruction": "What does Regulation 7J(1) state about terms in agreements that preclude persons from submitting information to the Board?",
+    "response": "Any term in an agreement (oral or written) or Code of Conduct is void insofar as it purports to preclude any person, other than an advocate, from submitting to the Board information relating to a violation of securities laws that has occurred, is occurring or is reasonably believed to occur."
+  },
+  {
+    "instruction": "According to Regulation 7K(1), does the SEBI Insider Trading Regulations provide amnesty or immunity to an Informant for securities law violations?",
+    "response": "No, nothing in these regulations shall be deemed to provide any amnesty or immunity to an Informant for violation of securities law."
+  },
+  {
+    "instruction": "What factors may the Board consider when determining the penalty for an Informant under Regulation 7K(2)?",
+    "response": "The Board may take into account the co‑operation rendered by the Informant in the final determination of any penalty, sanction, direction or settlement."
+  },
+  {
+    "instruction": "Under Regulation 7K(4), what option is available to an Informant who faces enforcement action after filing a Voluntary Information Disclosure Form?",
+    "response": "The Informant may file an application seeking settlement with confidentiality under Chapter IX of the Securities and Exchange Board of India (Settlement Proceedings) Regulations, 2018, at any time thereafter."
+  },
+  {
+    "instruction": "What penalties may an employer face for violating Chapter 7, as per Regulation 7K(3)?",
+    "response": "An employer may be liable for penalty, debarment, suspension, and/or criminal prosecution by the Board, but the regulations do not require the Board to direct reinstatement or compensation by the employer."
+  },
+  {
+    "instruction": "What is the role of the Informant Incentive Committee according to Regulation 7L(2)?",
+    "response": "The Committee gives the Board recommendations on i) eligibility of Informant for reward, ii) determination under regulations 7E and 7G, and iii) any other issues relating to Informant as the Board may require."
+  },
+  {
+    "instruction": "What items must the Board upload on its website under Regulation 7M(1)?",
+    "response": "The Board must upload i) the annual report of the Office of Informant Protection, ii) a press release that an intimation to the Informant has been issued under Regulation 7D, iii) a press release that a Reward has been paid and the amount of Monetary Sanctions recovered, and iv) the Order issuing the Reward."
+  },
+  {
+    "instruction": "Can an employer require an employee to notify it of a Voluntary Information Disclosure Form filed with the Board, according to the Explanation to Regulation 7J?",
+    "response": "No, no employer shall require an employee to notify him of any Voluntary Information Disclosure Form filed with the Board or to seek prior permission, consent, or guidance from any person engaged by the employer before or after such filing."
+  },
+  {
+    "instruction": "What protection does Regulation 7K(2) provide to an Informant who believes they have faced retaliation by their employer?",
+    "response": "The Informant may approach the competent court or tribunal for appropriate relief without restriction from these regulations."
+  }
+]

@@ -1,0 +1,42 @@
+[
+  {
+    "instruction": "Under the BIS Basel III Framework 2011, how is Mi defined for IMM banks?",
+    "response": "Mi is the effective maturity of the transactions with counterparty ‘i’ and for IMM banks it is calculated as per Annex 4, paragraph 38 of the Basel Accord."
+  },
+  {
+    "instruction": "According to the BIS Basel III Framework 2011, what is the formula for the full maturity adjustment function when a bank cannot demonstrate rating migration effects to its national supervisor?",
+    "response": "The full maturity adjustment function is given by the formula (1 – 1.5 × b)^‑1 × (1 + (M – 2.5) × b)."
+  },
+  {
+    "instruction": "In the BIS Basel III Framework 2011, what are the two components used to calculate the total CCR capital charge for banks with IMM approval and market‑risk internal‑models approval for the specific interest‑rate risk of bonds?",
+    "response": "The total CCR capital charge is the sum of (i) the higher of its IMM capital charge based on current or stressed parameter calibrations for EAD, and (ii) the advanced CVA risk capital charge determined pursuant to paragraphs 98 to 103."
+  },
+  {
+    "instruction": "What definition does the BIS Basel III Framework 2011 give for “Outstanding EAD” for a given OTC derivative counterparty?",
+    "response": "Outstanding EAD is defined as the greater of zero and the difference between the sum of EADs across all netting sets with the counterparty and the credit valuation adjustment (CVA) for that counterparty already recognised as an incurred write‑down."
+  },
+  {
+    "instruction": "According to the BIS Basel III Framework 2011, how are rating weights (wi) assigned based on external ratings for the purpose of index hedge treatment?",
+    "response": "The weights are: AAA 0.7%, AA 0.7%, A 0.8%, BBB 1.0%, BB 2.0%, B 3.0%, CCC 10.0%."
+  },
+  {
+    "instruction": "Under the BIS Basel III Framework 2011, what is the treatment of the reduction of EAD by incurred CVA losses when calculating the CVA risk capital charge?",
+    "response": "The reduction of EAD by incurred CVA losses does not apply to the determination of the CVA risk capital charge."
+  },
+  {
+    "instruction": "In the BIS Basel III Framework 2011, what are the two components for banks with IMM approval but without Specific Risk VaR approval for bonds?",
+    "response": "The total CCR capital charge is the sum of (i) the higher of the IMM capital charge based on current or stressed parameter calibrations for EAD, and (ii) the standardised CVA risk capital charge determined by paragraph 104."
+  },
+  {
+    "instruction": "According to the BIS Basel III Framework 2011, how is Mind calculated when there is more than one index hedge position?",
+    "response": "Mind is the notional weighted average maturity of the index hedge positions."
+  },
+  {
+    "instruction": "What does paragraph 57 of Annex 4 in Basel II get revised to, as stated in the BIS Basel III Framework 2011?",
+    "response": "Paragraph 57 of Annex 4 in Basel II will be revised as follows: 57."
+  },
+  {
+    "instruction": "For non‑IMM banks, how is Mi determined under the BIS Basel III Framework 2011, and is there a cap on its value?",
+    "response": "Mi is the notional weighted average maturity referred to in the third bullet point of paragraph 320, and it should not be capped at 5 years."
+  }
+]

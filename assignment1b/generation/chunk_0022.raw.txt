@@ -1,0 +1,42 @@
+[
+  {
+    "instruction": "Under the SEBI Insider Trading Regulations 2015, what approval and disclosure requirements apply to an irrevocable trading plan before trades commence?",
+    "response": "The irrevocable trading plan must be approved by the Compliance Officer and disclosed on the Stock Exchange platform or in any other manner specified by the Board, at least sixty days before the commencement of trades."
+  },
+  {
+    "instruction": "According to the SEBI Insider Trading Regulations 2015, what is the minimum trading period for each irrevocable trading plan and are overlapping plans allowed?",
+    "response": "The trading period for each plan shall be at least six months with no overlapping of different trading plans."
+  },
+  {
+    "instruction": "Under the SEBI Insider Trading Regulations 2015, within what timeframe must Designated Persons report transactions in mutual fund units that exceed the thresholds specified by the Board?",
+    "response": "The concerned person must report the transaction to the Compliance Officer of the asset management company within two business days from the date of transaction."
+  },
+  {
+    "instruction": "In the SEBI Insider Trading Regulations 2015, what types of transactions are exempt from the reporting requirement for Designated Persons?",
+    "response": "No reporting is required if the transaction was pursuant to a subscription/investment in mutual fund units under the mandatory “Alignment of interest of Key Employees (‘Designated Employees’) of Asset Management Companies with the Unitholders” requirement, or if it involves trading in overnight schemes, Index funds and Exchange Traded Funds."
+  },
+  {
+    "instruction": "According to the SEBI Insider Trading Regulations 2015, how often must an asset management company disclose aggregated holdings of Designated Persons, trustees and their immediate relatives?",
+    "response": "The asset management company shall disclose the details on a quarterly basis, on a date specified by the Board, on the platform of Stock Exchanges or in any other manner as may be specified by the Board."
+  },
+  {
+    "instruction": "Under the SEBI Insider Trading Regulations 2015, who bears the onus of establishing that connected persons were not in possession of unpublished price sensitive information?",
+    "response": "The onus is on the connected persons themselves; for other persons, the onus is on the Board."
+  },
+  {
+    "instruction": "What does the SEBI Insider Trading Regulations 2015 require the board of directors of every asset management company to ensure regarding a code of conduct?",
+    "response": "The board must ensure that the chief executive officer or managing director formulates a code of conduct, with board approval, to regulate, monitor and report dealings in mutual fund units by Designated Persons and their immediate relatives, adopting the minimum standards set out in Schedule B1."
+  },
+  {
+    "instruction": "Who are classified as “fiduciaries” under Schedule C of the SEBI Insider Trading Regulations 2015?",
+    "response": "Professional firms such as auditors, accountancy firms, law firms, analysts, consultants, banks, valuation agencies, fund accountants, assisting or advising Asset Management Companies, Trustees, Registrars and share transfer agents, Custodians and Credit Rating Agencies are collectively referred to as “fiduciaries”."
+  },
+  {
+    "instruction": "According to the SEBI Insider Trading Regulations 2015, what must every asset management company, intermediary and other persons formulating a code of conduct do regarding compliance oversight?",
+    "response": "They must identify and designate a compliance officer to administer the code of conduct and other requirements under these regulations."
+  },
+  {
+    "instruction": "Under the SEBI Insider Trading Regulations 2015, which individuals are to be specified as Designated Persons in the code of conduct?",
+    "response": "The board of directors and trustees, in consultation with the compliance officer, shall include the Head of the asset management company (CEO/MD/President or any other name), Directors of the asset management company or the trustee company, among others, based on role, function, access to unpublished price sensitive information, seniority and professional designation."
+  }
+]

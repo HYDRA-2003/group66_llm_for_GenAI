@@ -1,0 +1,42 @@
+[
+  {
+    "instruction": "Under the SEBI LODR Regulations 2015, what is the minimum number of members and composition requirements for the Risk Management Committee?",
+    "response": "The Risk Management Committee shall have a minimum of three members, with a majority being members of the board of directors, including at least one independent director; if the listed entity has outstanding SR equity shares, at least two thirds of the committee shall comprise independent directors."
+  },
+  {
+    "instruction": "According to the SEBI LODR Regulations 2015, how often must the Risk Management Committee meet in a financial year?",
+    "response": "The Risk Management Committee shall meet at least twice in a financial year."
+  },
+  {
+    "instruction": "What is the quorum requirement for a meeting of the Risk Management Committee under the SEBI LODR Regulations 2015?",
+    "response": "The quorum shall be either two members or one third of the members of the committee, whichever is higher, and must include at least one member of the board of directors."
+  },
+  {
+    "instruction": "Under the SEBI LODR Regulations 2015, what is the maximum interval allowed between two consecutive Risk Management Committee meetings?",
+    "response": "Not more than two hundred and ten days shall elapse between any two consecutive meetings of the Risk Management Committee."
+  },
+  {
+    "instruction": "What specific function must the Risk Management Committee cover as mandated by the SEBI LODR Regulations 2015?",
+    "response": "The committee’s functions shall specifically cover cyber security."
+  },
+  {
+    "instruction": "To which entities do the provisions of the Risk Management Committee regulation apply according to the SEBI LODR Regulations 2015?",
+    "response": "The provisions apply to the top 1000 listed entities and to a ‘high value debt listed entity’."
+  },
+  {
+    "instruction": "What powers are granted to the Risk Management Committee under the SEBI LODR Regulations 2015?",
+    "response": "The committee may seek information from any employee, obtain outside legal or other professional advice, and secure attendance of outsiders with relevant expertise if it considers necessary."
+  },
+  {
+    "instruction": "What are the requirements for a vigil mechanism under the SEBI LODR Regulations 2015?",
+    "response": "The listed entity shall formulate a vigil mechanism (whistle blower policy) for directors and employees to report genuine concerns, providing safeguards against victimisation and direct access to the chairperson of the audit committee in appropriate or exceptional cases."
+  },
+  {
+    "instruction": "How often must a listed entity review and update its policy on materiality of related party transactions under the SEBI LODR Regulations 2015?",
+    "response": "The policy shall be reviewed by the board of directors at least once every three years and updated accordingly."
+  },
+  {
+    "instruction": "According to the SEBI LODR Regulations 2015, when is a related party transaction considered material?",
+    "response": "A transaction with a related party is considered material if the transaction(s) to be entered into individually or taken together with previous transactions exceed the clear threshold limits duly approved by the board of directors."
+  }
+]

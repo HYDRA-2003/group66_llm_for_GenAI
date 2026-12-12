@@ -1,0 +1,42 @@
+[
+  {
+    "instruction": "Under the Basel III Framework, what is the primary objective of the Liquidity Coverage Ratio (LCR)?",
+    "response": "The LCR is intended to promote resilience to potential liquidity disruptions over a thirty‑day horizon by ensuring that global banks have sufficient unencumbered, high‑quality liquid assets to offset net cash outflows under an acute short‑term stress scenario."
+  },
+  {
+    "instruction": "According to the Basel III Framework, what time horizon does the Net Stable Funding Ratio (NSFR) cover?",
+    "response": "The NSFR has a time horizon of one year and is developed to provide a sustainable maturity structure of assets and liabilities."
+  },
+  {
+    "instruction": "What are the five stress assumptions specified for the Liquidity Coverage Ratio scenario in the Basel III Framework?",
+    "response": "The scenario assumes a significant downgrade of the institution’s public credit rating, a partial loss of deposits, a loss of unsecured wholesale funding, a significant increase in secured funding haircuts, and increases in derivative collateral calls and substantial calls on contractual and non‑contractual off‑balance‑sheet exposures, including committed credit and liquidity facilities."
+  },
+  {
+    "instruction": "Under the Basel III Framework, what characteristics must high‑quality liquid assets (HQLA) have for the LCR?",
+    "response": "HQLA held in the stock must be unencumbered, liquid in markets during a time of stress, and, ideally, be central bank eligible."
+  },
+  {
+    "instruction": "What does the Basel III Framework identify as the purpose of introducing globally harmonised liquidity standards?",
+    "response": "The standards establish minimum requirements and promote an international level playing field to help prevent a competitive race to the bottom and to reinforce a strong liquidity base alongside strong capital requirements."
+  },
+  {
+    "instruction": "According to the Basel III Framework, what two separate objectives do the LCR and NSFR aim to achieve?",
+    "response": "The LCR promotes short‑term resilience by ensuring sufficient high‑quality liquid resources to survive a one‑month acute stress scenario, while the NSFR promotes longer‑term resilience by incentivising banks to fund activities with more stable sources of funding over a one‑year horizon."
+  },
+  {
+    "instruction": "What regulatory gap did the Basel Committee aim to fill by developing the liquidity standards described in the Basel III Framework?",
+    "response": "Prior to the framework, there were no internationally harmonised standards for liquidity, so the Committee introduced globally harmonised liquidity standards to provide minimum requirements and supervisory consistency."
+  },
+  {
+    "instruction": "In the Basel III Framework, what are the main components of the liquidity framework besides the LCR and NSFR?",
+    "response": "The framework includes two minimum standards for funding liquidity (the LCR and NSFR) and a set of monitoring metrics to improve cross‑border supervisory consistency."
+  },
+  {
+    "instruction": "What does the Basel III Framework state about the role of capital incentives related to central counterparties?",
+    "response": "The framework includes capital incentives for banks to use central counterparties for over‑the‑counter derivatives as part of measures to mitigate firm‑level exposure risks."
+  },
+  {
+    "instruction": "According to the Basel III Framework, what types of exposures are subject to higher capital requirements?",
+    "response": "Higher capital requirements apply to trading and derivative activities, complex securitisations and off‑balance‑sheet exposures (e.g., structured investment vehicles), and inter‑financial sector exposures."
+  }
+]

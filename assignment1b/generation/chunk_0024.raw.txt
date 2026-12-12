@@ -1,0 +1,42 @@
+[
+  {
+    "instruction": "Under the BIS Basel III Framework 2011, how is the correlation parameter (R) calculated for exposures not in default?",
+    "response": "Correlation (R) = 0.12 × (1 – EXP(-50 × PD)) / (1 – EXP(-50)) + 0.24 × [1 – (1 – EXP(-50 × PD)) / (1 – EXP(-50))]."
+  },
+  {
+    "instruction": "According to the BIS Basel III Framework 2011, what is the formula for the maturity adjustment (b)?",
+    "response": "Maturity adjustment (b) = (0.11852 – 0.05478 × ln(PD))^2."
+  },
+  {
+    "instruction": "In the BIS Basel III Framework 2011, what is the capital requirement (K) formula for a non‑defaulted exposure?",
+    "response": "K = [LGD × N[(1 – R)^-0.5 × G(PD) + (R / (1 – R))^0.5 × G(0.999)] – PD × LGD] × (1 – 1.5 × b)^-1 × (1 + (M – 2.5) × b)."
+  },
+  {
+    "instruction": "How are risk‑weighted assets (RWA) derived from the capital requirement (K) under the BIS Basel III Framework 2011?",
+    "response": "RWA = K × 12.5 × EAD."
+  },
+  {
+    "instruction": "What is the capital requirement (K) for a defaulted exposure according to the BIS Basel III Framework 2011?",
+    "response": "K for a defaulted exposure is the greater of zero and the difference between its LGD and the bank’s best estimate of expected loss."
+  },
+  {
+    "instruction": "Under the BIS Basel III Framework 2011, when is a multiplier of 1.25 applied to the correlation parameter of exposures to financial institutions?",
+    "response": "A multiplier of 1.25 is applied when the regulated financial institution’s total assets are greater than or equal to US $100 billion, using the most recent audited financial statements of the parent and consolidated subsidiaries."
+  },
+  {
+    "instruction": "According to the BIS Basel III Framework 2011, what supervisory floor is imposed for netting sets consisting only of repo‑style transactions that are subject to daily re‑margining?",
+    "response": "A supervisory floor of five business days is imposed for the margin period of risk."
+  },
+  {
+    "instruction": "What supervisory floor does the BIS Basel III Framework 2011 set for all other netting sets subject to daily re‑margining and mark‑to‑market valuation?",
+    "response": "A supervisory floor of ten business days is imposed for the margin period of risk."
+  },
+  {
+    "instruction": "When does the BIS Basel III Framework 2011 require a supervisory floor of 20 business days for the margin period of risk?",
+    "response": "A 20‑day floor applies if a netting set has more than 5,000 trades at any point during a quarter, or if it contains trades with illiquid collateral or OTC derivatives that cannot be easily replaced."
+  },
+  {
+    "instruction": "How does the BIS Basel III Framework 2011 define “illiquid collateral” for the purpose of setting margin period of risk floors?",
+    "response": "Illiquid collateral is characterised by the absence of continuously active markets where a counterparty could obtain multiple price quotations within two or fewer days without moving the market or reflecting a market discount (for collateral) or premium (for an OTC derivative)."
+  }
+]

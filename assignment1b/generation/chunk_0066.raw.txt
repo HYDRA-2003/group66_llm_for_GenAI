@@ -1,0 +1,42 @@
+[
+  {
+    "instruction": "Under the Basel III Framework, what is the minimum Common Equity Tier 1 (CET1) ratio a bank must maintain to avoid the 100% constraint on capital distributions?",
+    "response": "A bank must maintain a CET1 ratio of at least 7% (minimum plus conservation buffer) to avoid the 100% constraint on capital distributions."
+  },
+  {
+    "instruction": "According to the Basel III Framework, what are the capital conservation ratios applicable when a bank's CET1 ratio is between 5.75% and 6.375%?",
+    "response": "When a bank's CET1 ratio is between 5.75% and 6.375%, the minimum capital conservation ratio is 60% of earnings."
+  },
+  {
+    "instruction": "In the Basel III Framework, how are earnings defined for the purpose of calculating capital conservation ratios?",
+    "response": "Earnings are defined as distributable profits calculated prior to the deduction of elements subject to the restriction on distributions, calculated after tax that would have been reported had none of the distributable items been paid, with any tax impact of making such distributions reversed out."
+  },
+  {
+    "instruction": "What items are considered distributions and therefore restricted under the Basel III capital conservation buffer rules?",
+    "response": "Items considered distributions include dividends, share buybacks, discretionary payments on other Tier 1 capital instruments, and discretionary bonus payments to staff; payments that do not deplete CET1, such as certain scrip dividends, are not considered distributions."
+  },
+  {
+    "instruction": "When does the Basel III capital conservation buffer become fully effective, and what is its final level as a percentage of risk‑weighted assets (RWAs)?",
+    "response": "The capital conservation buffer becomes fully effective on 1 January 2019 at a final level of 2.5% of RWAs."
+  },
+  {
+    "instruction": "How does the Basel III Framework phase in the capital conservation buffer between 1 January 2016 and 1 January 2019?",
+    "response": "The buffer starts at 0.625% of RWAs on 1 January 2016 and increases each subsequent year by an additional 0.625 percentage points, reaching 2.5% of RWAs on 1 January 2019."
+  },
+  {
+    "instruction": "Under Basel III, what supervisory discretion is provided regarding banks operating within the capital conservation buffer range?",
+    "response": "Supervisors may impose time limits on banks operating within the buffer range on a case‑by‑case basis and must ensure banks’ capital plans aim to rebuild buffers over an appropriate timeframe."
+  },
+  {
+    "instruction": "According to Basel III, can national supervisors apply the capital conservation buffer regime at the solo level, and why might they choose to do so?",
+    "response": "Yes, national supervisors may apply the regime at the solo level to conserve resources in specific parts of the group, although the framework is intended to be applied at the consolidated level."
+  },
+  {
+    "instruction": "What is the purpose of the counter‑cyclical buffer as described in the Basel III Framework?",
+    "response": "The counter‑cyclical buffer ensures banking sector capital requirements reflect the macro‑financial environment, being deployed when excess aggregate credit growth signals a build‑up of system‑wide risk to protect the system against future losses."
+  },
+  {
+    "instruction": "How is the counter‑cyclical buffer determined for internationally‑active banks under Basel III?",
+    "response": "For internationally‑active banks, the counter‑cyclical buffer is a weighted average of the buffers deployed across all jurisdictions to which the bank has credit exposures."
+  }
+]

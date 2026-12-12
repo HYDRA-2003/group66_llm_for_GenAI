@@ -1,0 +1,42 @@
+[
+  {
+    "instruction": "Under the Basel III Framework, what approach does the Committee support for loss recognition that captures actual losses more transparently and is less procyclical?",
+    "response": "The Committee supports an Expected Loss (EL) approach that captures actual losses more transparently and is also less procyclical than the current “incurred loss” approach."
+  },
+  {
+    "instruction": "According to the Basel III Framework, what is the purpose of the capital conservation framework being introduced by the Committee?",
+    "response": "The purpose is to promote the conservation of capital and the build‑up of adequate buffers above the minimum that can be drawn down in periods of stress, thereby increasing sector resilience and providing a mechanism for rebuilding capital during economic recovery."
+  },
+  {
+    "instruction": "What problem did the Committee identify with banks' distributions at the onset of the financial crisis, and how did it affect system resilience?",
+    "response": "Banks continued large distributions such as dividends, share buy backs and generous compensation despite deteriorating conditions, driven by a collective‑action problem; this reduced individual and sector resilience and increased procyclicality."
+  },
+  {
+    "instruction": "Under the Basel III Framework, when does the counter‑cyclical capital buffer become active and what macro‑prudential goal does it serve?",
+    "response": "The counter‑cyclical buffer is set at zero in normal times and only increases during periods of excessive credit availability, with the goal of protecting the banking sector in periods of excess aggregate credit growth."
+  },
+  {
+    "instruction": "What distinction does the Basel III Framework make between capital measures addressing cyclicality?",
+    "response": "It distinguishes between addressing the cyclicality of the minimum requirement and building additional buffers above that minimum; strong buffers above the minimum are critical even without a cyclical minimum."
+  },
+  {
+    "instruction": "According to the Basel III Framework, what additional loss‑absorbing capacity is expected for systemically important banks beyond minimum standards?",
+    "response": "Systemically important banks should have loss‑absorbing capacity beyond the minimum standards, potentially through capital surcharges, contingent capital, bail‑in debt, liquidity surcharges, tighter large‑exposure restrictions, and enhanced supervision."
+  },
+  {
+    "instruction": "What methodology is the Basel Committee developing to assess systemic importance of financial institutions at a global level?",
+    "response": "The Committee is developing a proposal on a methodology comprising both quantitative and qualitative indicators to assess the systemic importance of financial institutions globally."
+  },
+  {
+    "instruction": "What study is the Basel Committee conducting regarding additional loss absorbency for globally systemic financial institutions?",
+    "response": "The Committee is conducting a study of the magnitude of additional loss absorbency that globally systemic financial institutions should have, along with an assessment of the extent of going‑concern loss absorbency that could be provided by various proposed instruments."
+  },
+  {
+    "instruction": "What timeline does the Basel Committee set for continuing work on systemic risk measures in 2011?",
+    "response": "The Committee will continue its work on these issues in the first half of 2011 in accordance with the processes and timelines set out in the FSB recommendations."
+  },
+  {
+    "instruction": "How does the Basel III Framework describe the relationship between excess credit growth and banking sector losses during a downturn?",
+    "response": "Losses incurred during a downturn preceded by excess credit growth can be extremely large, destabilising the banking sector and potentially exacerbating a downturn in the real economy, highlighting the need for capital defences during periods of excessive credit growth."
+  }
+]

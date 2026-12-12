@@ -1,0 +1,42 @@
+[
+  {
+    "instruction": "Under the SEBI Insider Trading Regulations 2015, what is the maximum timeframe within which a pre‑cleared trade must be executed by a designated person?",
+    "response": "The code of conduct shall specify any reasonable timeframe, which in any event shall not be more than seven trading days, within which trades that have been pre‑cleared have to be executed by the designated person."
+  },
+  {
+    "instruction": "According to the SEBI Insider Trading Regulations 2015, what is the minimum period during which a designated person who is permitted to trade must not execute a contra trade?",
+    "response": "The code of conduct shall specify the period, which in any event shall not be less than six months, within which a designated person who is permitted to trade shall not execute a contra trade."
+  },
+  {
+    "instruction": "Under the SEBI Insider Trading Regulations 2015, what happens to the profits from a contra trade that violates the six‑month restriction?",
+    "response": "If a contra trade is executed in violation of the restriction, the profits from such trade shall be liable to be disgorged for remittance to the Board for credit to the Investor Protection and Education Fund."
+  },
+  {
+    "instruction": "In the SEBI Insider Trading Regulations 2015, are profits from trades pursuant to the exercise of stock options subject to disgorgement under the contra‑trade rule?",
+    "response": "No, the disgorgement provision does not apply to trades pursuant to exercise of stock options."
+  },
+  {
+    "instruction": "What formats must the code of conduct stipulate for reporting under the SEBI Insider Trading Regulations 2015?",
+    "response": "The code of conduct shall stipulate formats for making applications for pre‑clearance, reporting of trades executed, reporting of decisions not to trade after securing pre‑clearance, and for reporting level of holdings in securities at intervals deemed necessary."
+  },
+  {
+    "instruction": "According to the SEBI Insider Trading Regulations 2015, what sanctions may be imposed by a listed company for contravention of the code of conduct?",
+    "response": "The code of conduct shall stipulate sanctions and disciplinary actions, including wage freeze, suspension, recovery, clawback, etc., that may be imposed by the listed company for contravention of the code of conduct."
+  },
+  {
+    "instruction": "Under the SEBI Insider Trading Regulations 2015, to which fund must any amount collected as a sanction be remitted?",
+    "response": "Any amount collected under this clause shall be remitted to the Board for credit to the Investor Protection and Education Fund administered by the Board under the Act."
+  },
+  {
+    "instruction": "What disclosure requirements are imposed on designated persons under the SEBI Insider Trading Regulations 2015 regarding immediate relatives and material financial relationships?",
+    "response": "Designated persons shall disclose, on an annual basis and as and when the information changes, the names and PAN or other authorized identifier of immediate relatives and persons with whom they share a material financial relationship."
+  },
+  {
+    "instruction": "Under the SEBI Insider Trading Regulations 2015, what additional personal information must designated persons disclose on a one‑time basis?",
+    "response": "Designated persons must also disclose, on a one‑time basis, the names of educational institutions from which they have graduated and the names of their past employers."
+  },
+  {
+    "instruction": "According to the SEBI Insider Trading Regulations 2015, what action must a listed company take if it observes a violation of the regulations?",
+    "response": "The listed company shall promptly inform the stock exchange(s) where the concerned securities are traded, in such form and manner as may be specified by the Board from time to time."
+  }
+]

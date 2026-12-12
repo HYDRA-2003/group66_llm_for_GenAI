@@ -1,0 +1,42 @@
+[
+  {
+    "instruction": "Under the RBI KYC Commercial Banks 2025, what is the time limit for updating KYC of a low‑risk individual customer whose KYC has fallen due?",
+    "response": "The bank shall allow all transactions and ensure the updation of KYC within one year of its falling due for KYC or up to June 30, 2026, whichever is later."
+  },
+  {
+    "instruction": "According to the RBI KYC Commercial Banks 2025, how must a bank obtain a self‑declaration when there is no change in an individual customer's KYC information?",
+    "response": "The bank shall obtain a self‑declaration from the customer through the customer’s email‑id registered with the bank, customer’s mobile number registered with the bank, ATMs, or digital channels (such as online banking / internet banking, mobile application of bank) letter, etc."
+  },
+  {
+    "instruction": "Under the RBI KYC Commercial Banks 2025, what verification steps are required when an individual customer changes only their address?",
+    "response": "The bank shall obtain a self‑declaration of the new address through the same channels and shall verify the declared address through positive confirmation within two months by means such as address verification letter, contact point verification, deliverables, etc."
+  },
+  {
+    "instruction": "In the RBI KYC Commercial Banks 2025, what optional document may a bank request for proof of address during address change updation?",
+    "response": "The bank, at its option, may obtain a copy of OVD or deemed OVD, as defined in sub‑clause (xiv) of clause (1) of paragraph 5, or the equivalent e‑documents thereof, as defined in sub‑clause (x) of clause (1) of paragraph 5, provided this requirement is specified in its internal KYC policy approved by the Board."
+  },
+  {
+    "instruction": "According to the RBI KYC Commercial Banks 2025, how can a Business Correspondent (BC) assist in KYC updation for an individual customer with no change in information?",
+    "response": "The bank may obtain a self‑declaration through an authorised BC, record it electronically after successful biometric based e‑KYC authentication, and the BC must authenticate, forward the declaration to the branch, and provide the customer an acknowledgment of receipt."
+  },
+  {
+    "instruction": "Under the RBI KYC Commercial Banks 2025, what are the requirements for customers who were minors at account opening when they become major?",
+    "response": "The bank shall obtain fresh photographs upon their becoming a major and ensure that CDD documents as per the current CDD standards are available; where required, the bank may carry out fresh KYC of such customers."
+  },
+  {
+    "instruction": "What does the RBI KYC Commercial Banks 2025 state about using Aadhaar OTP based e‑KYC for non‑face‑to‑face KYC updation?",
+    "response": "The bank may use Aadhaar OTP based e‑KYC in non‑face‑to‑face mode for updation/periodic updation, and the conditions stipulated in paragraph 25 do not apply in this case."
+  },
+  {
+    "instruction": "According to the RBI KYC Commercial Banks 2025, when a customer's current address differs from the address in Aadhaar, what confirmation is required?",
+    "response": "Declaration of current address, if different from the address in Aadhaar, shall not require positive confirmation; the bank must ensure the mobile number used for Aadhaar authentication matches the one in the customer’s profile."
+  },
+  {
+    "instruction": "Under the RBI KYC Commercial Banks 2025, how must a bank obtain a self‑declaration when a legal entity (LE) customer has no change in KYC information?",
+    "response": "The bank shall obtain a self‑declaration from the LE customer through its email id registered with the bank, ATMs, digital channels, a letter from an official authorised by the LE, board resolution, etc., and must ensure Beneficial Ownership information is accurate and updated if required."
+  },
+  {
+    "instruction": "What additional measure does the RBI KYC Commercial Banks 2025 require regarding KYC documents even when there is no change in customer information?",
+    "response": "The bank must have the customer’s KYC document as per the current CDD standards available, even if there is no change in customer information but the existing documents are not up to the current CDD standards."
+  }
+]

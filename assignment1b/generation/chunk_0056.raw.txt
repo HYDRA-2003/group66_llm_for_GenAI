@@ -1,0 +1,42 @@
+[
+  {
+    "instruction": "Under the RBI (Commercial Banks – Income Recognition, Asset Classification and Provisioning) Directions, 2025, how are 'days past due' and late payment charges computed?",
+    "response": "The number of 'days past due' and late payment charges shall be computed from the payment due date mentioned in the credit card statement, as specified under the RBI Directions, 2025 amended from time to time."
+  },
+  {
+    "instruction": "According to the RBI Credit Debit Cards 2025 guidelines, on what amount may late payment charges and other related charges be levied?",
+    "response": "Late payment charges and other related charges shall be levied only on the outstanding amount after the due date, and not on the total amount due."
+  },
+  {
+    "instruction": "What is the rule for interest calculation if a cardholder makes a partial payment or does not clear the total amount due by the payment due date?",
+    "response": "Interest shall be levied only on the outstanding amount, adjusted for payments, refunds, or reversed transactions, from the date of transaction, and the interest‑free credit period is lost."
+  },
+  {
+    "instruction": "Under the RBI guidelines, what notice period is required for changes in charges to have prospective effect?",
+    "response": "Changes in charges shall be made only with prospective effect giving prior notice of at least one month."
+  },
+  {
+    "instruction": "If a cardholder wishes to surrender the card due to a change in charges that is disadvantageous, what are the conditions for closure under the RBI 2025 directions?",
+    "response": "The cardholder shall be permitted to surrender the card without any extra charge for closure, subject to payment of all dues by the cardholder."
+  },
+  {
+    "instruction": "What minimum time must be provided to a cardholder for making payment before interest starts accruing, as per the billing requirements?",
+    "response": "The customer must have a sufficient number of days, at least one fortnight, for making payment before interest starts getting charged."
+  },
+  {
+    "instruction": "How long does a card‑issuer have to respond with explanation and documentary evidence when a cardholder protests a bill?",
+    "response": "The card‑issuer shall provide explanation and, where applicable, documentary evidence within a maximum period of 30 days from the date of complaint."
+  },
+  {
+    "instruction": "What is the cut‑off limit for adjusting credit amounts arising from refunds or reversed transactions against the credit limit without explicit consent?",
+    "response": "The cut‑off is one percent of the credit limit or ₹5,000, whichever is lower; beyond that, explicit consent must be obtained."
+  },
+  {
+    "instruction": "Within how many days must a card‑issuer obtain consent via e‑mail or SMS for adjusting credit amounts beyond the cut‑off?",
+    "response": "Consent shall be obtained through e‑mail or SMS within seven days of the credit transaction."
+  },
+  {
+    "instruction": "If a cardholder requests reversal of a credit amount into their bank account, what is the maximum time the card‑issuer has to process the request?",
+    "response": "The card‑issuer shall process the reversal within three working days from receipt of the request."
+  }
+]

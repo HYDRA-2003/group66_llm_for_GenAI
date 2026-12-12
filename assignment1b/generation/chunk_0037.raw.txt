@@ -1,0 +1,42 @@
+[
+  {
+    "instruction": "Under FATF Recommendation 12, what measures should countries take to prevent the misuse of bearer shares and bearer share warrants?",
+    "response": "Countries should prohibit the issuance of new bearer shares and bearer share warrants, and for any existing ones apply one or more mechanisms within a reasonable timeframe, such as converting them into a registered form, immobilising them with a regulated financial institution or professional intermediary with timely access for competent authorities, or requiring holders to notify the company and have their identity recorded before any rights can be exercised."
+  },
+  {
+    "instruction": "According to FATF Recommendation 8, how long must companies and related persons retain beneficial ownership information and records after dissolution or cessation of the customer relationship?",
+    "response": "All persons, authorities, entities, and the company itself (or its administrators, liquidators or other persons involved in dissolution) must maintain the information and records for at least five years after the date on which the company is dissolved or otherwise ceases to exist, or five years after the date on which the company ceases to be a customer of the professional intermediary or the financial institution."
+  },
+  {
+    "instruction": "What definition does FATF give for ‘adequate information’ regarding beneficial ownership?",
+    "response": "Adequate information is information that is sufficient to identify the natural person(s) who are the beneficial owner(s), and the means and mechanisms through which they exercise beneficial ownership or control."
+  },
+  {
+    "instruction": "Under FATF Recommendation 9, within what period should up‑to‑date beneficial ownership information be refreshed after a change?",
+    "response": "Up‑to‑date information is information which is as current and up‑to‑date as possible, and is updated within a reasonable period, e.g., within one month, following any change."
+  },
+  {
+    "instruction": "What powers should competent authorities have according to FATF Recommendation 10 to obtain beneficial ownership information?",
+    "response": "Competent authorities, particularly law enforcement authorities and FIUs, should have all powers necessary to obtain timely access to basic and beneficial ownership information held by relevant parties, including rapid and efficient access to information held or obtained by a public authority or body or other competent authority."
+  },
+  {
+    "instruction": "According to FATF Recommendation 11, what is the minimum information that a company registry must facilitate timely access to for financial institutions and DNFBPs?",
+    "response": "The company registry should facilitate timely access to the public information it holds, and at a minimum to the information referred to in paragraph 4(a) of the Recommendations."
+  },
+  {
+    "instruction": "What are the examples of information aimed at identifying the natural persons who are beneficial owners as listed in FATF Recommendation 12?",
+    "response": "Examples include the full name, nationality(ies), the full date and place of birth, residential address, national identification number and document type, and the tax identification number or equivalent in the country of residence."
+  },
+  {
+    "instruction": "Under FATF Recommendation 7(b)(ii), what condition must an alternative mechanism meet to replace the requirement in 7(b)(i) for beneficial ownership information?",
+    "response": "The alternative mechanism must provide authorities with efficient access to adequate, accurate and up‑to‑date beneficial ownership information, and reliance on basic information or existing information alone is insufficient."
+  },
+  {
+    "instruction": "What does FATF Recommendation 9 state about the verification of accurate beneficial ownership information?",
+    "response": "Accurate information is information that has been verified to confirm its accuracy by verifying the identity and status of the beneficial owner using reliable, independently sourced/obtained documents, data or information, with the extent of verification measures varying according to the specific level of risk."
+  },
+  {
+    "instruction": "According to FATF Recommendation 12, are the requirements for bearer shares and bearer share warrants applicable to companies listed on a stock exchange with disclosure requirements?",
+    "response": "No, these requirements do not apply to newly issued and existing bearer shares or bearer share warrants of a company listed on a stock exchange and subject to disclosure requirements that impose adequate transparency of beneficial ownership."
+  }
+]

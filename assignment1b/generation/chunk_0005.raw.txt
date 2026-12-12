@@ -1,0 +1,42 @@
+[
+  {
+    "instruction": "Under the SEBI LODR Regulations 2015, when does regulation 23 become applicable to a listed entity that has listed its specified securities on the SME Exchange and has paid up equity share capital exceeding Rupees ten crore or net worth exceeding Rupees twenty-five crore?",
+    "response": "Regulation 23 becomes applicable to such a listed entity with effect from April 01, 2025."
+  },
+  {
+    "instruction": "According to the SEBI LODR Regulations 2015, what is the compliance timeline for a listed entity on the SME Exchange once regulation 23 becomes applicable?",
+    "response": "The listed entity must ensure compliance with regulation 23 within six months from the date it becomes applicable."
+  },
+  {
+    "instruction": "Under the SEBI LODR Regulations 2015, for how long must the equity share capital and net‑worth of a listed entity remain below the specified thresholds for regulation 23 to cease applying?",
+    "response": "The thresholds must remain below the specified level for a period of three consecutive financial years."
+  },
+  {
+    "instruction": "What exemption does the SEBI LODR Regulations 2015 provide for regulation 17 during a corporate insolvency resolution process?",
+    "response": "Regulation 17 is not applicable during the insolvency resolution process period, and the board’s responsibilities are to be fulfilled by the interim resolution professional or resolution professional."
+  },
+  {
+    "instruction": "According to the SEBI LODR Regulations 2015, within what period must a listed entity comply with regulation 17 after approval of a resolution plan under section 31 of the Insolvency Code?",
+    "response": "The listed entity must ensure compliance with regulation 17 within three months of approval of the resolution plan."
+  },
+  {
+    "instruction": "Under the SEBI LODR Regulations 2015, which regulations are exempted during the insolvency resolution process for a listed entity or a ‘high value debt listed entity’?",
+    "response": "Regulations 18, 19, 20 and 21 are not applicable during the insolvency resolution process period."
+  },
+  {
+    "instruction": "What is the compliance deadline for a listed entity to meet the requirements of regulations 18, 19, 20 and 21 after a resolution plan is approved under section 31 of the Insolvency Code, as per the SEBI LODR Regulations 2015?",
+    "response": "The entity must ensure compliance with regulations 18, 19, 20 and 21 within three months of approval of the resolution plan."
+  },
+  {
+    "instruction": "How does the SEBI LODR Regulations 2015 define an “independent director”?",
+    "response": "An independent director is a non‑executive director, other than a nominee director, who the board considers a person of integrity with relevant expertise, who is not a promoter or member of the promoter group, is not related to promoters or directors, and has had no material pecuniary relationship with the entity or its promoters/directors during the three immediately preceding financial years or the current financial year, apart from receiving director’s remuneration."
+  },
+  {
+    "instruction": "According to the SEBI LODR Regulations 2015, what is the meaning of “control” for the purposes of this chapter?",
+    "response": "“Control” shall have the same meaning as assigned under the SEBI (Substantial Acquisition of Shares and Takeovers) Regulations, 2011."
+  },
+  {
+    "instruction": "What does the SEBI LODR Regulations 2015 state about the applicability of the Companies Act, 2013 during the insolvency resolution process?",
+    "response": "Notwithstanding the exemptions, the provisions of the Companies Act, 2013 shall continue to apply wherever applicable."
+  }
+]

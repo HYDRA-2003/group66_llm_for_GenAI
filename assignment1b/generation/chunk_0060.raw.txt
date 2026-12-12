@@ -1,0 +1,42 @@
+[
+  {
+    "instruction": "Under the BIS Basel III Framework 2011, what is the maximum countercyclical buffer requirement and when does it become fully effective?",
+    "response": "The maximum countercyclical buffer requirement is 2.5% of RWAs, and it becomes fully effective on 1 January 2019."
+  },
+  {
+    "instruction": "According to the BIS Basel III Framework 2011, how should banks determine the jurisdiction for a private sector credit exposure?",
+    "response": "Banks should use, where possible, an ultimate risk basis, i.e., the country where the guarantor of the exposure resides, not where the exposure has been booked."
+  },
+  {
+    "instruction": "In the BIS Basel III Framework 2011, what conservation ratio applies to a bank with a Common Equity Tier 1 ratio of 6.5% when subject to a 2.5% countercyclical buffer?",
+    "response": "A bank with a Common Equity Tier 1 ratio of 6.5% falls in the >5.75% – 7.0% range and must meet a capital conservation ratio of 80% of earnings."
+  },
+  {
+    "instruction": "What is the minimum Tier 1 leverage ratio that the Committee will test during the parallel run period according to the BIS Basel III Framework 2011?",
+    "response": "The Committee will test a minimum Tier 1 leverage ratio of 3% during the parallel run period from 1 January 2013 to 1 January 2017."
+  },
+  {
+    "instruction": "Under the BIS Basel III Framework 2011, how frequently must banks calculate and publicly disclose their countercyclical buffer requirements?",
+    "response": "Banks must calculate and publicly disclose their countercyclical buffer requirements with at least the same frequency as their minimum capital requirements."
+  },
+  {
+    "instruction": "According to the BIS Basel III Framework 2011, what components are excluded from the Common Equity Tier 1 ratio when calculating the conservation buffer?",
+    "response": "The Common Equity Tier 1 ratio includes amounts used to meet the 4.5% minimum Common Equity Tier 1 requirement but excludes any additional Common Equity Tier 1 needed to meet the 6% Tier 1 and 8% Total Capital requirements."
+  },
+  {
+    "instruction": "In the BIS Basel III Framework 2011, what is the initial countercyclical buffer percentage on 1 January 2016 and how does it change each year?",
+    "response": "The initial countercyclical buffer is 0.625% of RWAs on 1 January 2016 and increases each subsequent year by an additional 0.625 percentage points."
+  },
+  {
+    "instruction": "What does the BIS Basel III Framework 2011 state about deductions from Tier 1 capital in relation to the exposure measure for the leverage ratio?",
+    "response": "Deductions from Tier 1 capital (as set out in paragraphs 66 to 89) should also be made from the exposure measure to ensure consistent measurement and avoid double counting."
+  },
+  {
+    "instruction": "According to the BIS Basel III Framework 2011, what must banks disclose in addition to their buffer requirement when publishing it?",
+    "response": "Banks must also disclose the geographic breakdown of their private sector credit exposures used in the calculation of the buffer requirement."
+  },
+  {
+    "instruction": "Under the BIS Basel III Framework 2011, what are the capital conservation ratios for a bank with a Common Equity Tier 1 ratio above 9.5% when subject to a 2.5% countercyclical buffer?",
+    "response": "For a Common Equity Tier 1 ratio above 9.5%, the capital conservation ratio is 0% of earnings."
+  }
+]

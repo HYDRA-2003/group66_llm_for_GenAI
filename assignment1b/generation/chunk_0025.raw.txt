@@ -1,0 +1,42 @@
+[
+  {
+    "instruction": "Under Recommendation 30, what is the definition of a ‘financial investigation’?",
+    "response": "A ‘financial investigation’ is an enquiry into the financial affairs related to criminal activity, with a view to identifying the extent of criminal networks and/or the scale of criminality, identifying and tracing criminal property and property of corresponding value, and developing evidence which can be used in criminal and/or confiscation proceedings."
+  },
+  {
+    "instruction": "According to Recommendation 30, what does a ‘parallel financial investigation’ entail?",
+    "response": "A ‘parallel financial investigation’ refers to conducting a financial investigation alongside, or in the context of, a (traditional) criminal investigation into money laundering, terrorist financing and/or predicate offence(s). Law enforcement investigators of predicate offences should either be authorised to pursue related money laundering and terrorist financing offences during a parallel investigation, or be able to refer the case to another agency."
+  },
+  {
+    "instruction": "Under Recommendation 30, what powers may be granted to competent authorities to aid evidence gathering?",
+    "response": "Countries should consider legislative measures to allow competent authorities investigating money laundering and terrorist financing cases to postpone or waive the arrest of suspected persons and/or the seizure of money for the purpose of identifying persons involved or for evidence gathering; without such measures procedures such as controlled deliveries and undercover operations are precluded."
+  },
+  {
+    "instruction": "What responsibilities are assigned to anti‑corruption enforcement authorities under Recommendation 30?",
+    "response": "Anti‑corruption enforcement authorities with enforcement powers may be designated to investigate money laundering and terrorist financing offences arising from, or related to, corruption offences, and should have sufficient powers to identify, trace, and initiate freezing and seizing of criminal property and property of corresponding value."
+  },
+  {
+    "instruction": "According to Recommendation 30, what resource requirements apply to law enforcement and prosecutorial authorities?",
+    "response": "Law enforcement authorities and prosecutorial authorities, including those responsible for asset recovery, should have adequate financial, human and technical resources, and countries should ensure staff maintain high professional standards, confidentiality, high integrity and appropriate skills."
+  },
+  {
+    "instruction": "Under Recommendation 32, what are the five specific objectives for controlling cash couriers?",
+    "response": "The objectives are to (a) detect physical cross‑border transportation of currency and bearer negotiable instruments, (b) stop or restrain currency and bearer negotiable instruments suspected of terrorist financing or money laundering, (c) stop or restrain currency or bearer negotiable instruments that are falsely declared or disclosed, (d) apply appropriate sanctions for false declaration or disclosure, and (e) enable confiscation of currency or bearer negotiable instruments related to terrorist financing or money laundering."
+  },
+  {
+    "instruction": "What threshold triggers a declaration requirement for physical cross‑border transportation of currency or bearer negotiable instruments under Recommendation 32?",
+    "response": "All persons transporting currency or bearer negotiable instruments of a value exceeding a pre‑set, maximum threshold of USD/EUR 15,000 are required to submit a truthful declaration to the designated competent authorities."
+  },
+  {
+    "instruction": "What are the three types of declaration systems that may be used for cash couriers under Recommendation 32?",
+    "response": "The three types are: (i) a written declaration system for all travellers, (ii) a written declaration system for travellers carrying an amount above a threshold, and (iii) an oral declaration system for all travellers."
+  },
+  {
+    "instruction": "How does the written declaration system for travellers carrying amounts above a threshold operate under Recommendation 32?",
+    "response": "In this system, only travellers carrying an amount of currency or bearer negotiable instruments above the pre‑set designated threshold are required to complete a written declaration form; travellers below the threshold are not required to fill out any forms."
+  },
+  {
+    "instruction": "Can a country use different systems for incoming and outgoing cross‑border transportation of currency under Recommendation 32?",
+    "response": "Yes, countries do not have to use the same type of system for incoming and outgoing cross‑border transportation of currency or bearer negotiable instruments; they may choose different systems for each direction."
+  }
+]

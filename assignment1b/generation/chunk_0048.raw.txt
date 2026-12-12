@@ -1,0 +1,42 @@
+[
+  {
+    "instruction": "Under the BIS Basel III Framework 2011, what are the responsibilities of the collateral management unit for banks applying the internal model method as stated in paragraph 51(i)?",
+    "response": "The unit must calculate and make margin calls, manage margin call disputes, and report levels of independent amounts, initial margins and variation margins accurately on a daily basis; control data integrity, reconcile it regularly, track collateral reuse and rights given away, report categories and terms of reuse, and monitor concentration to individual collateral asset classes."
+  },
+  {
+    "instruction": "According to paragraph 51(i) of the BIS Basel III Framework 2011, what staffing and resource requirements must senior management ensure for the collateral management unit?",
+    "response": "Senior management must allocate sufficient resources for systems to achieve appropriate operational performance measured by timeliness and accuracy of outgoing calls and response time to incoming calls, and must ensure the unit is adequately staffed to process calls and disputes timely even under severe market crisis and to limit large disputes caused by trade volumes."
+  },
+  {
+    "instruction": "What information must the bank’s collateral management unit regularly report to senior management under paragraph 51(ii) of the BIS Basel III Framework 2011?",
+    "response": "It must include the type of collateral (both cash and non‑cash) received and posted, as well as the size, aging and cause for margin call disputes, and should also reflect trends in these figures."
+  },
+  {
+    "instruction": "How often must the independent review of the CCR management system be conducted according to paragraph 777(x) of the BIS Basel III Framework 2011?",
+    "response": "The review must take place at regular intervals, ideally not less than once a year."
+  },
+  {
+    "instruction": "List three specific items that the independent review of the CCR management process must address as per paragraph 777(x) of the BIS Basel III Framework 2011.",
+    "response": "It must address, at a minimum, the adequacy of the documentation of the CCR management system and process; the organisation of the collateral management unit; and the integration of CCR measures into daily risk management."
+  },
+  {
+    "instruction": "What does paragraph 51(iii) of the BIS Basel III Framework 2011 require banks employing the internal models method to consider in their cash management policies?",
+    "response": "Banks must simultaneously account for liquidity risks of potential incoming margin calls from variation, initial or independent margin under adverse market shocks, potential incoming calls for return of excess collateral, and calls resulting from a potential downgrade of its own public rating, ensuring collateral reuse nature and horizon are consistent with liquidity needs and do not jeopardise timely posting or return of collateral."
+  },
+  {
+    "instruction": "According to paragraph 61(i) of the BIS Basel III Framework 2011, what must a bank use to recognise non‑cash OTC collateral in its EAD calculations if it cannot model collateral jointly with the exposure?",
+    "response": "It must use either haircuts that meet the standards of the financial collateral comprehensive method with own haircut estimates or the standard supervisory haircuts."
+  },
+  {
+    "instruction": "What new requirement is introduced in paragraph 61(ii) of the BIS Basel III Framework 2011 regarding non‑cash collateral for OTC derivatives and SFTs?",
+    "response": "Banks are required to model non‑cash collateral jointly with the underlying securities for OTC derivatives and SFTs."
+  },
+  {
+    "instruction": "Under the BIS Basel III Framework 2011, which paragraph introduces supervisory haircuts for transforming non‑cash OTC collateral into cash‑equivalent?",
+    "response": "Paragraph 61(i) introduces the requirement to use supervisory haircuts when transforming non‑cash OTC collateral into cash‑equivalent."
+  },
+  {
+    "instruction": "What does paragraph 777(x) of the BIS Basel III Framework 2011 specify regarding the verification of model accuracy?",
+    "response": "It specifies that verification of the model’s accuracy must be performed through frequent backtesting."
+  }
+]

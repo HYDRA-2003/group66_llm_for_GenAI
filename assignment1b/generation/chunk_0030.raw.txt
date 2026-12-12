@@ -1,0 +1,42 @@
+[
+  {
+    "instruction": "Under the BIS Basel III Framework 2011, how frequently must banks produce exposure stress testing of principal market risk factors for all counterparties?",
+    "response": "Banks should produce, at least monthly, exposure stress testing of principal market risk factors such as interest rates, FX, equities, credit spreads, and commodity prices."
+  },
+  {
+    "instruction": "According to the BIS Basel III Framework 2011, what are the minimum scenarios that multiple‑factor stress tests should address?",
+    "response": "Multiple‑factor stress tests should, at a minimum, aim to address scenarios in which (a) severe economic or market events have occurred; (b) broad market liquidity has decreased significantly; and (c) the market impact of liquidating positions of a large financial intermediary."
+  },
+  {
+    "instruction": "In the BIS Basel III Framework 2011, how often must banks conduct stress testing that applies stressed conditions to the joint movement of exposures and counterparty creditworthiness?",
+    "response": "At least quarterly, banks should conduct stress testing applying stressed conditions to the joint movement of exposures and counterparty creditworthiness."
+  },
+  {
+    "instruction": "What elements must be included in an EPE model according to paragraph 40bis of the BIS Basel III Framework 2011?",
+    "response": "An EPE model must include transaction‑specific information, capture the effects of margining, consider the current amount of margin and future margin transfers, account for the nature of margin agreements (unilateral or bilateral), frequency of margin calls, margin period of risk, thresholds of unmargined exposure the bank is willing to accept, and the minimum transfer amount, and either model the mark‑to‑market change in collateral value or apply the Framework’s collateral rules."
+  },
+  {
+    "instruction": "Under the BIS Basel III Framework 2011, what qualitative criteria must banks meet to be eligible for the minimum multiplication factor (Alpha) when using a models‑based approach?",
+    "response": "Banks must conduct a regular programme of backtesting, carry out an initial validation and ongoing periodic review of their IMM model independent of developers, have the board and senior management actively involved in risk control, ensure daily reports from an independent risk control unit are reviewed by senior management with authority to enforce position reductions, and integrate the internal risk measurement exposure model into day‑to‑day risk management."
+  },
+  {
+    "instruction": "According to the BIS Basel III Framework 2011, how often should banks apply multifactor stress testing scenarios and assess material non‑directional risks?",
+    "response": "Banks should apply multifactor stress testing scenarios and assess material non‑directional risks at least quarterly."
+  },
+  {
+    "instruction": "What is the required frequency for banks to integrate stress test results into regular reporting to senior management as per the BIS Basel III Framework 2011?",
+    "response": "Stress test results should be integrated into regular reporting to senior management, with the analysis capturing the largest counterparty‑level impacts, material concentrations within portfolio segments, and relevant trends."
+  },
+  {
+    "instruction": "Under the BIS Basel III Framework 2011, what severity should factor shocks have when evaluating solvency under stress?",
+    "response": "Factor shocks should be severe enough to capture historical extreme market environments and/or extreme but plausible stressed market conditions, and the impact on capital resources, capital requirements, and earnings should be evaluated."
+  },
+  {
+    "instruction": "In the BIS Basel III Framework 2011, what role must senior management play in the stress testing process?",
+    "response": "Senior management must take a lead role in integrating stress testing into the risk management framework and risk culture, ensure results are meaningful, compare significant exposure results to risk‑appetite guidelines, and elevate them for discussion and action when excessive or concentrated risks are present."
+  },
+  {
+    "instruction": "According to the BIS Basel III Framework 2011, what type of stress tests should banks consider to identify extreme but plausible scenarios that could lead to significant adverse outcomes?",
+    "response": "Banks should consider reverse stress tests to identify extreme, but plausible, scenarios that could result in significant adverse outcomes."
+  }
+]

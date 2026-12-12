@@ -1,0 +1,42 @@
+[
+  {
+    "instruction": "Under the SEBI LODR Regulations 2015, what is the effective date of the amendments that inserted regulation 573?",
+    "response": "The amendments were inserted vide the Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) (Amendment) Regulations, 2026 w.e.f. 22.1.2026."
+  },
+  {
+    "instruction": "According to SEBI LODR Regulations 2015, are the provisions of regulations 62F, 62G, 62H and 62I applicable when a HVDLE is undergoing corporate insolvency resolution?",
+    "response": "No, the provisions specified in regulations 62F, 62G, 62H and 62I shall not be applicable during the period in which a HVDLE is undergoing corporate insolvency resolution process under the Insolvency Code."
+  },
+  {
+    "instruction": "Under SEBI LODR Regulations 2015, who fulfills the roles and responsibilities of the committees specified in regulations 62F‑62I during insolvency resolution?",
+    "response": "The roles and responsibilities shall be fulfilled by the interim resolution professional or resolution professional in accordance with section 17 or section 23 of the Insolvency Code, as the case may be."
+  },
+  {
+    "instruction": "What composition requirements does SEBI LODR Regulation 62D(1)(a) impose on the board of directors of a HVDLE?",
+    "response": "The board shall have an optimum combination of executive and non‑executive directors with at least one woman director and not less than fifty per cent of the board shall comprise non‑executive directors."
+  },
+  {
+    "instruction": "According to SEBI LODR Regulation 62D(1)(b), what is the minimum proportion of independent directors when the chairperson is a non‑executive director who is a promoter or related to a promoter?",
+    "response": "At least half of the board of directors shall consist of independent directors."
+  },
+  {
+    "instruction": "How does SEBI LODR Regulation 62D define “related to any promoter” for a listed promoter?",
+    "response": "If the promoter is a listed entity, its directors other than the independent directors, its employees or its nominees shall be deemed to be related to it."
+  },
+  {
+    "instruction": "Under SEBI LODR Regulation 62D(2), what is required to appoint a non‑executive director who has attained the age of seventy‑five years?",
+    "response": "A special resolution must be passed, and the explanatory statement annexed to the notice for such motion shall indicate the justification for appointing such a person."
+  },
+  {
+    "instruction": "What is the time limit for obtaining shareholder approval for the appointment or re‑appointment of a director or manager under SEBI LODR Regulation 62D(3)?",
+    "response": "Shareholder approval must be taken at the next general meeting or within three months from the date of appointment, whichever is earlier, excluding time taken to obtain regulatory, government or statutory approvals."
+  },
+  {
+    "instruction": "According to SEBI LODR Regulation 62D(3), are there any exceptions to the shareholder approval requirement for directors nominated by a financial sector regulator, Court, Tribunal, or a debenture trustee?",
+    "response": "Yes, the requirement does not apply to a director nominated by a financial sector regulator, Court or Tribunal, nor to a director nominated by a debenture trustee registered with the Board under a subscription agreement for the debentures issued by the HVDLE."
+  },
+  {
+    "instruction": "If a person previously rejected by shareholders is to be re‑appointed as a director, what additional disclosure is required under SEBI LODR Regulation 62D(3)?",
+    "response": "The statement annexed to the notice must contain a detailed explanation and justification by the nomination and remuneration committee (if constituted) and the board of directors for recommending such a person."
+  }
+]

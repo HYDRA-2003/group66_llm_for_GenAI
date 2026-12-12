@@ -1,0 +1,42 @@
+[
+  {
+    "instruction": "Under the RBI KYC Commercial Banks 2025 Directions, when can a bank require a customer to submit additional identification documents beyond the KYC records retrieved from CKYCR?",
+    "response": "A bank may require additional documents only if (i) there is a change in the customer's information in CKYCR, (ii) the retrieved KYC record is incomplete or not per current KYC norms, (iii) the validity period of downloaded documents has lapsed, or (iv) the bank deems it necessary to verify identity or address, perform enhanced due diligence, or build an appropriate risk profile."
+  },
+  {
+    "instruction": "According to the RBI KYC Commercial Banks 2025 Directions, who is responsible for verifying the identity and/or address of a customer when a bank downloads KYC records from CKYCR?",
+    "response": "The Reporting Entity (RE) that last uploaded or updated the customer's KYC records in CKYCR is responsible for verifying the identity and/or address; the downloading bank need not re‑verify authenticity provided the records are current and compliant with the PML Act, 2002 and PML Rules, 2005."
+  },
+  {
+    "instruction": "What is the maximum period after issuance within which a customer may present a cheque, draft, pay order, or banker’s cheque for payment under the RBI KYC Commercial Banks 2025 Directions?",
+    "response": "The bank shall not make payment of cheques, drafts, pay orders, or banker’s cheques if the customer presents them beyond three months from the date of such instruments."
+  },
+  {
+    "instruction": "Under the FATCA and CRS reporting requirements in the RBI KYC Commercial Banks 2025 Directions, what is the first step a Reporting Financial Institution must take on the Income Tax Department e‑filing portal?",
+    "response": "The institution must register on the Income Tax Department e‑filing portal as a Reporting Financial Institution by logging in, navigating to My Account, and selecting Register as Reporting Financial Institution."
+  },
+  {
+    "instruction": "According to the RBI KYC Commercial Banks 2025 Directions, what digital signature is required when submitting online FATCA/CRS reports, and which form may be uploaded?",
+    "response": "The digital signature of the Designated Director is required, and the bank may upload Form 61B or a ‘NIL’ report, using the schema prepared by the Central Board of Direct Taxes (CBDT)."
+  },
+  {
+    "instruction": "What technological and procedural measures must a bank implement to identify highly suspicious transactions or accounts under the RBI KYC Commercial Banks 2025 Directions?",
+    "response": "The bank must put in place suitable technological and/or other solutions based on objective parameters to identify highly suspicious transactions or accounts while mitigating false positives, and may place a debit hold on such transactions or accounts with higher‑level approval, avoiding mechanical account‑level holds."
+  },
+  {
+    "instruction": "Under the RBI KYC Commercial Banks 2025 Directions, what is the required timeline for notifying an account holder after a debit hold is placed on a highly suspicious transaction or account?",
+    "response": "The bank shall promptly notify the account holder via digital mode if a mobile number or email is on record, otherwise by the end of the next working day (EOD)."
+  },
+  {
+    "instruction": "In the RBI KYC Commercial Banks 2025 Directions, which external rates should Reporting Entities refer to for due diligence in identifying reportable accounts under Rule 114H?",
+    "response": "Reporting Entities should refer to the spot reference rates published by the Foreign Exchange Dealers’ Association of India (FEDAI) on their website at http://www.fedai.org.in/RevaluationRates.aspx."
+  },
+  {
+    "instruction": "What governance structure is mandated by the RBI KYC Commercial Banks 2025 Directions for overseeing compliance with FATCA and CRS reporting obligations?",
+    "response": "The bank must constitute a ‘High‑Level Monitoring Committee’ under the Designated Director or an equivalent functionary to ensure compliance."
+  },
+  {
+    "instruction": "According to the RBI KYC Commercial Banks 2025 Directions, what ongoing obligations must a bank fulfill to stay compliant with FATCA and CRS reporting rules?",
+    "response": "The bank must develop an IT framework for due diligence and record‑keeping as per Rule 114H, establish an audit system for the IT framework and compliance with Rules 114F, 114G, and 114H, and ensure compliance with updated instructions, rules, guidance notes, and press releases issued by the CBDT and available on http://www.incometaxindia.gov.in/Pages/default.aspx."
+  }
+]

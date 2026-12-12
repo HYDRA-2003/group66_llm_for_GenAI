@@ -1,0 +1,42 @@
+[
+  {
+    "instruction": "Under the RBI KYC Commercial Banks 2025 SOP, what must a notification to a customer about a debit hold contain?",
+    "response": "The notification must contain the reasons for placing the debit hold, the process for its removal, the concerned officer’s contact details, and a request for explanation/justification on the genuineness of the transaction or account, including any documentation, to be given by the customer within seven calendar days from the date of the debit hold."
+  },
+  {
+    "instruction": "According to the RBI KYC Commercial Banks 2025 SOP, within what time frame must the bank decide on a customer's explanation for a debit hold after receiving it?",
+    "response": "The bank must take a decision promptly and, in any case, not later than seven calendar days from the date of receipt of the explanation."
+  },
+  {
+    "instruction": "What are the two possible actions a bank can take after examining a customer's explanation under the RBI KYC Commercial Banks 2025 SOP?",
+    "response": "The bank may either (i) remove the debit hold if satisfied with the explanation, or (ii) continue the debit hold and report to the Jurisdictional Police Authority with reasons."
+  },
+  {
+    "instruction": "If a bank does not receive an explanation from the account holder within seven calendar days of notification, what is the required action under the RBI KYC Commercial Banks 2025 SOP?",
+    "response": "The bank shall continue the debit hold and report to the Jurisdictional Police Authority with reasons."
+  },
+  {
+    "instruction": "Under the RBI KYC Commercial Banks 2025 SOP, by when must the bank notify the account holder of its decision if the communication is not through digital mode?",
+    "response": "The bank must notify the account holder by the end of the day (EOD) of the next working day."
+  },
+  {
+    "instruction": "What is the maximum period after reporting to the Jurisdictional Police Authority within which the bank must remove a debit hold if no continuation direction is received, according to the RBI KYC Commercial Banks 2025 SOP?",
+    "response": "If no direction requiring continuation is received within 30 calendar days from the date of reference, the bank shall remove the debit hold on the 31st day, provided it is satisfied with the enhanced due diligence."
+  },
+  {
+    "instruction": "What are the grievance redressal requirements for banks under the RBI KYC Commercial Banks 2025 SOP?",
+    "response": "Banks must designate Nodal Officer(s) at appropriate levels, display their details on the website and branches, acknowledge complaints on receipt, resolve them within 30 calendar days, and maintain an MIS to log, track, and monitor complaints."
+  },
+  {
+    "instruction": "According to the RBI KYC Commercial Banks 2025 SOP, what is the limit for collecting account payee cheques for co-operative credit societies?",
+    "response": "The bank may collect account payee cheques drawn for an amount not exceeding ₹50,000 to the account of its customers who are co-operative credit societies, provided the payees are constituents of those societies."
+  },
+  {
+    "instruction": "When must a bank allot a Unique Customer Identification Code (UCIC) to individual customers under the RBI KYC Commercial Banks 2025 SOP?",
+    "response": "The bank shall allot a UCIC while entering into new relationships with individual customers as well as to existing individual customers."
+  },
+  {
+    "instruction": "What risk assessment steps must a bank undertake before launching new technologies or products under the RBI KYC Commercial Banks 2025 SOP?",
+    "response": "The bank must identify and assess money‑laundering/terrorist financing risks, undertake ML/TF risk assessments prior to launch or use, and adopt a risk‑based approach to manage and mitigate risks through appropriate enhanced due diligence measures and transaction monitoring."
+  }
+]

@@ -1,0 +1,42 @@
+[
+  {
+    "instruction": "Under the RBI KYC Commercial Banks 2025 guidelines, what are the foreign remittance and withdrawal limits for an account pending address verification during a 30‑day period?",
+    "response": "The account may receive foreign remittances not exceeding USD 1,000 or equivalent and a cap of ₹50,000 on aggregate withdrawal of the same during the 30‑day period."
+  },
+  {
+    "instruction": "According to the RBI KYC Commercial Banks 2025, how must an account pending address verification be treated after the 30‑day period?",
+    "response": "The account shall be treated as a normal NRO account and operated in terms of RBI’s instructions on Non‑Resident Ordinary Rupee (NRO) Account and the provisions of FEMA 1999."
+  },
+  {
+    "instruction": "What prior approval is required for students with Pakistani nationality under the RBI KYC Commercial Banks 2025?",
+    "response": "Students with Pakistani nationality shall require prior approval of the RBI for opening the account."
+  },
+  {
+    "instruction": "Under the simplified KYC norms for Foreign Portfolio Investors (FPIs) in the RBI KYC Commercial Banks 2025, what documents are mandatory for Category I entities at the Entity Level?",
+    "response": "For Category I entities, the mandatory documents are Constitutive Documents (e.g., Memorandum and Articles of Association, Certificate of Incorporation), Proof of Address, PAN, SEBI Registration Certificate, and Board Resolution."
+  },
+  {
+    "instruction": "In the RBI KYC Commercial Banks 2025, which KYC document is exempted for Senior Management (Whole Time Directors/Partners/Trustees) under Category II?",
+    "response": "Proof of Identity and Proof of Address are exempted for Senior Management under Category II; they must provide a declaration on letterhead with full name, nationality, date of birth, or submit photo identity proof."
+  },
+  {
+    "instruction": "According to the RBI KYC Commercial Banks 2025, what undertaking must banks obtain from FPIs or their Global Custodian regarding exempted documents?",
+    "response": "The bank shall obtain an undertaking that, as and when required, the exempted documents will be submitted."
+  },
+  {
+    "instruction": "What are the record retention periods for transaction records and customer identification records under Chapter VII of the RBI KYC Commercial Banks 2025?",
+    "response": "Transaction records must be maintained for at least five years from the date of transaction, and identification records and addresses must be preserved for at least five years after the business relationship has ended."
+  },
+  {
+    "instruction": "Under the RBI KYC Commercial Banks 2025, what information must be maintained for accounts placed on debit hold?",
+    "response": "The bank must maintain information on the amount and account, date of placing the debit hold, reason, correspondence details with the account holder, and jurisdictional police authority for five years from the date of placing the debit hold."
+  },
+  {
+    "instruction": "What details must be recorded to permit reconstruction of an individual transaction according to the RBI KYC Commercial Banks 2025 PML Rule 3 requirements?",
+    "response": "The bank must record the nature of the transaction, the amount and currency, the transaction date, and the parties to the transaction."
+  },
+  {
+    "instruction": "Which categories of foreign investors are eligible under Category I of the RBI KYC Commercial Banks 2025 simplified KYC norms for FPIs?",
+    "response": "Category I includes Government and Government‑related foreign investors such as foreign central banks, governmental agencies, sovereign wealth funds, and international/multilateral organisations/agencies."
+  }
+]

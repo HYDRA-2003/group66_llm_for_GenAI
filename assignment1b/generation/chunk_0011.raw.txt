@@ -1,0 +1,34 @@
+[
+  {
+    "instruction": "Under the SEBI LODR Regulations 2015, what reporting requirement applies to the top one thousand listed entities based on market capitalization for the financial year 2022–23?",
+    "response": "The top one thousand listed entities based on market capitalization shall submit a business responsibility and sustainability report in the format as specified by the Board from time to time."
+  },
+  {
+    "instruction": "According to the SEBI LODR Regulations 2015, when is market capitalization calculated for the purpose of determining the top one thousand listed entities?",
+    "response": "Market capitalization shall be calculated as on the 31st day of March of every financial year."
+  },
+  {
+    "instruction": "Under the SEBI LODR Regulations 2015, what optional reporting option is available to the remaining listed entities, including those listed on the SME Exchange?",
+    "response": "The remaining listed entities, including the entities which have listed their specified securities on the SME Exchange, may voluntarily submit a business responsibility and sustainability report."
+  },
+  {
+    "instruction": "In the SEBI LODR Regulations 2015, what format must the annual report be sent to shareholders who have not registered their email address?",
+    "response": "A letter providing the web-link, including the exact path, where complete details of the Annual Report is available shall be sent to those shareholders who have not so registered."
+  },
+  {
+    "instruction": "According to the SEBI LODR Regulations 2015, what amendment was made w.e.f. 28.03.2025 regarding the term “assurance of”?",
+    "response": "The words “assurance of” were substituted by the Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) (Amendment) Regulations, 2025 w.e.f 28.03.2025."
+  },
+  {
+    "instruction": "Under the SEBI LODR Regulations 2015, what disclosures must be made in XBRL format with immediate effect from the date of notification of the amendments?",
+    "response": "The disclosures made by the listed entity to the stock exchanges shall be in XBRL format in accordance with the guidelines specified by the stock exchanges from time to time."
+  },
+  {
+    "instruction": "In the SEBI LODR Regulations 2015, what information must be provided to shareholders in case of the appointment or re‑appointment of a director?",
+    "response": "Shareholders must be provided with a brief resume of the director, nature of expertise in specific functional areas, disclosure of relationships between directors, names of listed entities where the person also holds directorship and committee memberships (including entities from which the person has resigned in the past three years), and shareholding of non‑executive directors in the listed entity, including as a beneficial owner."
+  },
+  {
+    "instruction": "According to the SEBI LODR Regulations 2015, what amendment was made w.e.f. 13.12.2024 regarding the hard copy of the annual report?",
+    "response": "The words “Hard copy of statement containing the salient features of all the documents, as prescribed in Section 136 of Companies Act, 2013 or rules made thereunder” were substituted by the Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) (Third Amendment) Regulations, 2024 w.e.f. 13.12.2024."
+  }
+]

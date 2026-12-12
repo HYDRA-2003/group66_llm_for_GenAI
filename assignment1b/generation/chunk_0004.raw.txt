@@ -1,0 +1,42 @@
+[
+  {
+    "instruction": "Under the SEBI Insider Trading Regulations 2015, what are the functions of the Office of Informant Protection as may be specified by the Board?",
+    "response": "The Office of Informant Protection shall: receive and register the Voluntary Information Disclosure Form; communicate with the Informant; maintain a hotline for potential Informants; keep confidentiality of the Informant’s legal representative and act as an interface with Board officers; interact with the Informant Incentive Committee; issue press releases and rewards relating to Informants; and submit an annual report to the Board on its functioning."
+  },
+  {
+    "instruction": "According to the SEBI Insider Trading Regulations 2015, what must the Office of Informant Protection do after receiving a Voluntary Information Disclosure Form?",
+    "response": "Upon receipt of the Voluntary Information Disclosure Form, the Office of Informant Protection shall communicate the substance of the information along with the evidence submitted by the informant to the relevant department or division of the Board for examination and initiation of necessary action, if any."
+  },
+  {
+    "instruction": "Under the SEBI Insider Trading Regulations 2015, is the Board required to acknowledge receipt of a Voluntary Information Disclosure Form to the Informant?",
+    "response": "No, the Board shall not be required to send any intimation or acknowledgement to the Informant or any other person of the examination or action initiated pursuant to receipt of the Voluntary Information Disclosure Form or information under these regulations, including rejection thereof."
+  },
+  {
+    "instruction": "What is the maximum amount of Informant Reward that the Board may declare under the SEBI Insider Trading Regulations 2015?",
+    "response": "The amount of Reward shall be ten percent of the monetary sanctions and shall not exceed Rupees ten crores or such higher amount as the Board may specify from time to time."
+  },
+  {
+    "instruction": "According to the SEBI Insider Trading Regulations 2015, how is the reward payable when the total reward is less than or equal to Rupees One Crore?",
+    "response": "If the total reward payable is less than or equal to Rupees One Crore, the Board may grant the reward upon the issuance of the final order by the Board."
+  },
+  {
+    "instruction": "Under the SEBI Insider Trading Regulations 2015, what are the conditions for paying the balance reward amount when the total reward exceeds Rupees One Crore?",
+    "response": "When the total reward exceeds Rupees One Crore, the Board may grant an interim reward not exceeding Rupees One Crore upon the issuance of the final order, and the remaining reward amount shall be paid only after collection or recovery of monetary sanctions amounting to at least twice the balance reward amount payable."
+  },
+  {
+    "instruction": "If more than one Informant jointly provides the original information, how is the reward distributed according to the SEBI Insider Trading Regulations 2015?",
+    "response": "The reward shall be divided equally amongst the total number of Informants."
+  },
+  {
+    "instruction": "From which fund are any rewards, interim or otherwise, paid under the SEBI Insider Trading Regulations 2015?",
+    "response": "Any reward, whether interim or otherwise, shall be paid from the Investor Protection and Education Fund."
+  },
+  {
+    "instruction": "What is the formula for calculating the total reward payable based on monetary sanctions under the SEBI Insider Trading Regulations 2015?",
+    "response": "Total Reward Payable = 10% of Monetary Sanctions, subject to a maximum of Rupees ten crores."
+  },
+  {
+    "instruction": "According to the SEBI Insider Trading Regulations 2015, what is the maximum interim reward that can be paid on issuance of the final order by the Board?",
+    "response": "The maximum interim reward is the lesser of the Total Reward Payable or Rupees One Crore."
+  }
+]

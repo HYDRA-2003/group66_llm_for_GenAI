@@ -1,0 +1,42 @@
+[
+  {
+    "instruction": "Under the RBI KYC Commercial Banks 2025, what action must the CNO take when verification shows assets are owned by designated individuals/entities?",
+    "response": "The CNO must issue an order to freeze these assets under Section 12A without delay, convey it electronically to the concerned Registrar or RE, and forward copies to all Principal Secretaries/Secretaries, Home Departments of States/UTs, all Nodal officers, and Directors General/Commissioners of Police of all States/UTs."
+  },
+  {
+    "instruction": "According to the RBI KYC Commercial Banks 2025, does the order to freeze assets under Section 12A require prior notice to the designated individual or entity?",
+    "response": "No, the order shall be issued without prior notice to the designated individual/entity."
+  },
+  {
+    "instruction": "What verification steps must Registrars performing registration of immovable properties follow under the RBI KYC Commercial Banks 2025?",
+    "response": "They must (i) verify if transaction parties match the designated list and, if so, not carry out the transaction and inform the State Nodal Officer with full asset details; (ii) verify records in their jurisdiction against the designated list and inform the State Nodal Officer if a match is found; (iii) if assets fall under clause (a) or (b) of sub‑section (2) of Section 12A, prevent the transaction and notify the State Nodal Officer by email, fax and post, all without delay."
+  },
+  {
+    "instruction": "Under the RBI KYC Commercial Banks 2025, within what time frame must the State Nodal Officer convey verification results to the CNO after confirming a match with designated individuals/entities?",
+    "response": "The verification shall be completed without delay and conveyed within 24 hours of the verification, if it matches, to the CNO by email, fax and post."
+  },
+  {
+    "instruction": "What are the responsibilities of dealers of precious metals/stones (DPMS) and real‑estate agents under the RBI KYC Commercial Banks 2025 when approached by a designated individual/entity?",
+    "response": "They must not carry out the sale/purchase transaction and, without delay, inform the Section 12A Nodal officer in the Central Board of Indirect Taxes and Customs (CBIC); if they hold any assets or funds of the designated individual/entity, they must freeze them without delay and inform the same Nodal officer."
+  },
+  {
+    "instruction": "In the RBI KYC Commercial Banks 2025, to whom must the CNO forward a copy of the freeze order besides the Principal Secretaries and Home Departments?",
+    "response": "The CNO must also forward a copy of the order to all Directors General of Police/Commissioners of Police of all States/UTs."
+  },
+  {
+    "instruction": "According to the RBI KYC Commercial Banks 2025, what communication methods must the State Nodal Officer use to send complete particulars of designated individuals/entities to the CNO?",
+    "response": "The State Nodal Officer must communicate the complete particulars by email, fax and post without delay."
+  },
+  {
+    "instruction": "What action should the State Police take as per the RBI KYC Commercial Banks 2025 after the State Nodal Officer sends details of designated individuals/entities?",
+    "response": "The State Police may conduct an inquiry to verify that the particulars sent are indeed of the designated individuals/entities, and the verification must be completed without delay and reported within 24 hours to the CNO."
+  },
+  {
+    "instruction": "Under the RBI KYC Commercial Banks 2025, what is the role of Central Agencies in verification of assets owned by designated individuals/entities?",
+    "response": "The CNO may have the verification conducted by the Central Agencies, and this verification would be completed expeditiously."
+  },
+  {
+    "instruction": "What must the Registrar do if there are reasons to believe beyond doubt that assets held by an individual/entity fall under clause (a) or (b) of sub‑section (2) of Section 12A, according to the RBI KYC Commercial Banks 2025?",
+    "response": "The Registrar shall prevent such individual/entity from conducting transactions and notify the State Nodal Officer by email, fax and post without delay."
+  }
+]

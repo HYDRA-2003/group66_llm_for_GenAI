@@ -1,0 +1,34 @@
+[
+  {
+    "instruction": "Under the SEBI Insider Trading Regulations 2015, what is prohibited for an insider regarding unpublished price sensitive information?",
+    "response": "No insider shall communicate, provide, or allow access to any unpublished price sensitive information to any person, including other insiders, except where such communication is in furtherance of legitimate purposes, performance of duties or discharge of legal obligations."
+  },
+  {
+    "instruction": "According to the SEBI Insider Trading Regulations 2015, what is prohibited for a person seeking unpublished price sensitive information?",
+    "response": "No person shall procure from or cause the communication by any insider of unpublished price sensitive information, except in furtherance of legitimate purposes, performance of duties or discharge of legal obligations."
+  },
+  {
+    "instruction": "What must the board of directors of an asset management company do to determine “legitimate purposes” under the SEBI Insider Trading Regulations 2015?",
+    "response": "The board of directors, with the approval of the Trustees, shall make a policy for determination of “legitimate purposes”, which includes sharing unpublished price sensitive information in the ordinary course of business with entities such as Trustees, Registrars, Custodians, Valuation Agencies, Fund Accountants, AMFI, Credit Rating Agencies, legal advisors, auditors or other consultants, provided it is not to evade the regulations."
+  },
+  {
+    "instruction": "Under the SEBI Insider Trading Regulations 2015, who is considered an “insider” when receiving unpublished price sensitive information for a legitimate purpose?",
+    "response": "Any person in receipt of unpublished price sensitive information pursuant to a “legitimate purpose” shall be considered an “insider” for purposes of this chapter and must be given notice to maintain confidentiality."
+  },
+  {
+    "instruction": "What contractual requirement must the board of directors of an asset management company impose on parties receiving unpublished price sensitive information under the SEBI Insider Trading Regulations 2015?",
+    "response": "The board must require the parties to execute agreements imposing confidentiality and non‑disclosure obligations, and such parties shall keep the information confidential and shall not deal in mutual fund units while in possession of the unpublished price sensitive information."
+  },
+  {
+    "instruction": "What are the record‑keeping obligations for organisations handling unpublished price sensitive information under the SEBI Insider Trading Regulations 2015?",
+    "response": "The board or heads of the organisation must maintain a structured digital database containing the nature of the information, names of persons who shared it, names of recipients, and their PAN or other authorized identifier; the database must be kept internally with controls, time‑stamping and audit trails, and preserved for at least eight years after the relevant transactions, or until the completion of any investigation or enforcement proceedings."
+  },
+  {
+    "instruction": "According to the SEBI Insider Trading Regulations 2015, what is the prohibition on trading by insiders possessing unpublished price sensitive information?",
+    "response": "No insider shall trade in the units of a scheme of a mutual fund when in possession of unpublished price sensitive information that may materially impact the net asset value of the scheme or the interest of its unit holders."
+  },
+  {
+    "instruction": "Under the SEBI Insider Trading Regulations 2015, what reporting requirement applies to off‑market inter‑se transfers between insiders possessing the same unpublished price sensitive information?",
+    "response": "Off‑market inter‑se transfers between insiders who possess the same unpublished price sensitive information and have made a conscious, informed trade decision must be reported to the asset management company within two working days, and the asset management company must notify the particulars to the stock exchange or as specified by the Board within two trading days from receipt of the disclosure or awareness."
+  }
+]

@@ -1,0 +1,42 @@
+[
+  {
+    "instruction": "Under FATF Recommendation 5, what specific conduct must countries criminalise according to the 2016 revision of INR.5?",
+    "response": "Countries must criminalise financing the travel of individuals who travel to a State other than their States of residence or nationality for the purpose of perpetration, planning, preparation, participation in terrorist acts, or the providing or receiving of terrorist training."
+  },
+  {
+    "instruction": "What amendment was made to the Glossary definition of ‘funds or other assets’ in the October 2016 revision of INR.5?",
+    "response": "The Glossary definition was revised by adding references to oil and other natural resources, and to other assets which may potentially be used to obtain funds."
+  },
+  {
+    "instruction": "According to the June 2017 revision, which United Nations Security Council Resolutions influenced the changes to INR.7 and related Glossary terms?",
+    "response": "The revisions to INR.7 and the Glossary definitions of “Designated person or entity”, “Designation” and “Without delay” were made to bring the text in line with the requirements of recent United Nations Security Council Resolutions."
+  },
+  {
+    "instruction": "What does the November 2017 revision of INR.18 clarify about information sharing within financial groups?",
+    "response": "It clarifies the requirements on sharing information related to unusual or suspicious transactions within financial groups and includes providing this information to branches and subsidiaries when necessary for AML/CFT risk management."
+  },
+  {
+    "instruction": "What new definitions were added to the Glossary in the October 2018 revision of Recommendation 15?",
+    "response": "The new definitions added were “virtual asset” and “virtual asset service provider”."
+  },
+  {
+    "instruction": "What does the June 2019 Interpretive Note to Recommendation 15 (INR.15) set out regarding virtual assets?",
+    "response": "It sets out the application of the FATF Standards to virtual asset activities and service providers."
+  },
+  {
+    "instruction": "In the October 2020 revision of Recommendation 1, what additional risk must countries, financial institutions and DNFBPs identify and assess?",
+    "response": "They must identify and assess the risks of potential breaches, non‑implementation or evasion of the targeted financial sanctions related to proliferation financing, as contained in FATF Recommendation 7."
+  },
+  {
+    "instruction": "What minor amendment was made to Recommendation 2 in the October 2020 revision concerning counter‑proliferation financing?",
+    "response": "A reference was inserted to counter proliferation financing in the context of national co‑operation and co‑ordination."
+  },
+  {
+    "instruction": "What clarification does the October 2021 revision of the Glossary provide about ‘designated categories of offences’?",
+    "response": "It clarifies the types of offences which fall within the ‘environmental crime’ category."
+  },
+  {
+    "instruction": "According to the October 2021 revision of Recommendation 23, what obligations are placed on DNFBPs regarding group‑wide programmes?",
+    "response": "DNFBPs are required to apply group‑wide programmes, and the Glossary definition of ‘financial group’ is clarified as not limited to Core Principles institutions."
+  }
+]

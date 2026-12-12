@@ -1,0 +1,34 @@
+[
+  {
+    "instruction": "Under FATF Recommendation 6, what is the obligation of countries regarding freezing funds of persons designated by the 1267 Committee and 1988 Committee?",
+    "response": "Countries must implement targeted financial sanctions without delay against persons and entities designated by the 1267 Committee and 1988 Committee when these Committees are acting under the authority of Chapter VII of the Charter of the United Nations."
+  },
+  {
+    "instruction": "According to FATF Recommendation 6, when is the freezing obligation triggered for designations under resolution 1373 (2001)?",
+    "response": "The freezing obligation is triggered by a designation at the (supra-)national level, as put forward either on the country’s own motion or at the request of another country, if the receiving country is satisfied, according to applicable legal principles, that the requested designation is supported by reasonable grounds, or a reasonable basis, to suspect or believe that the proposed designee meets the criteria for designation in resolution 1373 (2001)."
+  },
+  {
+    "instruction": "What does FATF Recommendation 6 require of all natural and legal persons within a country concerning assets of designated persons and entities?",
+    "response": "All natural and legal persons must freeze, without delay and without prior notice, the funds or other assets of designated persons and entities, including assets owned or controlled directly or indirectly, jointly owned or controlled, and assets derived from such funds, as well as assets of persons acting on behalf of or at the direction of designated persons or entities."
+  },
+  {
+    "instruction": "Under FATF Recommendation 6, what activities must be prohibited for nationals or persons within a jurisdiction regarding designated persons and entities, unless licensed or authorized?",
+    "response": "They must be prohibited from making any funds or other assets, economic resources, or financial or other related services available, directly or indirectly, wholly or jointly, for the benefit of designated persons and entities; entities owned or controlled by them; and persons acting on behalf of or at the direction of them, unless licensed, authorised or otherwise notified in accordance with the relevant Security Council resolutions."
+  },
+  {
+    "instruction": "What procedural step does FATF Recommendation 6 prescribe for communicating designations to the financial sector and DNFBPs?",
+    "response": "Countries should have mechanisms for communicating designations to the financial sector and the DNFBPs immediately upon taking such action, and providing clear guidance, particularly to financial institutions and other persons or entities, including DNFBPs, that may be holding targeted funds or other assets."
+  },
+  {
+    "instruction": "According to FATF Recommendation 6, what reporting requirement is placed on financial institutions and DNFBPs?",
+    "response": "Financial institutions and DNFBPs must report to competent authorities any assets frozen or actions taken in compliance with the prohibition requirements of the relevant Security Council resolutions, including attempted transactions, and ensure that such information is effectively utilised by the competent authorities."
+  },
+  {
+    "instruction": "What does FATF Recommendation 6 state about the rights of bona‑fide third parties when implementing the freezing obligations?",
+    "response": "Countries should adopt effective measures which protect the rights of bona fide third parties acting in good faith when implementing the obligations under Recommendation 6."
+  },
+  {
+    "instruction": "When requesting another country to give effect to freezing actions under resolution 1373 (2001), what information must the initiating country provide according to FATF Recommendation 6?",
+    "response": "The initiating country should provide as much detail as possible on the proposed name, including sufficient identifying information to allow accurate and positive identification of persons and entities, and specific information supporting a determination that the person or entity meets the relevant criteria for designation."
+  }
+]

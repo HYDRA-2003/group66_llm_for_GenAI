@@ -1,0 +1,42 @@
+[
+  {
+    "instruction": "Under the SEBI Insider Trading Regulations 2015, what is the maximum timeframe within which a Designated Person must execute pre‑cleared trades according to the code of conduct?",
+    "response": "The code of conduct shall specify any reasonable timeframe, which in any event shall not be more than seven business days, within which trades that have been pre‑cleared have to be executed by the Designated Person."
+  },
+  {
+    "instruction": "According to the SEBI Insider Trading Regulations 2015, what is the minimum period during which a Designated Person who is permitted to trade must not execute a contra trade?",
+    "response": "The code of conduct shall specify the period, which in any event shall not be less than two months, within which a Designated Person who is permitted to trade shall not execute a contra trade."
+  },
+  {
+    "instruction": "Under the SEBI Insider Trading Regulations 2015, what happens to profits or loss avoided from a contra trade that violates the restriction?",
+    "response": "The profits or loss avoided from such trade shall be liable to be disgorged by the asset management company and credited, under intimation to the Board, to the Investor Protection and Education Fund established by the Board."
+  },
+  {
+    "instruction": "In the SEBI Insider Trading Regulations 2015, are trading restrictions for contra trades applicable to Overnight Schemes?",
+    "response": "Trading restrictions imposed for contra trade shall not be applicable for Overnight Schemes."
+  },
+  {
+    "instruction": "What internal sanctions may the code of conduct under the SEBI Insider Trading Regulations 2015 prescribe for contravention of the code?",
+    "response": "The code of conduct shall stipulate internal sanctions and disciplinary actions, including wage freeze, suspension, recovery, etc., that may be imposed by the asset management company for the contravention of the code of conduct."
+  },
+  {
+    "instruction": "According to the SEBI Insider Trading Regulations 2015, what disclosure must Designated Persons provide annually regarding immediate relatives and material financial relationships?",
+    "response": "Designated Persons shall disclose names and Permanent Account Number or any other identifier authorized by law of immediate relatives and persons with whom such Designated Persons share a material financial relationship, as well as phone, mobile and cell numbers, on an annual basis and as and when the information changes."
+  },
+  {
+    "instruction": "How does the SEBI Insider Trading Regulations 2015 define a “material financial relationship”?",
+    "response": "A material financial relationship means a relationship in which one person is a recipient of any kind of payment such as by way of a loan or gift from a Designated Person during the immediately preceding twelve months, equivalent to at least 25% of the annual income of such Designated Person, but excludes relationships in which the payment is based on arm’s length transactions."
+  },
+  {
+    "instruction": "Under the SEBI Insider Trading Regulations 2015, how often must the compliance officer report to the board or its designated committee?",
+    "response": "The compliance officer shall provide reports to the Chairman of the Audit Committee or other analogous body, or to the Chairman of the board of directors or head(s) of the organisation at such frequency as may be stipulated by the board, but not less than once in a year."
+  },
+  {
+    "instruction": "What is the requirement regarding handling of unpublished price sensitive information under the SEBI Insider Trading Regulations 2015?",
+    "response": "All information shall be handled within the organisation on a need‑to‑know basis and no unpublished price sensitive information shall be communicated to any person except in furtherance of legitimate purposes, performance of duties or discharge of legal obligations."
+  },
+  {
+    "instruction": "According to the SEBI Insider Trading Regulations 2015, when must a mutual fund inform the stock exchange(s) of a violation of the regulations?",
+    "response": "If the asset management company observes a violation of these regulations, it shall promptly inform the stock exchange(s) in such form and manner as may be specified by the Board from time to time."
+  }
+]

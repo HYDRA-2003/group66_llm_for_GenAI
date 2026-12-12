@@ -1,0 +1,42 @@
+[
+  {
+    "instruction": "Under FATF Recommendation R.5, what is the requirement for customer due diligence?",
+    "response": "FATF Recommendation R.5 requires customer due diligence."
+  },
+  {
+    "instruction": "According to FATF Recommendation R.13 & SRIV, what must be reported regarding suspicious transactions?",
+    "response": "FATF Recommendation R.13 & SRIV mandates the reporting of suspicious transactions."
+  },
+  {
+    "instruction": "What does FATF Recommendation R.33 address in terms of transparency?",
+    "response": "FATF Recommendation R.33 addresses transparency and beneficial ownership of legal persons."
+  },
+  {
+    "instruction": "Which FATF Recommendation outlines the powers of law enforcement and investigative authorities?",
+    "response": "FATF Recommendation R.28 outlines the powers of law enforcement and investigative authorities."
+  },
+  {
+    "instruction": "What is the purpose of FATF Recommendation R.23 as stated in the text?",
+    "response": "FATF Recommendation R.23 concerns regulation and supervision of financial institutions."
+  },
+  {
+    "instruction": "When was the version of the FATF Recommendations adopted that is referenced in the text?",
+    "response": "The version was adopted on 15 February 2012."
+  },
+  {
+    "instruction": "Which FATF Recommendation deals with politically exposed persons?",
+    "response": "FATF Recommendation R.6 deals with politically exposed persons."
+  },
+  {
+    "instruction": "What does FATF Recommendation R.12 require of designated non‑financial businesses and professions (DNFBPs)?",
+    "response": "FATF Recommendation R.12 requires DNFBPs to conduct customer due diligence."
+  },
+  {
+    "instruction": "Which FATF Recommendation covers the confidentiality and tipping‑off provisions?",
+    "response": "FATF Recommendation R.14 covers confidentiality and tipping‑off."
+  },
+  {
+    "instruction": "What is the scope of FATF Recommendation SRVIII as listed in the text?",
+    "response": "FATF Recommendation SRVIII pertains to non‑profit organisations."
+  }
+]

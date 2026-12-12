@@ -1,0 +1,42 @@
+[
+  {
+    "instruction": "Under FATF Recommendation 10, what is the designated threshold for occasional transactions?",
+    "response": "The designated threshold for occasional transactions under Recommendation 10 is USD/EUR 15,000."
+  },
+  {
+    "instruction": "According to FATF Recommendation 12 interpretive note, when must a financial institution determine whether the beneficiaries of a life insurance policy are politically exposed persons?",
+    "response": "The determination must occur at the latest at the time of the payout."
+  },
+  {
+    "instruction": "What enhanced CDD measures does FATF recommend when the risks of money laundering or terrorist financing are higher?",
+    "response": "Enhanced CDD measures may include obtaining additional customer information (e.g., occupation, assets, public database data), updating identification data more regularly, obtaining information on the intended nature of the relationship, source of funds or wealth, reasons for transactions, senior‑management approval, enhanced monitoring, and requiring the first payment through an account in the customer’s name with a similarly regulated bank."
+  },
+  {
+    "instruction": "Under FATF Recommendation 13 interpretive note, to which types of relationships should the criteria (a) to (e) be applied in correspondent banking?",
+    "response": "The criteria should be applied to relationships established for securities transactions or funds transfers, whether for the cross‑border financial institution as principal or for its customers."
+  },
+  {
+    "instruction": "What are the examples of risk variables that FATF suggests financial institutions consider when assessing money‑laundering and terrorist‑financing risks?",
+    "response": "Examples include the purpose of an account or relationship, the level of assets to be deposited or the size of transactions, and the regularity or duration of the business relationship."
+  },
+  {
+    "instruction": "According to FATF, what simplified CDD measures may be used when the risk of money laundering or terrorist financing is lower?",
+    "response": "Simplified measures may include verifying identity after the relationship is established if transactions exceed a monetary threshold, reducing the frequency of identification updates, reducing ongoing monitoring based on a reasonable monetary threshold, and inferring purpose and nature of the relationship from transaction types rather than collecting specific information."
+  },
+  {
+    "instruction": "When are simplified CDD measures not acceptable under FATF guidance?",
+    "response": "Simplified CDD measures are not acceptable whenever there is a suspicion of money laundering or terrorist financing, or where specific higher‑risk scenarios apply."
+  },
+  {
+    "instruction": "What does FATF state about the relationship between lower money‑laundering risk for identification and verification and ongoing monitoring?",
+    "response": "Having a lower money‑laundering and terrorist‑financing risk for identification and verification does not automatically mean the same customer is lower risk for all types of CDD measures, especially for ongoing monitoring of transactions."
+  },
+  {
+    "instruction": "Under FATF Recommendation 12 interpretive note, what additional steps are required if higher risks are identified for a life insurance policy payout?",
+    "response": "Financial institutions must inform senior management before the payout and conduct enhanced scrutiny on the whole business relationship with the policyholder, considering a suspicious transaction report."
+  },
+  {
+    "instruction": "What does FATF recommend regarding the upkeep of CDD information for higher‑risk customers?",
+    "response": "Financial institutions should ensure that documents, data, or information collected under the CDD process are kept up‑to‑date and relevant by undertaking reviews of existing records, particularly for higher‑risk categories of customers."
+  }
+]

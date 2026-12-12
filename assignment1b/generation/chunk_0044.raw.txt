@@ -1,0 +1,42 @@
+[
+  {
+    "instruction": "Under the RBI Credit Debit Cards 2025 guidelines, what is the procedure for closing a credit card that has not been used for more than one year?",
+    "response": "The card‑issuer must first intimate the cardholder; if no reply is received within 30 days, the account is closed subject to payment of all dues, and the closure must be reported to the Credit Information Companies within 30 days."
+  },
+  {
+    "instruction": "According to the RBI Credit Debit Cards 2025 directions, which cardholder‑initiated actions are considered as ‘use’ of a credit card for the purpose of preventing closure?",
+    "response": "Any process initiated by the cardholder such as generation of statement, change of PIN, change in transaction controls, etc., is treated as ‘used’; calls to the customer care centre for other reasons are not considered."
+  },
+  {
+    "instruction": "Under the RBI Credit Debit Cards 2025 framework, what must happen to any credit balance after a credit card account is closed?",
+    "response": "The credit balance must be transferred to the cardholder’s bank account, and the card‑issuer must obtain the bank account details if they are not already available."
+  },
+  {
+    "instruction": "What guidance does the RBI Commercial Banks – Interest Rates on Advances Directions, 2025 provide to card‑issuers when determining interest rates on credit card dues?",
+    "response": "Card‑issuers must ensure the interest is justifiable based on cost incurred and expected return, prescribe a ceiling in line with other unsecured loans, and provide transparency if rates vary with payment or default history."
+  },
+  {
+    "instruction": "According to the RBI Credit Debit Cards 2025, how must card‑issuers disclose Annualized Percentage Rates (APR) to customers?",
+    "response": "Card‑issuers must quote APR for different situations (retail purchases, balance transfer, cash advances, non‑payment, late payment, etc.), provide the calculation method with clear examples, and display APR and annual fee with equal prominence in billing statements and the Welcome Kit."
+  },
+  {
+    "instruction": "What are the RBI Credit Debit Cards 2025 requirements regarding the calculation of the Minimum Amount Due (MAD) to avoid negative amortization?",
+    "response": "The MAD must be set so that it does not result in negative amortization; interest and other charges cannot be capitalised, and the MAD shall not be less than the sum of interest and charges (illustrated as ₹250 in the example)."
+  },
+  {
+    "instruction": "Under the RBI Credit Debit Cards 2025 rules, what warning must be displayed to cardholders who pay only the minimum amount due?",
+    "response": "A legend stating “Making only the minimum payment every month would result in the repayment stretching over months / years with consequential compounded interest payment on your outstanding balance” must be prominently displayed in all billing statements."
+  },
+  {
+    "instruction": "What does the RBI Credit Debit Cards 2025 specify about the suspension of the interest‑free credit period?",
+    "response": "The interest‑free credit period is suspended if any balance of the previous month’s bill is outstanding, and this must be explained in the MITC."
+  },
+  {
+    "instruction": "According to the RBI Credit Debit Cards 2025, when can a credit card account be reported as ‘past due’ to credit information companies or attract penal charges?",
+    "response": "An account may be reported as ‘past due’ and penal charges applied only when it remains ‘past due’ for more than three days."
+  },
+  {
+    "instruction": "What disclosure obligations do card‑issuers have under the RBI Credit Debit Cards 2025 regarding interest rate methodology and illustrative examples?",
+    "response": "Card‑issuers must indicate upfront the methodology of finance charge calculation with illustrative examples, especially when only part of the amount outstanding is paid, and must include these examples in the Welcome Kit and on their website."
+  }
+]

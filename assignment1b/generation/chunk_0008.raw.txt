@@ -1,0 +1,42 @@
+[
+  {
+    "instruction": "Under the RBI Credit Debit Cards 2025 guidelines, what must a card‑issuer do immediately after blocking a card for a customer?",
+    "response": "The card‑issuer shall immediately send a confirmation to the cardholder subsequent to the blocking of a card."
+  },
+  {
+    "instruction": "According to RBI Credit Debit Cards 2025, can a card‑issuer dispatch a new card to a customer without the customer’s request?",
+    "response": "No, a card‑issuer shall not dispatch a card to a customer unsolicited; for renewal the cardholder must be given an option to decline before the renewed card is dispatched."
+  },
+  {
+    "instruction": "What are the RBI Credit Debit Cards 2025 requirements regarding disclosure of discounts, cashbacks, reward points or loyalty points offered by a card‑issuer?",
+    "response": "Any such benefits must be provided transparently, including the source, with verifiable accounting in the issuer’s books; detailed information must be displayed on the issuer’s website and a copy provided to the cardholder."
+  },
+  {
+    "instruction": "Under RBI Credit Debit Cards 2025, what information about insurance cover must be included in every card statement when a card‑issuer provides such cover?",
+    "response": "The statement must include the availability of insurance, nomination details recorded by the Insurance Company, and the name, address, and telephone number of the Insurance Company handling claims; for group policies, contact details of the issuer’s officials must also be provided."
+  },
+  {
+    "instruction": "What does RBI Credit Debit Cards 2025 prescribe about the language and clarity of terms and conditions for card issuance and usage?",
+    "response": "The terms and conditions shall be mentioned in clear and simple language, preferably in English, Hindi and the local language, and must be comprehensible to the cardholder."
+  },
+  {
+    "instruction": "According to RBI Credit Debit Cards 2025, how must a card‑issuer handle charges that were not explicitly indicated at the time of card issue?",
+    "response": "The card‑issuer shall not levy any charge that was not explicitly indicated to the cardholder at the time of issue and without the cardholder’s explicit consent, except for service taxes that may be levied later by the Government or any statutory authority."
+  },
+  {
+    "instruction": "What notice period does RBI Credit Debit Cards 2025 require before a card‑issuer can alter the terms and conditions, and what happens if the cardholder does not withdraw?",
+    "response": "A 30‑day notice of the change must be given to the cardholder; if the cardholder does not withdraw within that period, the cardholder is deemed to have accepted the new terms."
+  },
+  {
+    "instruction": "Under RBI Credit Debit Cards 2025, what obligations are placed on the cardholder regarding PIN or code security?",
+    "response": "The cardholder must take all appropriate steps to keep the card safe and must not record the PIN or code in any form that could be intelligible or accessible to any third party."
+  },
+  {
+    "instruction": "What does RBI Credit Debit Cards 2025 require of a card‑issuer concerning the disclosure of a cardholder’s PIN or code?",
+    "response": "The card‑issuer shall exercise care when issuing PINs or codes and shall not disclose the cardholder’s PIN or code to anyone except the cardholder."
+  },
+  {
+    "instruction": "According to RBI Credit Debit Cards 2025, what details must be publicized on credit card bills and account statements for grievance redressal?",
+    "response": "The name, direct contact number, email‑id and postal address of the designated grievance redressal officer must be mentioned on the credit card bills and account statements."
+  }
+]
