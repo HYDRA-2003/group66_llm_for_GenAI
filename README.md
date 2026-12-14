@@ -67,3 +67,23 @@ Teammates can pull this repository and build directly on `assignment1b/train.jso
 - Required packages: `pymupdf`, `langdetect`, `pandas`, `tqdm`, `requests`, `transformers`, `matplotlib`, `truststore`
 - If running behind a campus/corporate SSL proxy on Windows, `truststore.inject_into_ssl()` is already included in the notebook so `requests` uses the Windows certificate store.
 - Set your API key via environment variable (`GROQ_API_KEY`, `GEMINI_API_KEY`, or `ANTHROPIC_API_KEY`)—never hardcode keys in notebooks.
+
+
+
+
+The repo has only the LoRA adapter (71 MB), not the base model. They download Qwen from Hugging Face automatically and attach your adapter. 
+from transformers import AutoModelForCausalLM, AutoTokenizer, BitsAndBytesConfig
+from peft import PeftModel
+import torch
+
+MODEL = "Qwen/Qwen2.5-1.5B-Instruct"
+ADAPTER = "assignment1b/finetuning/adapter"
+
+bnb = BitsAndBytesConfig(load_in_4bit=True, bnb_4bit_quant_type="nf4",
+                         bnb_4bit_compute_dtype=torch.float16,
+                         bnb_4bit_use_double_quant=True)
+tok = AutoTokenizer.from_pretrained(ADAPTER)
+base = AutoModelForCausalLM.from_pretrained(MODEL, quantization_config=bnb, device_map="auto")
+model = PeftModel.from_pretrained(base, ADAPTER)
+
+# Need a GPU runtime (Colab T4 works) and pip install transformers peft bitsandbytes accelerate.
