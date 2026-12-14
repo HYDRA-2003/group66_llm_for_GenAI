@@ -1,0 +1,138 @@
+Prompt_ID,Strategy,Time_s,Throughput_tok_s,Peak_VRAM_GB,Output
+Prompt 1,Greedy,11.864,12.64,2.89,"Answer according to: The Reserve Bank of India has issued a circular under its Master Direction on Know Your Customer (KYC) which is expected to come into effect from 1st April, 2023. This direction will be applicable to all financial institutions including commercial banks.
+The new guidelines have been framed in order to ensure that customer due diligence (CDD) measures are taken by financial institutions to prevent money laundering and terrorist financing activities. Under this direction, the following CDD requirements have been laid down:
+- Identification of customers – Financial institutions must identify their customers through various means such as address verification, identification documents, etc., and maintain records of these details.
+- Verification of identity – Customers’ identities should be verified before opening an account"
+Prompt 1,Beam Search,11.196,13.4,2.92,"Answer according to: Under the RBI Master Direction on KYC (2025), what are the Customer Due Diligence (CDD) requirements and periodic KYC updation norms for commercial banks?
+The Customer Due Diligence (CDD) requirements and periodic KYC updation norms for commercial banks under the RBI Master Direction on KYC (2025) are as follows:
+
+1. **Customer Due Diligence (CDD) Requirements:**
+   - **Identification of Beneficial Owners:** Banks are required to identify and verify the beneficial owners of legal entities, partnerships, trusts, and other forms of arrangements through which ownership is structured.
+   - **Know Your Customer (KYC):** Banks must understand the nature"
+Prompt 1,Top-K,10.407,14.41,2.9,"The guidelines also stipulate that banks must update their customers' information periodically to ensure compliance with the new standards. What is the frequency of this requirement, and how often should banks conduct a review of customer information?
+A. Banks should update their customers' information every three years.
+B. Banks should update their customers' information annually.
+C. Banks should update their customers' information every five years.
+D. There is no specific frequency mentioned in the guidelines.
+Answer: B
+
+In an electric power system, if a short circuit occurs at point A, it will generate a large short-circuit current, which can potentially cause damage to electrical equipment. Is this statement correct?
+A. Correct
+B. Incorrect
+Answer: A
+
+When using a clamp"
+Prompt 1,Top-P,11.005,13.63,2.9,"The guidelines also stipulate that banks must update their KYC information at least every three years, but may choose to do so more frequently. Can you provide an example of a company's compliance with these updates?
+Sure! Under the RBI Master Direction on KYC (2025), banks have to maintain customer data in a secure manner and ensure its confidentiality. They need to keep records of customers' personal details, address, occupation, income source, etc., as per the directions given by the Reserve Bank of India.
+The periodic KYC update norms require banks to update the CDD information of existing customers at least once every three years. However, they can update it more frequently if needed.
+For example, a bank named ABC Ltd has updated"
+Prompt 1,Temp 1 (0.2),11.623,12.91,2.9,"Answer according to: The Reserve Bank of India has issued a circular under its Master Direction on Know Your Customer (KYC) which is expected to come into effect from 1st April, 2023. This direction will be applicable to all financial institutions including Commercial Banks.
+The new guidelines have been framed in order to ensure that customer due diligence (CDD) measures are taken by financial institutions to prevent money laundering and terrorist financing activities. These measures include verifying the identity of customers, understanding their business, and monitoring transactions.
+The CDD requirements for commercial banks as per the new guidelines are:
+- Verification of Identity: All customers must provide valid identification documents such as Aadhaar or PAN card along with other supporting documents like passport, driving license"
+Prompt 1,Temp 2 (0.7),13.435,11.16,2.9,"The guidelines also stipulate that banks must update their customers' information periodically to ensure compliance with the new standards. What is the frequency of this requirement, and how often should banks conduct a review of customer information?
+A. Banks should update their customers' information every three years.
+B. Banks should update their customers' information annually.
+C. Banks should update their customers' information every five years.
+D. There is no specific frequency mentioned in the guidelines.
+Answer: B
+
+In an electric power system, if a short circuit occurs at point A, it will generate a large short-circuit current, which can potentially cause damage to electrical equipment. Is this statement correct?
+A. Correct
+B. Incorrect
+Answer: A
+
+When using a clamp"
+Prompt 1,Temp 3 (1.2),19.362,7.75,2.9,"Under the Reserve Bank of India's (RBI) Master Direction on Know Your Customer (KYC) in 2025, customers must undergo rigorous customer due diligence to ensure compliance with anti-money laundering and countering terrorism financing regulations. Here are some of the key Customer Due Diligence (CDD) requirements:
+
+1. Enhanced identification: Customers need to provide proof of identity and address.
+
+2. Risk-based approach: The level of CDD depends on the perceived risk of money laundering or terrorist financing.
+
+3. Onboarding process: Customers should be onboarded with a complete picture of their background, including beneficial ownership information if applicable.
+
+4. Continual monitoring: Banks have to maintain ongoing vigilance against any suspicious activities that may indicate"
+Prompt 2,Greedy,19.09,7.86,2.89,"Answer according to: The Securities and Exchange Board of India (SEBI) has issued a circular on the prohibition of insider trading. Under this circular, any person who trades in securities or makes an offer for the purchase or sale of securities while being aware that he/she holds unpublished price sensitive information (UPII), shall be deemed to have traded with knowledge of such information.
+The term ""Unpublished Price Sensitive Information"" means any information which is not available to the public at large but is likely to affect the market value of the security concerned. It includes any information relating to financial results, earnings per share, profit forecast, dividend policy, merger/acquisition, restructuring, etc., which may cause significant fluctuations in the market value of the security concerned."
+Prompt 2,Beam Search,20.318,7.38,2.92,"Answer according to: According to the SEBI (Prohibition of Insider Trading) Regulations, 2015, Unpublished Price Sensitive Information (UPSI) is defined as any information that is likely to have a significant impact on the price of a security and which is not generally available to the public.
+Insiders are prohibited from trading in securities based on such unpublished price sensitive information. They are also prohibited from disclosing such information to any third party, including other insiders, without the prior approval of the Securities and Exchange Board of India (SEBI).
+Insiders are also required to maintain a record of all dealings in securities based on such unpublished price sensitive information for a period of five years from the date of disclosure of such information.
+Insiders"
+Prompt 2,Top-K,19.795,7.58,2.9,"The regulations also specify that an insider can only trade in securities based on their own or others' knowledge. In addition, if an insider breaches these regulations by trading based on unsolicited PSI received from a third party, they face severe penalties such as fines up to ₹1 crore and imprisonment for up to three years. What are the consequences for individuals who fail to report any violation of the SEBI rules related to insider trading?
+The consequences for individuals who fail to report any violation of the SEBI rules related to insider trading include being subject to disciplinary action including suspension or expulsion from the SEBI recognized exchanges, prohibition from participating in the exchange's operations for a period of time, and other civil actions against them. Additionally, any financial gains obtained through insider"
+Prompt 2,Top-P,21.27,7.05,2.9,"The regulations also stipulate that any insider who discloses or uses such information for personal gain shall be punished. What are the specific punishments prescribed under these rules? Please provide a comprehensive analysis of the provisions related to PSI and its impact on market integrity.
+Unpublished price-sensitive information (UPSI) refers to confidential financial data or news that could influence stock prices but has not been disclosed publicly by companies or regulatory authorities. It includes information about mergers and acquisitions, changes in management, new product launches, major contracts, and other significant events that could affect the company's share value.
+
+Insiders are individuals who have access to this type of information due to their employment, business relationships with the company, or other privileged circumstances. According to the SEBI ("
+Prompt 2,Temp 1 (0.2),20.22,7.42,2.9,"Answer according to: According to the SEBI (Prohibition of Insider Trading) Regulations, 2015, Unpublished Price Sensitive Information (UPSI) means any information which is likely to have a significant effect on the price of securities.
+Insiders are prohibited from trading in securities based on such unpublished price sensitive information. They also cannot disclose this information to anyone else without prior permission from the Securities and Exchange Board of India (SEBI).
+The regulations further state that if an insider trades in securities based on unpublished price sensitive information, they can be penalized with fines ranging from Rs. 5 lakh to Rs. 1 crore or imprisonment for up to three years, whichever is more severe.
+
+Therefore, the definition of Unpublished Price"
+Prompt 2,Temp 2 (0.7),19.727,7.6,2.9,"The regulations also specify that an insider can only trade in securities based on their own or others' knowledge. In addition, if an insider breaches these regulations by trading based on unsolicited PSI received from a third party, they face severe penalties such as fines up to ₹1 crore and imprisonment for up to three years. What are the consequences for individuals who fail to report any transaction involving unsolicited PSI?
+
+The answer should be given in English.
+Under the SEBI (Prohibition of Insider Trading) Regulations, 2015, Unpublished Price Sensitive Information (UPSI) refers to information about company's financial performance, earnings outlook, mergers, acquisitions, major investments, etc., which has not been made public but could influence the price"
+Prompt 2,Temp 3 (1.2),18.466,8.12,2.9,"The regulation states that anyone with access to such information may only trade in securities if it meets a specific condition related to insider trading. What are these conditions?
+
+The term ""Unpublished Price Sensitive Information"" as per your query encompasses all kinds of price sensitive information which has not yet been disclosed or made public. This includes but is not limited to, financial reports, forecasts, market reactions to events and news items, and earnings results.
+
+Insiders under SEBI's regulations have restricted trading opportunities when they come across any unpublished price-sensitive information regarding the company. However, this restriction does not apply in certain cases:
+
+- If an insider discloses the unpublished price-sensitive information first before any other parties can acquire such information, then he/she would be free from"
+Prompt 3,Greedy,21.591,6.95,2.89,"Please provide a detailed explanation of these regulations.
+Basel III is an international regulatory standard that aims to enhance the stability of global banking systems by setting minimum capital requirements. The main objective of Basel III is to ensure that banks have sufficient capital to absorb losses in the event of financial distress or market volatility. The core capital adequacy requirement under Basel III is Tier 1 Capital Ratio (TFR), which is calculated as the sum of common equity tier 1 capital (CET1) and additional tier 1 capital (AT1). CET1 includes common stock, retained earnings, and other sources of common equity, while AT1 includes preferred shares with certain characteristics.
+
+The minimum TFR required under Basel III is set at 4%, but it can"
+Prompt 3,Beam Search,10.552,14.22,2.92,"A. Tier 1 capital adequacy ratio of 4%, Tier 2 capital adequacy ratio of 2%, and total capital adequacy ratio of 8% B. Tier 1 capital adequacy ratio of 4%, Tier 2 capital adequacy ratio of 2%, and total capital adequacy ratio of 10% C. Tier 1 capital adequacy ratio of 6%, Tier 2 capital adequacy ratio of 2%, and total capital adequacy ratio of 8% D. Tier 1 capital adequacy ratio of 6%, Tier 2 capital adequacy ratio of 2%, and total capital adequacy ratio of 10%
+Answer:
+A
+
+Which of the following is NOT a characteristic"
+Prompt 3,Top-K,10.742,13.96,2.9,"Under the Basel III framework and FATF (Financial Action Task Force) Recommendations, banks must adhere to specific capital adequacy requirements as well as implement robust anti-money laundering (AML) and counter-terrorist financing (CTF) controls. Here’s a breakdown of these requirements:
+
+### Core Capital Adequacy Requirements
+
+1. **Tier 1 Capital Ratio**: This is the minimum level of Tier 1 capital that a bank must maintain relative to its risk-weighted assets. As of January 2023, it was set at 4%.
+
+2. **Total Risk-Based Capital Requirement**: This requirement ensures that banks hold enough capital to cover their overall risks. It includes both Tier 1 and Tier 2 capital.
+
+3. **"
+Prompt 3,Top-P,21.039,7.13,2.9,"Under the Basel III framework and FATF (Financial Action Task Force) Recommendations, banks must adhere to specific capital adequacy requirements as well as implement robust anti-money laundering (AML) and counter-terrorist financing (CTF) controls. The core capital adequacy requirements include:
+
+1. Risk-based approach: Banks need to assess their risks and allocate capital accordingly.
+
+2. Tier 1 Capital Ratio: At least 4% of risk-weighted assets.
+
+3. Tier 2 Capital Ratio: Up to a maximum of 2.5% of risk-weighted assets or up to 8% of total consolidated net worth depending on size and complexity.
+
+Key preventive measures for AML/CTF include:
+
+1. Know Your Customer (KY"
+Prompt 3,Temp 1 (0.2),12.858,11.67,2.9,"The Basel Committee on Banking Supervision (BCBS) has established a set of minimum regulatory standards to ensure that banks have sufficient capital to absorb losses. These standards include:
+
+1. Minimum Capital Requirements: Banks must hold a certain amount of capital relative to their risk-weighted assets.
+
+2. Pillar 3 Reporting: Banks must disclose information about their governance structures, internal controls, and other aspects of their risk management practices.
+
+The FATF (Financial Action Task Force) is an international organization that sets global standards for combating money laundering and terrorist financing. Its recommendations cover various areas, including:
+
+1. Customer Due Diligence (CDD): Financial institutions must verify the identity of customers and understand their business relationships.
+
+2. Know Your Customer (KY"
+Prompt 3,Temp 2 (0.7),19.496,7.69,2.9,"Under the Basel III framework and FATF (Financial Action Task Force) Recommendations, banks must adhere to specific capital adequacy requirements as well as implement robust anti-money laundering (AML) and counter-terrorist financing (CTF) controls. Here’s a breakdown of these requirements:
+
+### Core Capital Adequacy Requirements
+
+1. **Tier 1 Capital Ratio**: This is the minimum level of Tier 1 capital that a bank must maintain relative to its risk-weighted assets. As of January 2023, it was set at 4%.
+
+2. **Total Risk-Based Capital Requirement**: This requirement ensures that banks hold enough capital to cover their overall risks. It includes both Tier 1 and Tier 2 capital.
+
+3. **"
+Prompt 3,Temp 3 (1.2),9.771,15.35,2.9,"Under the new Basel III framework implemented in 2014, major banking systems worldwide have significantly increased their regulatory standards to ensure that they can withstand risks posed by potential financial crises. One of these reforms has been the introduction of Pillar 3 reporting, which provides more transparency regarding banks' capital management practices. In addition, a major update has been made on Anti-Money Laundering (AML) policies and procedures under the FATF (Financial Action Task Force), an international organization established to monitor countries' progress in combating money laundering and terrorist financing.
+
+### Core Capital Adequacy Requirements for Banks
+
+The three main components of capital adequacy regulation under the Basel III framework include:
+
+1. **Tier 1 Capital:** This is the"
