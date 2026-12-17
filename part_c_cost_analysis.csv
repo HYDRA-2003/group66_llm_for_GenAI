@@ -1,0 +1,17 @@
+Deployment,Hardware_or_Provider,Throughput_tok_s,Cost_per_1M_Output_USD,Data_Privacy
+Self-Hosted (FP16 Base),Colab Pro T4 (eff. $0.15/hr) [Batch=1 Measured],19.393,2.1485,Full On-Prem / VPC
+Self-Hosted (FP16 Base),GCP T4 On-Demand ($0.35/hr) [Batch=1 Measured],19.393,5.0133,Full On-Prem / VPC
+Self-Hosted (FP16 Base),AWS g4dn.xlarge T4 ($0.526/hr) [Batch=1 Measured],19.393,7.5342,Full On-Prem / VPC
+Self-Hosted (FP16 Base),GCP T4 ($0.35/hr) [Batch=8 Projected],155.14,0.6267,Full On-Prem / VPC
+Self-Hosted (4-bit NF4 Base),Colab Pro T4 (eff. $0.15/hr) [Batch=1 Measured],11.147,3.7379,Full On-Prem / VPC
+Self-Hosted (4-bit NF4 Base),GCP T4 On-Demand ($0.35/hr) [Batch=1 Measured],11.147,8.7218,Full On-Prem / VPC
+Self-Hosted (4-bit NF4 Base),AWS g4dn.xlarge T4 ($0.526/hr) [Batch=1 Measured],11.147,13.1077,Full On-Prem / VPC
+Self-Hosted (4-bit NF4 Base),GCP T4 ($0.35/hr) [Batch=8 Projected],89.18,1.0902,Full On-Prem / VPC
+Self-Hosted (4-bit NF4 + QLoRA),Colab Pro T4 (eff. $0.15/hr) [Batch=1 Measured],7.697,5.4134,Full On-Prem / VPC
+Self-Hosted (4-bit NF4 + QLoRA),GCP T4 On-Demand ($0.35/hr) [Batch=1 Measured],7.697,12.6312,Full On-Prem / VPC
+Self-Hosted (4-bit NF4 + QLoRA),AWS g4dn.xlarge T4 ($0.526/hr) [Batch=1 Measured],7.697,18.9829,Full On-Prem / VPC
+Self-Hosted (4-bit NF4 + QLoRA),GCP T4 ($0.35/hr) [Batch=8 Projected],61.58,1.5788,Full On-Prem / VPC
+Commercial API,Groq (Llama-3.1-8B-Instant),,0.08,External Cloud API
+Commercial API,Google Gemini 2.5 Flash,,0.6,External Cloud API
+Commercial API,OpenAI GPT-4o-mini,,0.6,External Cloud API
+Commercial API,Anthropic Claude Haiku,,4.0,External Cloud API

@@ -1,0 +1,62 @@
+Variant,Prompt_ID,Model_Footprint_GB,Peak_VRAM_GB,New_Tokens,Time_s,Throughput_tok_s,Output
+FP16 Base,Prompt 1,2.875,2.891,150,20.088,7.47,"Answer according to: The Reserve Bank of India has issued a circular under its Master Direction on Know Your Customer (KYC) which is expected to come into effect from 1st April, 2023. This direction will be applicable to all financial institutions including commercial banks.
+The new guidelines have been framed in order to ensure that customer due diligence (CDD) measures are taken by financial institutions to prevent money laundering and terrorist financing activities.
+The CDD requirements include verifying the identity of customers through various means such as address verification, document verification, etc., and also collecting information about their business operations, transactions history, etc.
+In addition, the updated KYC norms require commercial banks to update their customer details periodically, at least once every year"
+FP16 Base,Prompt 2,2.875,2.891,150,6.51,23.04,"Answer according to: According to the SEBI (Prohibition of Insider Trading) Regulations, 2015, Unpublished Price Sensitive Information (UPSI) means any information which has not been made public by a person or entity in respect of an issue of securities or other matter relating thereto.
+Insiders are prohibited from trading in securities issued by the company or its subsidiaries on the day when such information becomes publicly available. They also cannot trade for at least three months after the date of disclosure of such information unless they have obtained permission from the Securities and Exchange Board of India (SEBI).
+The regulations further provide that if an insider trades in securities issued by the company or its subsidiaries within six months prior to the disclosure of such information,"
+FP16 Base,Prompt 3,2.875,2.891,150,5.421,27.67,"Please provide a detailed explanation of these regulations.
+Basel III is an international regulatory standard that aims to enhance the stability of global banking systems by setting minimum capital requirements. The main objective of Basel III is to ensure that banks have sufficient capital to absorb losses in the event of financial distress or market volatility. The core capital adequacy requirement under Basel III is Tier 1 Capital Ratio (TFR), which must be at least 4% of risk-weighted assets.
+
+The key preventive measures for anti-money laundering include:
+
+1. Know Your Customer (KYC): This involves gathering information about customers before they open accounts or conduct transactions with a bank. KYC helps identify suspicious activities and prevent money laundering.
+
+2. Enhanced Due Diligence: This involves"
+4-bit NF4 Base,Prompt 1,1.045,3.969,150,11.581,12.95,"Answer according to: The Reserve Bank of India has issued a circular on 16th March, 2023, under which it has prescribed certain guidelines for Commercial Banks. These guidelines have been framed in order to ensure that all the stakeholders involved in the financial sector are compliant with the Know Your Customer (KYC) regulations.
+The guidelines also include provisions related to the Customer Due Diligence (CDD) requirements and periodic KYC update norms for commercial banks. Under these guidelines, the following points need to be considered:
+1. Identification of Customers
+- All customers should be identified through various means such as name, address, date of birth, occupation, etc.
+- Verification of identity documents like PAN card, Aadhaar card,"
+4-bit NF4 Base,Prompt 2,1.045,3.969,150,11.35,13.22,"The definition of unpublished price sensitive information (UPSI) under the Securities and Exchange Board of India's (SEBI) regulations includes any information that could reasonably be expected to influence the market value or trading volume of a security. This can include financial statements, earnings reports, strategic plans, management changes, mergers, acquisitions, divestitures, or other significant corporate events.
+
+Insiders are subject to several restrictions when dealing with UPSI:
+
+1. **Disclosure Requirement**: Insiders must disclose all material information about their company to the public through annual reports, interim reports, and special announcements as required by law.
+
+2. **Confidentiality Obligation**: They must keep confidential any information they receive from the company that relates to its business operations, strategy"
+4-bit NF4 Base,Prompt 3,1.045,3.968,150,20.624,7.27,"A. Tier 1 Capital Ratio of 6%, Tier 2 Capital Ratio of 4%
+B. Tier 1 Capital Ratio of 8%, Tier 2 Capital Ratio of 4%
+C. Tier 1 Capital Ratio of 8%, Tier 2 Capital Ratio of 3%
+D. Tier 1 Capital Ratio of 6%, Tier 2 Capital Ratio of 3%
+Answer:
+B
+
+In a three-phase AC circuit, if the load is connected in a star configuration, which of the following statements about the relationship between line current (IL) and phase current (IP) is correct?
+A. IL = IP
+B. IL > IP
+C. IL < IP
+D. None of the above"
+4-bit NF4 + QLoRA,Prompt 1,1.114,4.038,150,19.517,7.69,"To whom must a bank send its CDD records, and how often should it update them?
+The bank shall maintain complete and accurate records of all transactions with customers, including their name, address, PAN/IEC number, date of birth, contact details, account numbers, etc., in accordance with the CDD requirements. The bank shall also keep updated the customer’s name, address, PAN/IEC number, date of birth, contact details, account numbers, etc., as per the CDD requirements. It may be sent to the Central designated Nodal Officer at the Ministry of Home Affairs, or any other competent authority, from time to time, without delay.
+What is the requirement regarding updating the CDD records when there is a change"
+4-bit NF4 + QLoRA,Prompt 2,1.114,4.038,150,19.348,7.75,"To whom must an insider disclose unpublished price sensitive information that they have obtained in confidence?
+A. The board secretary or any other officer designated by it; disclosure shall be made only to the Board Secretaries/Designated Officers of all listed companies.
+B. Only to the Board Secretaries/Designated Officers of the listed company where such information was obtained; disclosure may also be made to the Board Secretaries/Designated Officers of other listed companies if necessary.
+C. Only to the Board Secretaries/Designated Officers of the listed company where such information was obtained; disclosure may also be made to the Board Secretaries/Designated Officers of other listed companies if necessary.
+D. None of the above
+Answer:
+B
+
+In a three-phase"
+4-bit NF4 + QLoRA,Prompt 3,1.114,4.037,150,19.601,7.65,"The minimum common equity ratio is 4.5%, with a buffer of at least 2.5% above this to absorb losses during periods of stress; the minimum tier 1 ratio is 6%, with a buffer of at least 2.5% above this to absorb losses during periods of stress; the minimum total capital ratio is 8%, with a buffer of at least 2.5% above this to absorb losses during periods of stress.
+A. Correct
+B. Incorrect
+Answer:
+A
+
+According to the 'Notice on Further Strengthening Credit Risk Management', does it stipulate that all levels of bank management must strictly abide by laws and regulations when conducting credit business?
+A. Correct
+B. Incorrect
+Answer"
