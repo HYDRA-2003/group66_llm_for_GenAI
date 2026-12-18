@@ -1,0 +1,19 @@
+Prompt_ID,Baseline_Words,Adapter_Words,Baseline_Output,FineTuned_Adapter_Output
+Prompt 1,110,36,"The Basel III framework was introduced by the Basel Committee on Banking Supervision in 2010 as an update to the previous Basel II Accord (2004). Its primary objective is to enhance the stability of global financial systems by strengthening regulatory standards for banks' capital adequacy, leverage ratios, and liquidity risk management.
+
+**Key Requirements:**
+
+1. **Capital Adequacy Ratio:** Banks are required to hold more capital against their assets than under Basel II. This includes minimum capital requirements based on risk-weighted assets (RWA), which have been increased from 8% to 10%. Additionally, there's a new Pillar 3 requirement that banks must disclose information about their governance structures, internal controls, and other aspects","The framework aims to enhance global financial stability by improving the resilience of banks and other systemically important financial institutions (SIFIs) through higher minimum capital standards, more effective use of off‑balance‑sheet exposures, and enhanced disclosure requirements."
+Prompt 2,115,29,"Customer Due Diligence (CDD) plays a crucial role in anti-money laundering (AML) compliance by ensuring that financial institutions have a thorough understanding of their clients, including their identity, background, and activities. This process helps to prevent money laundering, terrorist financing, and other illicit activities.
+
+The importance of identifying and verifying customers lies in several aspects:
+
+1. Risk assessment: By gathering information about potential customers, financial institutions can assess the risk associated with each client. This allows them to implement appropriate controls and measures to mitigate risks.
+2. Compliance with regulations: CDD requirements are set out in various AML laws and regulations, such as the USA PATRIOT Act, EU Money Laundering Directive, and FATF Recommendations. Adher",Customer Due Diligence (CDD) is an essential component of anti‑money laundering compliance that helps identify and verify customers and monitor their transactions to prevent money laundering and terrorist financing.
+Prompt 3,129,85,"Unpublished price-sensitive information refers to any information that is not yet publicly available and could potentially affect the value or price of a security. Under SEBI's insider trading regulatory framework, it is illegal to trade in securities based on this type of information before it becomes public.
+
+Restrictions on trading while possessing such information are important for several reasons:
+
+1. Market Integrity: By prohibiting traders from engaging in transactions based on undisclosed information, the regulator aims to maintain fair and orderly markets. This helps prevent manipulation and ensures that all investors have equal access to relevant information when making investment decisions.
+
+2. Investor Protection: Limiting trades based on unpublicized information protects investors who may be unaware of these potential impacts. It also discourages insiders from using their privileged knowledge","Unpublished price sensitive information is any information that may be used to trade or influence trading in listed securities which has not been made public by the listed entity; it includes material non‑public information about the financial position, business operations, assets, liabilities, performance, future prospects, plans, strategy, capital structure, credit rating, potential conflicts with other entities, etc., of the listed entity. Restrictions on trading while possessing such information help ensure fair treatment of all shareholders and prevent unfair advantage being taken of price sensitive information."
