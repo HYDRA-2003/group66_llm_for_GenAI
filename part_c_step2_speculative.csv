@@ -1,5 +1,5 @@
 Prompt_ID,Baseline_Time_s,Speculative_Time_s,Baseline_tok_s,Speculative_tok_s,Speedup_x,Peak_VRAM_GB,Exact_Match_vs_Greedy,Speculative_Output
-Prompt 1,7.096,12.367,21.14,12.13,0.57,5.04,False,"The Basel III framework was introduced by the Basel Committee on Banking Supervision in 2010 as an update to the previous Basel II Accord (2004). Its primary purpose is to enhance the stability of global financial systems by strengthening regulatory standards for banks' capital adequacy, leverage ratios, and liquidity risk management.
+Prompt 1,7.182,10.207,20.88,14.7,0.7,5.04,False,"The Basel III framework was introduced by the Basel Committee on Banking Supervision in 2010 as an update to the previous Basel II Accord (2004). Its primary purpose is to enhance the stability of global financial systems by strengthening regulatory standards for banks' capital adequacy, leverage ratios, and liquidity risk management.
 
 Key Requirements:
 
@@ -14,12 +14,12 @@ Leverage Ratio:
 Liquidity Risk Management:
 - Liquidity Coverage Ratio (LCR): 100%
 - Net Stable Funding Ratio"
-Prompt 2,7.268,11.067,20.64,13.55,0.66,5.01,False,"Customer Due Diligence (CDD) plays a crucial role in anti-money laundering (AML) compliance by helping financial institutions to identify, verify, and monitor suspicious activities that may indicate money laundering or terrorist financing. The purpose of CDD is to ensure that financial institutions have sufficient information about their customers to detect any unusual or suspicious activity.
+Prompt 2,10.974,10.8,13.67,13.89,1.02,5.01,False,"Customer Due Diligence (CDD) plays a crucial role in anti-money laundering (AML) compliance by helping financial institutions to identify, verify, and monitor suspicious activities that may indicate money laundering or terrorist financing. The purpose of CDD is to ensure that financial institutions have sufficient information about their customers to detect any unusual or suspicious activity.
 
 Identifying and verifying customers involves gathering detailed information about each individual who conducts business with a financial institution. This includes obtaining identification documents such as passports, driver's licenses, or other government-issued IDs. Financial institutions also need to confirm the identity of their customers through various means, such as asking for additional documentation or conducting background checks.
 
 Monitoring customers' transactions is another critical aspect of CDD. Financial institutions must closely"
-Prompt 3,7.012,19.461,21.39,7.71,0.36,5.04,False,"Unpublished price-sensitive information refers to any confidential or proprietary information that is not yet publicly available and could potentially affect the value of a security. Under SEBI's insider trading regulatory framework, it is illegal to trade in securities based on this type of information without authorization from the issuer or its authorized representative.
+Prompt 3,7.047,42.145,21.29,3.56,0.17,5.04,False,"Unpublished price-sensitive information refers to any confidential or proprietary information that is not yet publicly available and could potentially affect the value of a security. Under SEBI's insider trading regulatory framework, it is illegal to trade in securities based on this type of information without authorization from the issuer or its authorized representative.
 
 Restrictions on trading while possessing such information are important for several reasons:
 
