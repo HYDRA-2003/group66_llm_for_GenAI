@@ -1,0 +1,19 @@
+Prompt_ID,Prompt,Time_s,Throughput_tok_s,Peak_VRAM_GB,Baseline_Output
+Prompt 1,"Explain the purpose of the Basel III framework. Discuss its key requirements relating to capital adequacy, leverage ratio, and liquidity risk management. Provide a structured answer.",7.852,19.1,4.04,"The Basel III framework was introduced by the Basel Committee on Banking Supervision in 2010 as an update to the previous Basel II Accord (2004). Its primary objective is to enhance the stability of global financial systems by strengthening regulatory standards for banks' capital adequacy, leverage ratios, and liquidity risk management.
+
+**Key Requirements:**
+
+1. **Capital Adequacy Ratio:** Banks are required to hold more capital against their assets than under Basel II. This includes minimum capital requirements based on risk-weighted assets (RWA), which have been increased from 8% to 10%. Additionally, there's a new Pillar 3 requirement that banks must disclose information about their governance structures, internal controls, and other aspects"
+Prompt 2,What is the role of customer due diligence (CDD) in anti-money laundering compliance? Explain the importance of identifying and verifying customers and monitoring their transactions.,7.605,19.72,4.04,"Customer Due Diligence (CDD) plays a crucial role in anti-money laundering (AML) compliance by ensuring that financial institutions have a thorough understanding of their clients, including their identity, background, and activities. This process helps to prevent money laundering, terrorist financing, and other illicit activities.
+
+The importance of identifying and verifying customers lies in several aspects:
+
+1. Risk assessment: By gathering information about potential customers, financial institutions can assess the risk associated with each client. This allows them to implement appropriate controls and measures to mitigate risks.
+2. Compliance with regulations: CDD requirements are set out in various AML laws and regulations, such as the USA PATRIOT Act, EU Money Laundering Directive, and FATF Recommendations. Adher"
+Prompt 3,Explain the concept of unpublished price sensitive information under SEBI's insider trading regulatory framework. Why are restrictions on trading while possessing such information important for securities market integrity?,7.479,20.06,4.04,"Unpublished price-sensitive information refers to any information that is not yet publicly available and could potentially affect the value or price of a security. Under SEBI's insider trading regulatory framework, it is illegal to trade in securities based on this type of information before it becomes public.
+
+Restrictions on trading while possessing such information are important for several reasons:
+
+1. Market Integrity: By prohibiting traders from engaging in transactions based on undisclosed information, the regulator aims to maintain fair and orderly markets. This helps prevent manipulation and ensures that all investors have equal access to relevant information when making investment decisions.
+
+2. Investor Protection: Limiting trades based on unpublicized information protects investors who may be unaware of these potential impacts. It also discourages insiders from using their privileged knowledge"

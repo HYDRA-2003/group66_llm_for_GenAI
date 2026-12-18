@@ -1,11 +1,28 @@
-Prompt_ID,Baseline_Time_s,Speculative_Time_s,Baseline_tok_s,Speculative_tok_s,Speedup_x,Peak_VRAM_GB,Speculative_Output
-Prompt 1,11.864,28.387,12.64,5.28,0.42,3.84,"Answer according to: The Reserve Bank of India has issued a circular under its Master Direction on Know Your Customer (KYC) which is expected to come into effect from 1st April, 2023. This direction will be applicable to all financial institutions including commercial banks.
-The new guidelines have been framed in order to ensure that customer due diligence (CDD) measures are taken by financial institutions to prevent money laundering and terrorist financing activities. It also aims at ensuring compliance with international standards such as FATF recommendations.
-The CDD requirements include verifying the identity of customers through various means like address verification, document checks, etc., and obtaining information about their purpose of transaction, source of funds, beneficial ownership details, etc. Banks must also maintain"
-Prompt 2,19.09,31.082,7.86,4.83,0.61,3.9,"Answer according to: The Securities and Exchange Board of India (SEBI) has issued a circular on the prohibition of insider trading. Under this circular, it has been clarified that any information which is not publicly available but can be used by an individual or entity for making investment decisions in securities market will be considered as unpublished price sensitive information.
-The term ""Unpublished Price Sensitive Information"" (UPSI) means any information which is not publicly available but can be used by an individual or entity for making investment decisions in the securities market. It includes all types of information such as financial statements, earnings reports, merger and acquisition announcements, etc., which are likely to affect the prices of securities traded in the market.
-Under the regulations, if an insider comes"
-Prompt 3,21.591,48.589,6.95,3.09,0.44,3.9,"Please provide a detailed explanation of these regulations.
-Basel III is an international regulatory standard that aims to enhance the stability of global banking systems by setting minimum capital requirements. The main objective of Basel III is to ensure that banks have sufficient capital to absorb losses in the event of financial distress or market volatility. The core capital adequacy requirement under Basel III is Tier 1 Capital Ratio (TFR), which is defined as the ratio of Tier 1 Capital to Risk-Weighted Assets.
+Prompt_ID,Baseline_Time_s,Speculative_Time_s,Baseline_tok_s,Speculative_tok_s,Speedup_x,Peak_VRAM_GB,Exact_Match_vs_Greedy,Speculative_Output
+Prompt 1,7.182,10.207,20.88,14.7,0.7,5.04,False,"The Basel III framework was introduced by the Basel Committee on Banking Supervision in 2010 as an update to the previous Basel II Accord (2004). Its primary purpose is to enhance the stability of global financial systems by strengthening regulatory standards for banks' capital adequacy, leverage ratios, and liquidity risk management.
 
-The TFR must be at least 4.5% of risk-weighted assets, with a minimum buffer of 2.5%. This means that banks need to hold more capital than required by the Basel II standards to meet the new capital requirements set by Basel"
+Key Requirements:
+
+Capital Adequacy:
+- Minimum Tier 1 Capital Ratio: 4%
+- Minimum Total Capital Ratio: 6%
+- Minimum Common Equity Tier 1 Capital Ratio: 2.5%
+
+Leverage Ratio:
+- Leverage Ratio: 3% or less
+
+Liquidity Risk Management:
+- Liquidity Coverage Ratio (LCR): 100%
+- Net Stable Funding Ratio"
+Prompt 2,10.974,10.8,13.67,13.89,1.02,5.01,False,"Customer Due Diligence (CDD) plays a crucial role in anti-money laundering (AML) compliance by helping financial institutions to identify, verify, and monitor suspicious activities that may indicate money laundering or terrorist financing. The purpose of CDD is to ensure that financial institutions have sufficient information about their customers to detect any unusual or suspicious activity.
+
+Identifying and verifying customers involves gathering detailed information about each individual who conducts business with a financial institution. This includes obtaining identification documents such as passports, driver's licenses, or other government-issued IDs. Financial institutions also need to confirm the identity of their customers through various means, such as asking for additional documentation or conducting background checks.
+
+Monitoring customers' transactions is another critical aspect of CDD. Financial institutions must closely"
+Prompt 3,7.047,42.145,21.29,3.56,0.17,5.04,False,"Unpublished price-sensitive information refers to any confidential or proprietary information that is not yet publicly available and could potentially affect the value of a security. Under SEBI's insider trading regulatory framework, it is illegal to trade in securities based on this type of information without authorization from the issuer or its authorized representative.
+
+Restrictions on trading while possessing such information are important for several reasons:
+
+1. Market Integrity: By prohibiting traders from engaging in transactions based on undisclosed material non-public information (MNPI), the regulator aims to maintain fair and orderly markets. This helps prevent manipulation and ensures that investors have access to accurate information when making decisions about their investments.
+
+2. Investor Protection: The prohibition against using MNPI for personal gain protects investors by preventing them from being exploited through"

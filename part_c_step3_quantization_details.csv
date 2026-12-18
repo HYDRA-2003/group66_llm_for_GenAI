@@ -1,0 +1,181 @@
+Configuration,Prompt_ID,text,new_tokens,time_s,tok_s,peak_vram_gb
+bfloat16 (Part A baseline),P1,"The Basel III framework was established by the Basel Committee on Banking Supervision in 2010 as an update to the previous Basel II Accord. Its primary purpose is to enhance the stability of global financial systems by improving the quality and quantity of bank capital, reducing risks associated with credit exposures, and ensuring that banks have sufficient liquidity to meet their obligations.
+
+Key Requirements:
+
+Capital Adequacy: Under Basel III, banks are required to hold higher levels of Tier 1 capital (common equity) relative to total risk-weighted assets compared to Basel II. This includes minimum capital ratios for common equity tier 1 (CET1), which must be at least 4.5% of risk-weighted assets, and for Tier 1 capital,",150,13.766,10.9,4.04
+bfloat16 (Part A baseline),P2,"Customer Due Diligence (CDD) plays a crucial role in anti-money laundering (AML) compliance by ensuring that financial institutions have a thorough understanding of their clients, including their identity, background, and activities. This helps to prevent money laundering, terrorist financing, and other forms of illicit activity.
+
+The importance of identifying and verifying customers lies in several aspects:
+
+1. Risk assessment: By gathering information about customers, financial institutions can assess the risk associated with each client, enabling them to implement appropriate controls and measures to mitigate risks.
+2. Suspicious transaction reporting: Identifying suspicious activities or patterns among customers can help detect potential money laundering or terrorist financing attempts early on.
+3. Compliance with regulations: CDD requirements are often mandated by regulatory bodies such",150,7.016,21.38,4.04
+bfloat16 (Part A baseline),P3,"Unpublished price-sensitive information refers to any information that is not publicly available and could potentially affect the value or price of a security. Under SEBI's insider trading regulatory framework, it is prohibited for insiders (such as directors, senior executives, employees, etc.) to trade in securities based on this type of information before it becomes public.
+
+The reason why restrictions on trading while possessing such information are important for securities market integrity is because they help prevent insider traders from manipulating the market by using their privileged knowledge to buy or sell securities at an advantage over other investors. This can lead to unfair advantages for insiders and distortions in the prices of securities, which can harm the interests of ordinary shareholders and undermine the fairness and efficiency of the securities market.
+
+By prohibiting insiders",150,7.005,21.41,4.04
+bfloat16 (Part A baseline),P4,"The RBI has introduced a new framework for customer due diligence (KYD) that requires financial institutions to conduct thorough investigations of their clients before they can provide them with services. This is known as periodic KYC update.
+The RBI has divided its customers into three categories: low-risk, medium-risk, and high-risk. Each category has different levels of scrutiny required by the bank when it comes to conducting a periodic KYC update.
+For low-risk customers, banks are only required to perform a basic review of the client's identity and address information. They may also be asked to provide additional documentation if there is any reason to suspect that the client might pose a risk to the bank or its customers.
+Medium-risk customers require more extensive due diligence than low-risk customers",150,6.93,21.65,4.04
+bfloat16 (Part A baseline),P5,"Answer according to: The Financial Action Task Force on Money Laundering (FATF) has issued a new set of recommendations that will be implemented by member countries in 2013.
+The recommendations, which are based on the FATF’s 40th report, cover areas such as beneficial ownership transparency, customer due diligence, suspicious transaction reporting, and combating money laundering and terrorist financing.
+Under the recommendations, PEPs must have their own bank accounts and cannot hold any other financial assets or investments. They also need to provide proof of wealth every three years.
+Correspondent banks should not establish business with PEPs unless they can prove that there is no risk of money laundering or terrorism financing.
+In addition, all banks must",150,7.073,21.21,4.04
+bfloat16 (Part A baseline),P6,"The LCR is a liquidity ratio that measures an institution's ability to meet its liquidity needs over a short-term period, typically one year or less. It is designed to ensure that banks have sufficient liquid assets to cover their liabilities for at least 30 days without needing to sell securities.
+The NSFR, on the other hand, is a more comprehensive measure of a bank's ability to obtain stable funding sources over a longer period, typically three years or more. It aims to reduce the risk of systemic financial instability by ensuring that banks have access to long-term stable funding sources.
+In summary, while the LCR focuses on meeting liquidity needs over a shorter time horizon, the NSFR provides a broader perspective on a bank's funding stability over a longer",150,7.327,20.47,4.04
+bfloat16 (Part A baseline),P7,"Answer according to: The Board of Directors (Board) is a body established under Section 143(1)(a) of the Companies Act, 2013. It consists of directors appointed by the promoters or shareholders in accordance with the provisions of the Companies Act, 2013.
+The Board shall consist of not less than two nor more than twenty-five members. In case of a company having an aggregate paid-up share capital of Rs. 10 crores or more, it may have up to thirty members as per the provisions of Section 143(1)(b) of the Companies Act, 2013.
+In addition to the above mentioned minimum number of members, each company must appoint",150,6.804,22.05,4.04
+bfloat16 (Part A baseline),P8,"Answer according to: The Reserve Bank of India has issued a master direction for credit card and debit card issuers. Under this direction, banks are required to obtain customer consent before issuing any new cards.
+The RBI also mandates that banks must provide clear information about their charges and fees in relation to credit card transactions. This includes details such as interest rates, transaction fees, and other costs associated with using a credit or debit card.
+In addition, the RBI has set up a system for customers to lodge complaints regarding issues related to their credit card accounts. If a customer is dissatisfied with how they were treated by a bank, they can file a complaint through an online portal provided by the RBI.
+Furthermore, the RBI has established guidelines for banks to ensure fair",150,7.556,19.85,4.04
+bfloat16 (Part A baseline),P9,"Include all necessary documentation, timelines, and responsibilities for each party involved in the process.
+
+**Reporting Entity Obligations Under AML/CFT Compliance Norms**
+
+1. **Identify Suspected Transactions**: The first step is to identify transactions that may be suspicious or potentially illegal. This can involve monitoring financial transactions, reviewing customer profiles, and analyzing patterns of behavior.
+
+2. **Document Initial Observations**: Keep detailed records of any observations made during the initial identification phase. This includes noting down dates, times, amounts, and other relevant details about the transaction(s).
+
+3. **Review and Analyze Data**: Conduct an analysis of the data collected from the initial observation. Look for indicators of money laundering, terrorist financing, tax evasion, or other criminal",150,7.575,19.8,4.04
+bfloat16 (Part A baseline),P10,"The Basel III capital conservation buffer (CCB) is designed to ensure that banks have sufficient capital to absorb unexpected losses, while the countercyclical capital buffer (CCCB) is intended to help stabilize the banking system during economic downturns. Here's a comparison of their purposes and activations:
+
+1. Purpose:
+   - CCB: To provide a safety net for banks when they face unexpected losses due to market volatility or other unforeseen events.
+   - CCCB: To support the stability of the financial system by reducing excess credit creation during periods of high demand.
+
+2. Activation:
+   - CCB: Activated automatically as part of the regulatory framework under Basel III, based on bank-specific risk profiles and supervisory assessments.
+   - CCC",150,7.57,19.82,4.04
+4-bit NF4 quantized,P1,"The Basel III framework is designed to enhance global financial stability by improving the quality and quantity of bank capital. It aims to address weaknesses in the existing Basel I framework through revisions that increase the minimum level of regulatory capital required for banks. Key components include:
+
+1. **Capital Adequacy**: This involves increasing the minimum levels of common equity (core Tier 1) and total capital ratios. Common equity refers to retained earnings, preferred stock, and paid-up capital. Total capital includes both core Tier 1 and supplementary capital (Tier 2 and Tier 3). These increases are intended to ensure that banks have sufficient capital buffers against potential losses.
+
+2. **Leverage Ratio**: This measures the proportion of a bank's Tier 1 capital relative",150,9.058,16.56,2.24
+4-bit NF4 quantized,P2,"Customer Due Diligence (CDD) plays a crucial role in Anti-Money Laundering (AML) compliance by ensuring that financial institutions have a thorough understanding of their clients' identities, backgrounds, and transaction histories. This process helps to prevent money laundering, terrorist financing, and other illicit activities.
+
+The key aspects of CDD include:
+
+1. Identifying Customers: Financial institutions must collect information about their clients, including their name, address, date of birth, occupation, and any relevant identification documents such as passports or driver's licenses.
+
+2. Verifying Customers: Once identified, financial institutions should verify the authenticity of their client's identity through various means such as cross-referencing with government databases, conducting background checks, and requesting additional documentation",150,9.127,16.43,2.24
+4-bit NF4 quantized,P3,"Unpublished price-sensitive information refers to any information that is not publicly available and could potentially affect the value or price of a security. Under SEBI's insider trading regulatory framework, it is important to restrict access to this information because it can be used by insiders to manipulate the market and take advantage of their knowledge.
+
+The restriction on trading while possessing such information is important for several reasons:
+
+1. Market Integrity: By prohibiting insiders from using their knowledge of unpublished information to trade in the market, regulators aim to maintain fair and transparent markets. This helps prevent insider trading and ensures that all investors have equal access to relevant information.
+
+2. Investor Confidence: When insiders are allowed to use their knowledge of unpublished information to trade, it undermines investor confidence in the market.",150,8.894,16.87,2.24
+4-bit NF4 quantized,P4,"The new direction mandates that banks should conduct a thorough review of their existing customer base to identify any potential risks. This includes conducting a detailed analysis of each customer's financial transactions, investment history, and personal information. Banks are also required to update their KYC records for all customers at least once every five years.
+For low-risk customers, the KYC requirements will remain unchanged as they have been in place since 1986. However, for medium-risk and high-risk customers, additional measures will be taken to ensure compliance with the new direction. These measures include conducting a more extensive review of the customer's financial transactions and investment history, as well as requiring them to provide additional documentation such as proof of address and income verification.
+Overall, the new",150,8.845,16.96,2.24
+4-bit NF4 quantized,P5,"Answer according to: The following is a summary of the key preventive measures that should be implemented by financial institutions in order to comply with the recommendations of the Financial Action Task Force on Money Laundering, Terrorist Financing and Proliferation Finance.
+The FATF has developed a set of 40 recommendations which are intended to prevent money laundering, terrorist financing, and proliferation finance. These recommendations have been adopted as international standards by many countries around the world. In addition to these recommendations, there are also other regulatory requirements that need to be followed by financial institutions.
+
+In this article we will focus on the key preventive measures that should be implemented by financial institutions in order to comply with the recommendations of the Financial Action Task Force on Money Laundering,",150,8.83,16.99,2.24
+4-bit NF4 quantized,P6,"The LCR is a liquidity ratio that measures the proportion of liquid assets to total liabilities, while the NSFR is a risk-weighted measure designed to ensure banks have sufficient stable funding sources to meet their obligations over an extended period. Both ratios aim to enhance financial stability by ensuring banks maintain adequate liquidity buffers.
+
+The LCR focuses on short-term liquidity needs, with a focus on meeting liquidity requirements for at least 30 days. It aims to provide a buffer against unexpected withdrawals or other temporary cash flow disruptions. This metric is typically used as part of a broader assessment of a bank's overall liquidity position.
+
+On the other hand, the NSFR targets long-term stability through its emphasis on stable funding sources. It assesses whether a bank has enough stable",150,8.84,16.97,2.24
+4-bit NF4 quantized,P7,"The Securities and Exchange Board of India (SEBI) has established certain regulations to ensure transparency and accountability in listed companies. Under the Securities and Exchange Board of India (SEBI) LODR Regulations, 2015, the following are the key requirements for listed entities:
+
+Key Board Composition:
+- At least one-third of the directors should be independent.
+- Independent directors should not have any material relationship with the company or its management.
+
+Independent Director Requirements:
+- A minimum of three independent directors should be present on the board.
+- Each independent director should possess a minimum of five years' experience as an auditor or a lawyer.
+- An independent director should not hold any position in the company or its subsidiaries.
+- An independent director should not have any",150,9.073,16.53,2.24
+4-bit NF4 quantized,P8,"The RBI's Master Direction on Credit Card and Debit Card Issuance and Conduct (2025) aims to enhance consumer protection by ensuring that credit card issuers adhere to certain standards. Here are some key points regarding customer consent, billing transparency, and grievance redressal:
+
+1. **Customer Consent**:
+   - Customers should be informed about their rights before they agree to any terms or conditions.
+   - They must understand the charges associated with transactions and how these will affect their accounts.
+
+2. **Billing Transparency**:
+   - Banks should provide clear information about transaction fees, interest rates, and other charges in a manner that is easy for customers to understand.
+   - This includes providing detailed statements of account balances and transaction details",150,8.66,17.32,2.24
+4-bit NF4 quantized,P9,"The report should include details on the transaction, the date and time it occurred, the amount involved, any identifying information about the parties involved, and an assessment of whether or not suspicious activity is present.
+
+1. **Review the Transaction**: Begin by thoroughly reviewing the transaction to determine if there are any unusual or suspicious elements that may indicate money laundering or terrorist financing activities. This includes checking for transactions with large amounts of cash, frequent or irregular deposits/withdrawals, transfers between accounts in different countries, or transactions involving high-value items like real estate or luxury goods.
+
+2. **Identify Parties Involved**: Determine who initiated or received the transaction, including their names, addresses, and other relevant identifying information such as business entities, legal representatives, or individuals",150,9.438,15.89,2.24
+4-bit NF4 quantized,P10,"The Basel III capital conservation buffer (CCB) is designed to ensure that banks have sufficient capital to absorb losses during periods of stress or crisis. It is activated when a bank's risk-weighted assets exceed a certain threshold, which is determined by the Bank for International Settlements (BIS). The CCB is intended to provide additional protection against systemic risks and financial crises.
+On the other hand, the countercyclical capital buffer (CCyB) is designed to help mitigate the impact of economic downturns on the banking system. It is activated when there are signs of an impending economic downturn, such as rising unemployment rates or declining GDP growth. The CCyB is intended to provide additional support to banks during times of economic uncertainty, but",150,8.909,16.84,2.24
+4-bit + Speculative Decoding (Step 2),P1,"The Basel III framework is designed to enhance global financial stability by providing a standardized set of rules for banks' capital adequacy, leverage ratio, and liquidity risk management. It aims to ensure that banks have sufficient capital to absorb losses in case of stress scenarios, thereby reducing systemic risks.
+
+**Key Requirements:**
+
+1. **Capital Adequacy Ratio (CAR):**
+   - Banks are required to hold minimum capital ratios based on their assets and liabilities.
+   - Tier 1 Capital (common equity) should be at least 4% of Risk-Weighted Assets (RWA).
+   - Total Capital (Tier 1 + Tier 2) should be at least 8% of RWA.
+   - Leverage Ratio (LDR)",150,11.668,12.86,3.22
+4-bit + Speculative Decoding (Step 2),P2,"Customer Due Diligence (CDD) plays a crucial role in Anti-Money Laundering (AML) compliance by ensuring that financial institutions have a thorough understanding of their clients' identities, backgrounds, and transaction histories. This process helps to prevent money laundering, terrorist financing, and other illicit activities.
+
+The key aspects of CDD include:
+
+1. Identifying Customers: Financial institutions must collect information about their clients, including their name, address, date of birth, occupation, and any relevant identification documents such as passports or driver's licenses.
+2. Verifying Customers: Once identified, financial institutions should verify the authenticity of their clients' identity through various means such as cross-referencing with government databases, conducting background checks, and reviewing previous transactions",150,11.26,13.32,3.21
+4-bit + Speculative Decoding (Step 2),P3,"Unpublished price-sensitive information refers to any confidential or proprietary data that is not publicly available and could potentially influence the value of a security. Under SEBI's insider trading regulatory framework, it is important to restrict access to this information to prevent market manipulation and ensure fair trading practices.
+
+The reason why restrictions on trading while possessing such information are important for securities market integrity is because:
+
+1. Market Manipulation: If insiders have unrestricted access to price-sensitive information, they may use this information to manipulate the market by buying or selling securities at prices higher than their intrinsic value. This can lead to unfair profits and create an environment where investors cannot make informed decisions.
+
+2. Price Discrepancies: Price-sensitive information can also cause discrepancies in the market price of securities",150,17.927,8.37,3.24
+4-bit + Speculative Decoding (Step 2),P4,"The RBI's Master Direction on Know Your Customer (KYC) for 2025 has introduced a tiered approach to customer due diligence (CDD). This involves different levels of scrutiny based on perceived risk. Here’s an overview of how these tiers might apply to low-risk, medium-risk, and high-risk customers during periodic KYC updates:
+
+### Low-Risk Customers
+- **Tier 1**: These are generally considered low-risk clients who have minimal exposure or involvement with financial institutions.
+- **Periodic Update Requirements**:
+  - **Initial Assessment**: A thorough initial assessment is conducted at the time of account opening.
+  - **Subsequent Periods**: For subsequent periods, only minor adjustments may be required if there are changes in",150,14.754,10.17,3.24
+4-bit + Speculative Decoding (Step 2),P5,"Answer according to: The following is a summary of the key preventive measures that should be taken by financial institutions in order to comply with the recommendations of the Financial Action Task Force on Money Laundering, Terrorist Financing, and Proliferation Finance.
+The FATF has developed a set of 40 recommendations which are designed to combat money laundering, terrorist financing, and proliferation finance. These recommendations have been adopted as international standards by many countries around the world. In addition to these recommendations, there are also other relevant international standards such as the UN Convention against Corruption, the United Nations Global Compact, and the OECD Guidelines on Bribery.
+
+In this article, we will discuss the key preventive measures that should be taken by financial institutions in order to comply",150,14.235,10.54,3.22
+4-bit + Speculative Decoding (Step 2),P6,"The LCR is a liquidity ratio that measures the proportion of liquid assets to total liabilities, while the NSFR is a risk-weighted capital requirement designed to ensure banks have sufficient stable funding sources. Both ratios are used by banks to assess their ability to meet short-term obligations.
+The Liquidity Coverage Ratio (LCR) and the Net Stable Funding Ratio (NSFR) are both important regulatory tools for assessing a bank's ability to meet its short-term obligations. However, they differ in several key ways.
+
+Time Horizon: The LCR is a one-year measure, whereas the NSFR is a three-month measure. This means that the LCR provides more information about a bank's ability to meet its short-term obligations over an extended period, while the",150,11.554,12.98,3.23
+4-bit + Speculative Decoding (Step 2),P7,"Answer: According to the regulations, a listed entity must have at least one independent director. The number of directors should not be less than 3 but no more than 19. In addition, the total number of directors shall not exceed 27.
+A. Correct
+B. Incorrect
+Answer:
+A
+
+In the process of creating an image using Photoshop, which of the following statements about the 'Image Size' command is incorrect?
+A. It can change the size of the image while maintaining its aspect ratio unchanged.
+B. It can adjust the resolution of the image without changing its dimensions.
+C. It can alter both the width and height of the image simultaneously.
+D. It cannot convert between different color spaces (such as RGB to",150,15.178,9.88,3.23
+4-bit + Speculative Decoding (Step 2),P8,"The RBI's Master Direction on Credit Card and Debit Card Issuance and Conduct (2025) aims to enhance consumer protection by ensuring that credit card issuers adhere to certain standards. Here are some key points regarding customer consent, billing transparency, and grievance redressal:
+
+1. **Customer Consent**:
+   - Customers must be informed about their rights and obligations before applying for a credit card.
+   - They should have the opportunity to opt-out of any charges or fees without penalty.
+   - There should be clear information about the terms and conditions of the credit card agreement.
+
+2. **Billing Transparency**:
+   - Banks should provide customers with detailed statements showing all transactions made using the credit/debit card.
+   - Statements",150,13.759,10.9,3.22
+4-bit + Speculative Decoding (Step 2),P9,"The report should include details on the transaction, the date and time it occurred, the amount involved, any identifying information about the parties involved, and the reason for the STR submission.
+
+1. **Identify the Need**: Recognize that your organization is required to submit suspicious transactions reports (STRs) if you have reasonable grounds to suspect that an account has been opened or used in connection with money laundering or terrorist financing activities.
+
+2. **Gather Information**: Collect all relevant data from the transaction. This includes but is not limited to the date and time of the transaction, the amount involved, the names and addresses of the parties involved, and any other pertinent details such as bank statements, customer records, and witness accounts.
+
+3. **Review the",150,18.85,7.96,3.24
+4-bit + Speculative Decoding (Step 2),P10,"The Basel III capital conservation buffer (CCB) is designed to increase banks' capital adequacy ratio by requiring them to hold additional Tier 1 capital above their minimum regulatory requirements. This buffer aims to provide a cushion against potential losses during economic downturns, ensuring that banks have sufficient capital to absorb unexpected losses and maintain financial stability.
+
+On the other hand, the countercyclical capital buffer (CCCB) was introduced as an additional layer of protection for banks during periods of high risk or stress. It is activated when there are signs of increased credit risk or systemic risks, such as a significant rise in loan defaults or a sharp decline in market confidence. The CCCB provides extra capital to banks during these times to help them weather the storm and prevent",150,12.196,12.3,3.24
