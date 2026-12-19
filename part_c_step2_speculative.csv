@@ -1,28 +1,26 @@
 Prompt_ID,Baseline_Time_s,Speculative_Time_s,Baseline_tok_s,Speculative_tok_s,Speedup_x,Peak_VRAM_GB,Exact_Match_vs_Greedy,Speculative_Output
-Prompt 1,7.182,10.207,20.88,14.7,0.7,5.04,False,"The Basel III framework was introduced by the Basel Committee on Banking Supervision in 2010 as an update to the previous Basel II Accord (2004). Its primary purpose is to enhance the stability of global financial systems by strengthening regulatory standards for banks' capital adequacy, leverage ratios, and liquidity risk management.
+Prompt 1,10.04,14.059,19.92,14.23,0.71,6.65,False,"The Basel III framework is a set of international standards for bank regulation and supervision that was introduced by the Basel Committee on Banking Supervision (BCBS) in 2010 as part of efforts to enhance global financial stability. The primary goal of Basel III is to strengthen banks' resilience against risks such as credit, market, operational, and liquidity risks.
 
-Key Requirements:
+### Key Requirements:
 
-Capital Adequacy:
-- Minimum Tier 1 Capital Ratio: 4%
-- Minimum Total Capital Ratio: 6%
-- Minimum Common Equity Tier 1 Capital Ratio: 2.5%
+#### Capital Adequacy:
+Basel III introduces three new minimum capital ratios: Common Equity Tier 1 (CET1), Additional Tier 1 (AT1), and Total Risk-Weighted Assets (RWA). These ratios aim to ensure that banks have sufficient capital buffers to absorb losses during periods of stress or crisis.
 
-Leverage Ratio:
-- Leverage Ratio: 3% or less
+1. **Common Equity Tier 1 (CET1):** This includes common equity shares and retained earnings. It must be at least 4.5% of RWA.
+2. **Additional Tier 1 (AT1):** This includes preferred shares with certain characteristics. It"
+Prompt 2,9.539,13.872,20.97,14.42,0.69,6.61,False,"Customer Due Diligence (CDD) plays a crucial role in anti-money laundering (AML) compliance by helping financial institutions to identify, verify, and monitor potential risks associated with their clients. The primary goal of CDD is to ensure that financial institutions have sufficient information about their customers to detect and prevent money laundering and terrorist financing activities.
 
-Liquidity Risk Management:
-- Liquidity Coverage Ratio (LCR): 100%
-- Net Stable Funding Ratio"
-Prompt 2,10.974,10.8,13.67,13.89,1.02,5.01,False,"Customer Due Diligence (CDD) plays a crucial role in anti-money laundering (AML) compliance by helping financial institutions to identify, verify, and monitor suspicious activities that may indicate money laundering or terrorist financing. The purpose of CDD is to ensure that financial institutions have sufficient information about their customers to detect any unusual or suspicious activity.
+**Identification and Verification:**
+The identification process involves gathering detailed personal information from customers, including but not limited to name, address, date of birth, occupation, nationality, and contact details. This helps in building an accurate profile of each client, which can be used for ongoing verification over time. Verification ensures that the provided information matches what was initially reported and confirms the identity of the individual or entity.
 
-Identifying and verifying customers involves gathering detailed information about each individual who conducts business with a financial institution. This includes obtaining identification documents such as passports, driver's licenses, or other government-issued IDs. Financial institutions also need to confirm the identity of their customers through various means, such as asking for additional documentation or conducting background checks.
+**Importance of Monitoring Transactions:**
+Monitoring transactions is essential because it allows financial institutions to track changes in customer behavior and activity patterns. By continuously observing how a customer's accounts interact with other parties, institutions can detect unusual or suspicious activities that might indicate money laundering"
+Prompt 3,9.49,26.375,21.07,7.58,0.36,6.65,False,"Unpublished price-sensitive information (USPI) is a critical component of SEBI’s insider trading regulations designed to protect the integrity of the securities markets by preventing insiders from using non-public material information to their advantage before it becomes public. This type of information includes financial data that could affect stock prices or other market conditions.
 
-Monitoring customers' transactions is another critical aspect of CDD. Financial institutions must closely"
-Prompt 3,7.047,42.145,21.29,3.56,0.17,5.04,False,"Unpublished price-sensitive information refers to any confidential or proprietary information that is not yet publicly available and could potentially affect the value of a security. Under SEBI's insider trading regulatory framework, it is illegal to trade in securities based on this type of information without authorization from the issuer or its authorized representative.
+### Key Points About Unpublished Price-Sensitive Information:
 
-Restrictions on trading while possessing such information are important for several reasons:
+1. **Definition**: USPI refers to any information about an issuer's business operations, financial condition, or prospects that has not been made available to the general public through official channels like press releases, earnings reports, or annual/quarterly statements.
+   
+2. **Purpose**: The primary purpose of restricting access to USPI is to prevent insider traders from exploiting this information to make trades at favorable times. It aims to ensure fair pricing and maintain transparency in the market.
 
-1. Market Integrity: By prohibiting traders from engaging in transactions based on undisclosed material non-public information (MNPI), the regulator aims to maintain fair and orderly markets. This helps prevent manipulation and ensures that investors have access to accurate information when making decisions about their investments.
-
-2. Investor Protection: The prohibition against using MNPI for personal gain protects investors by preventing them from being exploited through"
+3. **Regulatory Framework**: Under SEBI’s guidelines, individuals who possess USPI must refrain from engaging in transactions involving the shares of the company where the"
