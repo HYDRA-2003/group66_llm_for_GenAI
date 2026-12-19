@@ -1,150 +1,189 @@
 Prompt_ID,Strategy,New_Tokens,Time_s,Throughput_tok_s,Peak_VRAM_GB,Output
-Prompt 1,Greedy,150,7.182,20.88,4.04,"The Basel III framework was introduced by the Basel Committee on Banking Supervision in 2010 as an update to the previous Basel II Accord (2004). Its primary objective is to enhance the stability of global financial systems by strengthening regulatory standards for banks' capital adequacy, leverage ratios, and liquidity risk management.
+Prompt 1,Greedy,200,10.04,19.92,5.64,"The Basel III framework is a set of international standards for bank regulation and supervision that was introduced by the Basel Committee on Banking Supervision (BCBS) in 2010 as part of efforts to enhance global financial stability. The primary goal of Basel III is to strengthen banks' resilience against risks such as credit, market, operational, and liquidity risks.
+
+### Key Requirements:
+
+#### Capital Adequacy:
+Basel III introduces three new minimum capital ratios: Common Equity Tier 1 (CET1), Additional Tier 1 (AT1), and Total Risk-Weighted Assets (RWA). These ratios aim to ensure that banks have sufficient capital buffers to absorb losses during periods of stress or crisis.
+
+1. **Common Equity Tier 1 (CET1):** This includes common equity, retained earnings, and certain other sources of long-term funding.
+   - **Minimum Requirement:** 4.5% of RWA.
+   
+2. **Additional Tier 1 (AT1):"
+Prompt 1,Beam Search,200,10.358,19.31,5.68,"The Basel III framework, introduced in 2010 by the Basel Committee on Banking Supervision (BCBS), was designed to enhance the safety and soundness of the global banking system by improving capital adequacy, leverage ratio, and liquidity risk management standards. The primary purpose of Basel III is to ensure that banks have sufficient capital to absorb losses and maintain their ability to meet their financial obligations in the event of a financial crisis.
+
+### Key Requirements:
+
+1. **Capital Adequacy Ratios:**
+   - **Tier 1 Capital Ratio:** The minimum Tier 1 capital ratio is set at 4.5% of risk-weighted assets.
+   - **Total Capital Ratio:** The minimum total capital ratio is set at 6% of risk-weighted assets.
+   - **Common Equity Tier 1 (CET1) Ratio:** The minimum CET1 ratio is set at 2.5% of risk-weighted assets.
+
+2. **Leverage Ratio:**"
+Prompt 1,Top-K,200,9.353,21.38,5.65,"The Basel III framework is an international set of rules designed by the Basel Committee on Banking Supervision (BCBS) that aims to enhance the stability and safety of the global financial system by strengthening the regulation of banks' capital structures. The core objectives of Basel III include improving the resilience of banks during times of stress, reducing systemic risks, ensuring adequate capital buffers, and promoting transparency in bank accounting practices.
 
 **Key Requirements:**
 
-1. **Capital Adequacy Ratio:** Banks are required to hold more capital against their assets than under Basel II. This includes minimum capital requirements based on risk-weighted assets (RWA), which have been increased from 8% to 10%. Additionally, there's a new Pillar 3 requirement that banks must disclose information about their governance structures, internal controls, and other aspects"
-Prompt 1,Beam Search,150,7.365,20.37,4.07,"The Basel III framework was introduced by the Basel Committee on Banking Supervision in 2010 as a response to the global financial crisis of 2007-2008. Its primary purpose is to enhance the stability of the global financial system by strengthening the regulatory framework for banks and other financial institutions. The framework aims to ensure that banks have sufficient capital to absorb losses and maintain their solvency during times of stress.
+1. **Capital Adequacy Ratio**: Banks must hold more capital against their risk-weighted assets than under previous regulations. Specifically, Tier 1 Capital (which includes common equity, qualifying preferred stock, and additional tier one capital instruments) needs to be at least 4.5% of Risk-Weighted Assets (RWA). This increases from the minimum requirement of 2.5% for the current Basel II framework.
 
-Key requirements of the Basel III framework include:
-
-1. Capital Adequacy Ratio: Banks are required to hold a minimum capital ratio of 4.5% of risk-weighted assets. This is an increase from the previous 2.5% requirement under Basel II. The capital adequacy ratio is"
-Prompt 1,Top-K,150,7.323,20.48,4.04,"The Basel III framework is an international regulatory standard that was introduced in 2010 by the Basel Committee on Banking Supervision (BCBS) as part of efforts to enhance the stability of the global banking system. Its primary purpose is to improve the safety and soundness of banks by establishing minimum capital requirements for them. These requirements are designed to ensure that banks have sufficient capital reserves to absorb potential losses from unexpected events such as economic downturns or market volatility.
-
-Key Requirements:
-
-Capital Adequacy:
-The Basel III framework sets out detailed rules governing how much capital a bank must hold relative to its assets. There are three main types of capital: common equity, tier 1 capital, and total capital. Common equity represents shareholder investment, while tier"
-Prompt 1,Top-P,150,7.049,21.28,4.04,"The Basel III framework is an international regulatory standard that was introduced in 2010 by the Basel Committee on Banking Supervision (BCBS) with the aim of enhancing the stability of global financial systems. It builds upon the principles set forth in the previous Basel Accord from 1988, which focused primarily on capital adequacy.
-
-**Purpose:**
-
-The primary objective of Basel III is to strengthen banks' ability to absorb losses during economic downturns without collapsing, thereby reducing systemic risks. Key purposes include:
-
-- Enhancing capital adequacy
-- Strengthening the measurement of market and credit risk
-- Improving liquidity risk management
+2. **Leverage Ratio**: Leverage refers to how much debt a bank has relative to its equity. Under Basel III, banks"
+Prompt 1,Top-P,200,9.32,21.46,5.65,"The Basel III framework is an international set of rules designed by the Basel Committee on Banking Supervision (BCBS) that aims to enhance the stability and safety of the global financial system by strengthening the regulation of banks' capital levels, liquidity, and leverage ratios. The primary goal is to reduce systemic risks associated with bank failures or runs.
 
 **Key Requirements:**
 
-Basel III introduces several new or enhanced standards compared to the previous accord,"
-Prompt 1,Temp 1 (0.2),150,7.022,21.36,4.04,"The Basel III framework was established by the Basel Committee on Banking Supervision in 2010 as an update to the previous Basel II Accord. Its primary purpose is to enhance the stability of global financial systems by improving the quality and quantity of bank capital, reducing risks associated with credit exposures, and ensuring that banks have sufficient liquidity to meet their obligations.
+1. **Capital Adequacy Ratio:** This requirement sets minimum capital levels for banks as measured against their risk-weighted assets. Banks must hold capital above these minimums to cover potential losses. The new capital standards introduced under Basel III include:
 
-Key Requirements:
+   - **Tier 1 Capital**: Now at least 4.5% of risk-weighted assets.
+   - **Total Capital**: At least 6% of risk-weighted assets.
+   - **Levied Risk Adjustment Factor**: To be applied when calculating Tier 1 Capital, reflecting differences between equity and debt instruments.
 
-Capital Adequacy: Under Basel III, banks are required to hold higher levels of Tier 1 capital (common equity) relative to total risk-weighted assets compared to Basel II. This includes minimum capital ratios for common equity tier 1 (CET1), which must be at least 4.5% of risk-weighted assets, and for Tier 1 capital,"
-Prompt 1,Temp 2 (0.7),150,7.197,20.84,4.04,"The Basel III framework is an international regulatory standard that was introduced in 2010 by the Basel Committee on Banking Supervision (BCBS) as part of efforts to enhance the stability of the global banking system. Its primary purpose is to improve the safety and soundness of banks by establishing minimum capital requirements for them. These requirements are designed to ensure that banks have sufficient capital reserves to absorb potential losses from unexpected events such as economic downturns or market volatility.
+2. **Leverage Ratio:** Banks must maintain a"
+Prompt 1,Temp 1 (0.2),200,9.155,21.85,5.65,"The Basel III framework is an international set of rules designed by the Basel Committee on Banking Supervision (BCBS) to enhance the stability of global financial systems by improving the quality and quantity of bank capital. The primary goal is to ensure that banks have sufficient capital to absorb losses during periods of stress or crisis.
 
-Key Requirements:
+### Key Requirements:
 
-Capital Adequacy:
-The Basel III framework sets out three pillars of regulation: Minimum capital requirements, supervision, and accountability. Pillar one focuses on setting minimum capital requirements based on the level of risk assumed by each bank. Banks must hold higher levels of capital than under"
-Prompt 1,Temp 3 (1.2),150,7.369,20.36,4.04,"The Basel III framework is an initiative launched by the Bank for International Settlements (BIS) as part of the ongoing global effort towards strengthening financial stability through comprehensive regulatory reforms in banking systems worldwide.
+1. **Capital Adequacy Ratio:**
+   - **Tier 1 Capital:** This includes common equity, retained earnings, and certain other components like disclosed reserves. It must be at least 4.5% of risk-weighted assets.
+   - **Total Capital:** This encompasses Tier 1 Capital plus Additional Tier 1 Capital (such as perpetual preferred stock). It must be at least 6% of risk-weighted assets.
+   - **Leverage Ratio:** Banks must maintain a minimum leverage ratio of 3%. This measures how much capital is held relative to their total assets.
 
-1. **Purpose of the Basel III Framework:**
+2. **Leverage Ratio:**
+   - The leverage ratio"
+Prompt 1,Temp 2 (0.7),200,9.066,22.06,5.65,"The Basel III framework is an international set of rules designed by the Basel Committee on Banking Supervision (BCBS) that aims to enhance the stability and safety of the global financial system by strengthening the regulation of banks' capital structures. The core objectives of Basel III include improving the resilience of banks during times of stress, reducing systemic risks, ensuring adequate capital buffers, and promoting transparency in bank accounting practices.
 
-The primary aim of Basel III was to address several critical issues identified in the previous iteration of the Basel Capital Accord (Basel II), which came into effect in 2004:
+**Key Requirements:**
 
-- **Capital Adequacy:** To ensure that banks maintain sufficient capital levels to withstand potential losses.
-- **Leverage Ratio:** To control systemic risks arising from excessive use of leveraged financing.
-- **Risk Management:** To enhance the quality and reliability of risk management practices across banks.
-- **Transparency"
-Prompt 2,Greedy,150,10.974,13.67,4.04,"Customer Due Diligence (CDD) plays a crucial role in anti-money laundering (AML) compliance by ensuring that financial institutions have a thorough understanding of their clients, including their identity, background, and activities. This process helps to prevent money laundering, terrorist financing, and other illicit activities.
+1. **Capital Adequacy Ratio**: Banks must hold more capital against their risk-weighted assets than under previous regulations. Specifically, Tier 1 Capital (which includes common equity, qualifying preferred stock, and additional tier one capital instruments) needs to be at least 4.5% of Risk-Weighted Assets (RWA). This increases from the minimum requirement of 2.5% for the current Basel II framework.
 
-The importance of identifying and verifying customers lies in several aspects:
+2. **Leverage Ratio**: Leverage refers to how much debt a bank has relative to its equity. Under Basel III, banks"
+Prompt 1,Temp 3 (1.2),200,9.564,20.91,5.65,"The Basel III framework is an international set of rules developed by the Basel Committee on Banking Supervision (BCBS) that aims to enhance the stability and safety of the global financial system by strengthening bank regulation and supervision. The primary objectives are to ensure sufficient capital buffers against risks, particularly market, credit, operational, and liquidity risks; maintain resilience through minimum capital requirements based on the Risk-Weighted Assets approach for both core Tier 1 and Total Capital Ratios; and foster prudential practices across banks globally.
 
-1. Risk assessment: By gathering information about potential customers, financial institutions can assess the risk associated with each client. This allows them to implement appropriate controls and measures to mitigate risks.
-2. Compliance with regulations: CDD requirements are set out in various AML laws and regulations, such as the USA PATRIOT Act, EU Money Laundering Directive, and FATF Recommendations. Adher"
-Prompt 2,Beam Search,150,43.308,3.46,4.07,"Customer due diligence (CDD) is a critical component of anti-money laundering (AML) compliance that helps financial institutions identify, verify, and monitor customers and their transactions to detect and prevent money laundering and terrorist financing activities. The role of CDD in AML compliance is to ensure that financial institutions have a comprehensive understanding of their customers and their transactions, and to take appropriate measures to prevent money laundering and terrorist financing.
+### Key Requirements
 
-The importance of identifying and verifying customers and monitoring their transactions cannot be overstated. By identifying and verifying customers, financial institutions can ensure that they are dealing with legitimate customers and not with criminals or terrorists. This helps to prevent money laundering and terrorist financing, which can have devastating consequences for individuals, communities, and countries.
+#### 1. **Minimum Capital Requirements**
+Basel III introduces revised standardized approach and internal ratings-based models for measuring credit risk-weighted assets and provisions needed in Tier 1, Tier 2, and Supplementary Capital respectively. These new standards incorporate more granular risk classifications, which allows for better differentiation between different types of risks.
 
-Monitoring customers' transactions"
-Prompt 2,Top-K,150,7.372,20.35,4.04,"How does CDD contribute to preventing money laundering and terrorist financing?
+- **Core Tier 1 Capital Ratio**: Requires banks to have at least 4% of their risk-weighted assets in Common"
+Prompt 2,Greedy,200,9.539,20.97,5.64,"Customer Due Diligence (CDD) plays a crucial role in anti-money laundering (AML) compliance by helping financial institutions to identify, verify, and monitor potential risks associated with their clients. The primary goal of CDD is to ensure that financial institutions have sufficient information about their customers to detect and prevent money laundering and terrorist financing activities.
 
-Customer Due Diligence, or CDD, is a key component of anti-money laundering (AML) compliance that aims to identify and verify customers and monitor their transactions to prevent money laundering and terrorist financing.
+**Identification and Verification:**
+1. **Identification:** This involves gathering all necessary personal identification documents from customers to confirm their identity.
+2. **Verification:** Beyond just confirming identity, verification ensures that the provided information is accurate and up-to-date. It may involve additional steps such as checking against public records or conducting background checks.
 
-**Importance of Identifying and Verifying Customers:**
+**Importance of Monitoring Transactions:**
+1. **Risk Assessment:** Regularly monitoring transactions helps financial institutions assess the risk level associated with each client based on their activity patterns, geographical location, and other factors.
+2. **Suspicious Activity Reporting:** By continuously monitoring transactions, financial institutions can quickly identify unusual or suspicious behavior indicative of money"
+Prompt 2,Beam Search,200,9.934,20.13,5.68,"Customer Due Diligence (CDD) is a critical component of anti-money laundering (AML) and counter-terrorist financing (CTF) compliance. Its primary role is to ensure that financial institutions have a thorough understanding of their customers and the transactions they engage in, thereby reducing the risk of money laundering, terrorist financing, and other financial crimes.
 
-1. **Preventing Money Laundering:** By conducting thorough CDD on new customers, financial institutions can detect suspicious activities early, allowing them to take appropriate action before funds are moved through legitimate channels.
-2. **Identifying Suspicious Activities:** CDD helps identify unusual patterns of behavior, such as multiple accounts opened by individuals with no apparent connection to each other, which may indicate money laundering or terrorist financing.
-3"
-Prompt 2,Top-P,150,7.084,21.17,4.04,"How does CDD contribute to preventing money laundering and terrorist financing?
+### Importance of Identifying and Verifying Customers
 
-Customer Due Diligence, or CDD, is an important component of anti-money laundering (AML) compliance that helps financial institutions identify and verify their customers' identities and monitor their transactions for suspicious activity.
+1. **Risk Assessment**: CDD helps financial institutions assess the money laundering and terrorist financing risks associated with their customers. By gathering detailed information about each customer, institutions can determine the level of scrutiny required for their transactions.
 
-The purpose of CDD is to help financial institutions prevent money laundering and terrorist financing by ensuring they have a good understanding of who their customers are, what business they are conducting with them, and how much money they are transferring. By doing so, financial institutions can identify potential risks and take appropriate actions to mitigate those risks.
+2. **Compliance with Regulations**: Many jurisdictions have specific regulations that mandate CDD, such as the Know Your Customer (KYC) requirements under the Bank Secrecy Act (BSA) in the United States or the Anti-Money Laundering (AML) regulations in the European Union. Compliance with these regulations is essential to avoid legal penalties and reputational damage"
+Prompt 2,Top-K,200,9.775,20.46,5.65,"Customer Due Diligence (CDD) plays a crucial role in anti-money laundering (AML) compliance by providing robust identification and verification processes for new clients to ensure that only legitimate entities or individuals with known good reputations are engaged in financial activities. This process helps prevent money laundering and terrorist financing by reducing the risk of misidentification or non-compliance.
 
-To comply with AML regulations, banks must perform certain tasks related to CDD. These include:
+### Importance of Identifying and Verifying Customers
 
-1. Identifying and verifying the identity of all new customers"
-Prompt 2,Temp 1 (0.2),150,7.135,21.02,4.04,"Customer Due Diligence (CDD) plays a crucial role in anti-money laundering (AML) compliance by ensuring that financial institutions have a thorough understanding of their clients, including their identity, background, and activities. This helps to prevent money laundering, terrorist financing, and other forms of illicit activity.
+1. **Enhanced Risk Assessment**: CDD involves gathering information about potential customers to assess their risk level. By understanding where each customer comes from, how they operate, and what type of business they engage in, financial institutions can tailor their risk management strategies accordingly. For example, high-risk customers might be subject to more stringent monitoring or additional documentation requirements.
 
-The importance of identifying and verifying customers lies in several aspects:
+2. **Preventive Measures**: Through thorough investigations, financial institutions can identify red flags early on, such as unusual transaction patterns, suspicious activity, or inconsistencies between reported information and actual behavior. These insights help prevent fraudulent activities before they escalate"
+Prompt 2,Top-P,200,9.268,21.58,5.65,"Customer Due Diligence (CDD) plays a crucial role in anti-money laundering (AML) compliance by providing robust identification and verification processes for new clients to ensure that only legitimate entities or individuals with known, legal status engage in financial activities. This helps prevent money laundering, terrorist financing, and other illicit activities associated with unregulated or anonymous financial transactions.
 
-1. Risk assessment: By gathering information about customers, financial institutions can assess the risk associated with each client, enabling them to implement appropriate controls and measures to mitigate risks.
-2. Suspicious transaction reporting: Identifying suspicious activities or patterns among customers can help detect potential money laundering or terrorist financing attempts early on.
-3. Compliance with regulations: CDD requirements are often mandated by regulatory bodies such"
-Prompt 2,Temp 2 (0.7),150,7.21,20.8,4.04,"How does CDD contribute to preventing money laundering and terrorist financing?
+### Importance of Identifying and Verifying Customers
 
-Customer Due Diligence, or CDD, is a key component of anti-money laundering (AML) compliance that aims to identify and verify customers and monitor their transactions to prevent money laundering and terrorist financing.
+1. **Enhanced Risk Assessment**: CDD involves gathering information about customers, including their background, purpose of opening an account, reasons for financial transactions, and any previous dealings with financial institutions. This comprehensive assessment allows banks and financial institutions to identify high-risk customers who may be involved in money laundering or other illegal activities.
 
-**Importance of Identifying and Verifying Customers:**
+2. **Fraud Prevention**: By understanding the identity and transaction patterns of potential customers, financial institutions can detect anomalies and suspicious activity more effectively. This early detection helps in preventing fraudulent transactions before they occur.
 
-1. **Preventing Money Laundering:** By conducting thorough CDD on new customers, financial institutions can detect suspicious activities early, allowing them to take appropriate action before funds are moved through legitimate channels.
-2. **Identifying Suspicious Activities:** CDD helps identify unusual patterns of behavior, such as multiple accounts opened by individuals with no apparent connection to each other, which may indicate money laundering or terrorist financing.
-3"
-Prompt 2,Temp 3 (1.2),150,7.127,21.05,4.04,"How does CDD contribute to preventing money laundering and terrorist financing?
+3. **Compliance with Laws and Regulations**: Many countries have stringent"
+Prompt 2,Temp 1 (0.2),200,9.305,21.49,5.65,"Customer Due Diligence (CDD) plays a crucial role in anti-money laundering (AML) compliance by ensuring that financial institutions have a thorough understanding of their clients' identities and activities. This process helps to prevent money laundering, terrorist financing, and other illicit activities.
 
-Customer Due Diligence, or CDD, is an important component of a financial institution's anti-money laundering compliance program because it helps ensure that only legal entities with proper authorization are engaging in business transactions with the institution. Identifying and verifying customers through CDD can help detect suspicious activities early on, which could potentially prevent crimes such as money laundering and terrorist financing.
+**Identification and Verification:**
+The primary purpose of CDD is to identify and verify the identity of individuals or entities conducting business with financial institutions. This includes gathering information about the client's background, including but not limited to:
 
-CDD plays a critical role in ensuring compliance with AML regulations by:
+1. **Name:** The full legal name of the individual.
+2. **Address:** Details such as street address, city, state/province, country, postal code, and phone number.
+3. **Date of Birth:** To confirm the age and potentially determine if they are an adult.
+4. **Nationality:** To understand the client's place of residence and potential risk factors.
+5. **Employment Information:** If applicable, details about employment status, job title, company name, and contact"
+Prompt 2,Temp 2 (0.7),200,9.453,21.16,5.65,"Customer Due Diligence (CDD) plays a crucial role in anti-money laundering (AML) compliance by providing robust identification and verification processes for new clients to ensure that only legitimate entities or individuals with known good reputations are engaged in financial activities. This process helps prevent money laundering and terrorist financing by reducing the risk of unscrupulous actors using the financial system.
 
-1. Collecting information about potential customers: This includes identifying their names, addresses, dates of birth, identification numbers, and contact details. 
+### Importance of Identifying and Verifying Customers
 
-2. Assessing the source of funds: The purpose for which a customer intends to conduct business must"
-Prompt 3,Greedy,150,7.047,21.29,4.04,"Unpublished price-sensitive information refers to any information that is not yet publicly available and could potentially affect the value or price of a security. Under SEBI's insider trading regulatory framework, it is illegal to trade in securities based on this type of information before it becomes public.
+1. **Risk Assessment**: CDD enables banks and other financial institutions to assess the risks associated with each client. By gathering detailed information about a potential customer's identity, business operations, ownership structure, and past dealings, financial institutions can determine which clients pose higher risks and require more stringent scrutiny.
 
-Restrictions on trading while possessing such information are important for several reasons:
+2. **Fraud Detection**: Proper CDD ensures that suspicious activities are detected early on. For example, if an individual suddenly opens multiple accounts or makes large transactions without any apparent reason, this could be indicative of fraudulent activity.
 
-1. Market Integrity: By prohibiting traders from engaging in transactions based on undisclosed information, the regulator aims to maintain fair and orderly markets. This helps prevent manipulation and ensures that all investors have equal access to relevant information when making investment decisions.
+3. **Compliance with Regulations**: Many countries have"
+Prompt 2,Temp 3 (1.2),200,9.542,20.96,5.65,"Customer Due Diligence (CDD) plays a pivotal role in enhancing an organization's anti-money laundering (AML) compliance efforts by ensuring that it understands who its clients are and what transactions they engage in. CDD helps to prevent or detect suspicious activities that could indicate money laundering or other financial crimes.
 
-2. Investor Protection: Limiting trades based on unpublicized information protects investors who may be unaware of these potential impacts. It also discourages insiders from using their privileged knowledge"
-Prompt 3,Beam Search,150,7.475,20.07,4.07,"Unpublished price sensitive information under SEBI's insider trading regulatory framework refers to information that is not yet publicly available but is likely to have a significant impact on the price of a security. This information includes, but is not limited to, financial statements, earnings reports, mergers and acquisitions, and other material events that could affect the value of a security.
+### Importance of Identifying and Verifying Customers:
 
-Restrictions on trading while possessing such information are important for securities market integrity for several reasons:
+1. **Risk Assessment**: CDD allows organizations to understand and categorize different types of customers based on risk level. This information helps in implementing appropriate measures such as higher scrutiny for higher-risk customers.
 
-1. Market Efficiency: Insider trading undermines market efficiency by allowing insiders to profit from information that is not available to the general public. This can lead to a misallocation of resources and a decrease in the overall efficiency of the market.
+2. **Fraud Prevention**: By knowing the characteristics of your clients, institutions can more effectively prevent fraud and misuse of services. For instance, high-value transactions, frequent cash withdrawals, or unusually large deposits require additional scrutiny.
 
-2. Investor Confidence: Insider trading erodes investor confidence in the securities market"
-Prompt 3,Top-K,150,7.536,19.9,4.04,"Unpublished price-sensitive information refers to any information that is not publicly available and could potentially affect the price or value of a company's shares, but has not yet been disclosed to the public. Under the Securities and Exchange Board of India (SEBI) regulations, it is prohibited for insiders who possess such information from trading in the stock market until they have either disclosed this information to the public or obtained permission from SEBI to trade.
+3. **Know Your Customer (KYC)**: Implementing KYC requirements ensures that all transactions with existing customers meet these standards, preventing unauthorized access and fraudulent activities.
 
-The importance of restricting trading by insiders with unpublished price-sensitive information lies in several key aspects:
+4. **Compliance with Regulations**: Many jurisdictions"
+Prompt 3,Greedy,200,9.49,21.07,5.64,"Unpublished price-sensitive information (USPI) is a critical component of SEBI’s insider trading regulations designed to protect the integrity of the securities markets by preventing insiders from using non-public material information to their advantage before it becomes public. This type of information includes financial data that could affect the value or price of a company's shares.
 
-1. Market Integrity: By preventing insiders from engaging in speculative trades based on undisclosed information, the regulator aims to ensure fair and orderly markets where all participants can make informed decisions without being influenced by potential conflicts of interest.
-2. Investor"
-Prompt 3,Top-P,150,7.52,19.95,4.04,"Unpublished price-sensitive information refers to any information that is not publicly available and could potentially affect the price or value of a company's shares, but has not yet been disclosed to the public.
+### Key Points About Unpublished Price-Sensitive Information:
 
-Under SEBI's insider trading regulatory framework, it is illegal to use or trade in securities based on this type of information before it becomes public. This includes both employees of listed companies (known as insiders) and individuals who have access to non-public information through their employment or other means.
+1. **Definition**: USPI refers to any information about a company's business operations, financial condition, or prospects that has not been made available to the general public but which would be likely to influence the price of its securities if disclosed.
+   
+2. **Purpose**: The primary purpose of restricting access to USPI is to prevent insider traders from exploiting this information to make trades at an unfair advantage over other investors who do not have access to this information.
 
-The importance of restricting trades while possessing such information lies in several key areas:
+3. **Regulatory Framework**: Under SEBI's guidelines, individuals and entities must refrain from engaging in transactions involving securities issued by companies where they hold undisclosed material"
+Prompt 3,Beam Search,200,9.772,20.47,5.68,"Under the Securities and Exchange Board of India (SEBI) regulatory framework, unpublished price-sensitive information refers to any information that is likely to have a significant impact on the price of a security and is not yet available to the public. This information includes, but is not limited to, financial statements, earnings reports, merger and acquisition announcements, and other material events that could affect the market value of a company's shares.
 
-1. Market Integrity: By prohibiting traders from using undisclosed information to make decisions about buying or selling securities, the regulator aims to maintain fair and orderly markets where all participants have equal opportunities to participate.
+Restrictions on trading while possessing such information are important for several reasons that contribute to the integrity of the securities market:
 
-2"
-Prompt 3,Temp 1 (0.2),150,7.473,20.07,4.04,"Unpublished price-sensitive information refers to any information that is not publicly available and could potentially affect the value or price of a security. Under SEBI's insider trading regulatory framework, it is prohibited for insiders (such as directors, senior executives, employees, etc.) to trade in securities based on this type of information before it becomes public.
+1. **Market Stability**: By prohibiting the trading of securities based on unpublished price-sensitive information, the market remains stable and predictable. This helps in maintaining investor confidence and ensures that market participants can make informed decisions.
 
-The reason why restrictions on trading while possessing such information are important for securities market integrity is because they help prevent insider traders from manipulating the market by using their privileged knowledge to buy or sell securities at an advantage over other investors. This can lead to unfair advantages for insiders and distortions in the prices of securities, which can harm the interests of ordinary shareholders and undermine the fairness and efficiency of the securities market.
+2. **Prevent Market Manipulation**: Unpublished price-sensitive information can be used to manipulate the market. By prohibiting trading during this period, SEBI aims to prevent such manipulative activities, ensuring that the market operates fairly and transparently.
 
-By prohibiting insiders"
-Prompt 3,Temp 2 (0.7),150,7.318,20.5,4.04,"Unpublished price-sensitive information refers to any information that is not publicly available and could potentially affect the price or value of a company's shares, but has not yet been disclosed to the public. Under the Securities and Exchange Board of India (SEBI) regulations, it is prohibited for insiders who possess such information from trading in the stock market until they have either disclosed this information to the public or obtained permission from SEBI to trade.
+3. **"
+Prompt 3,Top-K,200,9.633,20.76,5.65,"Under the Securities and Exchange Board of India (SEBI) regulations, ""unpublished price-sensitive information"" refers to any financial or economic data that is not yet publicly available but could significantly affect the prices of securities. This includes company-specific news, earnings reports, merger and acquisition activities, dividend announcements, and other events that may influence stock values.
 
-The importance of restricting trading by insiders with unpublished price-sensitive information lies in several key aspects:
+Restrictions on trading while possessing such information are crucial for maintaining market integrity and preventing conflicts of interest. Here’s why these restrictions are important:
 
-1. Market Integrity: By preventing insiders from engaging in speculative trades based on undisclosed information, the regulator aims to ensure fair and orderly markets where all participants can make informed decisions without being influenced by potential conflicts of interest.
-2. Investor"
-Prompt 3,Temp 3 (1.2),150,7.249,20.69,4.04,"Under SEBI’s insider trading regulation, unpublished price-sensitive information refers to any information that is likely to have a material impact on an issue in which it has been obtained and whose disclosure would affect the prices at which issues of shares in respect of that issue can be bought or sold by other persons who were not privy thereto.
+1. **Market Efficiency**: By prohibiting trades based on undisclosed material information, the securities markets remain efficient. Investors who have access to this information can make informed decisions about buying or selling stocks without being influenced by speculative trading activity driven by rumors or unconfirmed facts.
 
-Securities Exchange Board of India (SEBI) regulates insider trading and imposes restrictions on transactions by insiders in respect of certain types of securities issued by companies listed on its stock exchanges based on their possession of this kind of information. The purpose of these regulations is to ensure fair play among all participants in the securities market, protect investors from undue influence or manipulation of share prices through insider trading, and promote market transparency.
+2. **Preventing Manipulation**: Unpublished price-sensitive information can be used to manipulate the market if insiders trade using this knowledge. Preventing such manipulation ensures fair competition among all investors and maintains the integrity of the market pricing process.
 
-In order"
+3. **Maint"
+Prompt 3,Top-P,200,9.745,20.52,5.65,"Under the Securities and Exchange Board of India (SEBI) regulations, ""Unpublished Price Sensitive Information"" (UPSI) refers to any non-public material facts about an issuer or its financial condition that could affect the price of its shares before they are officially disclosed by the company. This type of information is considered valuable as it pertains to events or developments that would be highly influential to investors' decisions regarding the purchase or sale of the company's stock.
+
+### Importance of Restrictions on Trading While Possessing UPSI
+
+The restriction on trading while possessing UPSI serves several critical purposes related to securities market integrity:
+
+1. **Prevent Market Manipulation**: By prohibiting traders from engaging in trades based on unsolicited information, regulators aim to prevent manipulative practices where insiders use confidential information to influence stock prices. This helps maintain fair pricing and discourages unfair advantages.
+
+2. **Protect Investors**: By ensuring that only informed parties have access to this information, it reduces the risk of insider trading. Ins"
+Prompt 3,Temp 1 (0.2),200,10.718,18.66,5.65,"Under the Securities and Exchange Board of India (SEBI) regulations, ""unpublished price-sensitive information"" refers to any material information that is likely to have a significant impact on the price or value of an issue being traded. This includes financial statements, earnings reports, mergers and acquisitions, major restructuring plans, and other events that could affect the stock price.
+
+The importance of restricting trading while possessing this type of information lies in several key aspects:
+
+1. **Market Integrity**: By prohibiting traders from engaging in transactions based on undisclosed information, SEBI aims to prevent manipulation of the market by insiders who might use this knowledge to their advantage. This helps maintain fair and orderly markets where all participants have equal access to relevant information.
+
+2. **Protection of Investors**: The prohibition ensures that investors receive accurate information about potential changes in the company’s performance before making decisions regarding their investments. It protects them from adverse impacts due to insider trading activities.
+
+3. **Preventing Market Manipulation**: Insider trading can be used"
+Prompt 3,Temp 2 (0.7),200,10.663,18.76,5.65,"Under the Securities and Exchange Board of India (SEBI) regulations, ""unpublished price-sensitive information"" refers to any financial or economic data that is not yet publicly available but could significantly affect the prices of securities. This includes company-specific news, earnings reports, merger and acquisition activities, dividend announcements, and other events that may influence stock values.
+
+Restrictions on trading while possessing such information are crucial for maintaining market integrity and preventing conflicts of interest. Here’s why these restrictions are important:
+
+1. **Market Efficiency**: By prohibiting trades based on undisclosed material information, the securities markets remain efficient. Investors who have access to this information can make informed decisions about buying or selling stocks without being influenced by speculative trading activity driven by rumors or unconfirmed facts.
+
+2. **Preventing Manipulation**: Unpublished price-sensitive information can be used to manipulate the market if insiders trade using this knowledge. Such manipulations distort fair market conditions and create an unfair advantage over other investors.
+
+3. **Promoting Fair Play**:"
+Prompt 3,Temp 3 (1.2),200,10.015,19.97,5.65,"Under the Securities and Exchange Board of India (SEBI) regulatory framework governing insider trading, unpublished price-sensitive information is categorized as one of the prohibited forms of insider trading activities.
+
+**Unpublished Price-Sensitive Information:** This term encompasses all types of material, non-public information about an issuer or its affiliates that could affect the price of its shares. Such information includes, but is not limited to, financial results reports, earnings forecasts, major business transactions, changes in management, restructuring plans, litigation developments, environmental disclosures, and mergers and acquisitions related announcements.
+
+Restrictions on trading while having access to this type of information are crucial for maintaining market integrity for several reasons:
+
+1. **Market Integrity:** Insider trading involves individuals obtaining private information about the financial health and operational status of public companies and then purchasing their stock before it becomes available to the general public. If these traders can influence stock prices by selling short or buying up stocks ahead of information release dates, they disrupt normal pricing mechanisms, leading to inefficient markets"
