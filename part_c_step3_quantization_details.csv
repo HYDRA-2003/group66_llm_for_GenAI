@@ -5,11 +5,7 @@ bfloat16 (Part A baseline),P1,"The Basel III framework is an international set o
 
 1. **Capital Adequacy Ratio:**
    - **Tier 1 Capital:** This includes common equity, retained earnings, and certain other components like disclosed reserves. It must be at least 4.5% of risk-weighted assets.
-   - **Total Capital:** This encompasses Tier 1 Capital plus Additional Tier 1 Capital (such as perpetual preferred stock). It must be at least 6% of risk-weighted assets.
-   - **Leverage Ratio:** Banks must maintain a minimum leverage ratio of 3%. This measures how much capital is held relative to their total assets.
-
-2. **Leverage Ratio:**
-   - The leverage ratio",200,9.583,20.87,5.65
+   - **Total Capital:** This encompasses Tier 1 Capital plus Additional Tier 1 Capital (such as perpetual preferred stock). It must be at least 6% of",150,7.519,19.95,5.64
 bfloat16 (Part A baseline),P2,"Customer Due Diligence (CDD) plays a crucial role in anti-money laundering (AML) compliance by ensuring that financial institutions have a thorough understanding of their clients' identities and activities. This process helps to prevent money laundering, terrorist financing, and other illicit activities.
 
 **Identification and Verification:**
@@ -17,18 +13,14 @@ The primary purpose of CDD is to identify and verify the identity of individuals
 
 1. **Name:** The full legal name of the individual.
 2. **Address:** Details such as street address, city, state/province, country, postal code, and phone number.
-3. **Date of Birth:** To confirm the age and potentially determine if they are an adult.
-4. **Nationality:** To understand the client's place of residence and potential risk factors.
-5. **Employment Information:** If applicable, details about employment status, job title, company name, and contact",200,30.433,6.57,5.65
+3. **Date of Birth:** To confirm the age and",150,7.177,20.9,5.64
 bfloat16 (Part A baseline),P3,"Under the Securities and Exchange Board of India (SEBI) regulations, ""unpublished price-sensitive information"" refers to any material information that is likely to have a significant impact on the price or value of an issue being traded. This includes financial statements, earnings reports, mergers and acquisitions, major restructuring plans, and other events that could affect the stock price.
 
 The importance of restricting trading while possessing this type of information lies in several key aspects:
 
 1. **Market Integrity**: By prohibiting traders from engaging in transactions based on undisclosed information, SEBI aims to prevent manipulation of the market by insiders who might use this knowledge to their advantage. This helps maintain fair and orderly markets where all participants have equal access to relevant information.
 
-2. **Protection of Investors**: The prohibition ensures that investors receive accurate information about potential changes in the company’s performance before making decisions regarding their investments. It protects them from adverse impacts due to insider trading activities.
-
-3. **Preventing Market Manipulation**: Insider trading can be used",200,57.913,3.45,5.65
+2. **Protection of Investors",150,7.451,20.13,5.64
 bfloat16 (Part A baseline),P4,"The Reserve Bank of India's (RBI) Master Direction on Know Your Customer (KYC) 2025 introduces several changes to the existing KYC framework, including updates to customer due diligence (CDD). The differences in CDD requirements for low-risk, medium-risk, and high-risk customers during periodic KYC updatings are as follows:
 
 ### Low-Risk Customers:
@@ -36,23 +28,20 @@ bfloat16 (Part A baseline),P4,"The Reserve Bank of India's (RBI) Master Directio
 - **Documentation Update**: They may need to update their documentation if they have changed any information that could affect their risk classification.
 
 ### Medium-Risk Customers:
-- **Reassessments Every Three Years**: For medium-risk customers, the direction mandates that reassessments should be conducted every three years.
-- **Additional Documentation**: These customers might require additional or updated documents compared to low-risk customers, depending on the nature of their business activities and the extent of their exposure to money laundering",200,64.125,3.12,5.65
+- **Reassessments Every Three Years**: For medium-risk customers,",150,7.293,20.57,5.64
 bfloat16 (Part A baseline),P5,"Under the Financial Action Task Force (FATF) Recommendations, which are widely recognized as global standards for combating money laundering and terrorist financing, there are several key preventive measures that need to be implemented for Politically Exposed Persons (PEPs) and correspondent banking relationships:
 
 1. **Due Diligence on PEPs**: Banks must conduct thorough due diligence on individuals who may have significant influence over public officials or those involved in high-risk activities.
 
 2. **Enhanced Due Diligence for High-Risk Countries**: For countries identified by the FATF as having inadequate anti-money laundering and counter-terrorist financing (AML/CTF) regimes, banks should implement enhanced due diligence procedures.
 
-3. **Correspondent Banking Relationships**: When establishing correspondent banking relationships with financial institutions from jurisdictions where the bank has reason to believe that the institution is not effectively implementing adequate AML/CTF controls, it is advisable to limit these relationships to only those necessary for the provision of services.
-
-4.",200,59.702,3.35,5.65
+3. **Correspondent Banking Relationships**: When",150,7.465,20.09,5.64
 bfloat16 (Part A baseline),P6,"Under the Basel III framework, both the Liquidity Coverage Ratio (LCR) and the Net Stable Funding Ratio (NSFR) serve as critical measures to ensure that banks maintain sufficient liquidity to meet their funding needs during periods of stress or market disruption.
 
 ### Time Horizon:
 - **Liquidity Coverage Ratio (LCR):** The LCR is designed to provide a buffer against short-term liquidity shocks. It requires banks to hold liquid assets equivalent to at least 100% of their net stable funding ratio over a period of 30 days. This means that the LCR focuses on ensuring that banks have enough high-quality liquid assets available within a relatively short timeframe.
   
-- **Net Stable Funding Ratio (NSFR):** The NSFR aims to address longer-term funding risks by requiring banks to hold a minimum amount of stable funding sources over an extended period—typically one year. This ensures that banks can access stable funding for up to one year without needing to sell off illiquid assets",200,57.195,3.5,5.65
+- **Net Stable Funding Ratio (NSFR):** The NS",150,7.545,19.88,5.64
 bfloat16 (Part A baseline),P7,"The Securities and Exchange Board of India (SEBI) Listing Obligations and Disclosure Requirements (LODR) Regulations, 2015, provide detailed guidelines on the governance structure and responsibilities of listed companies. Key points regarding the board composition and independent directors include:
 
 ### Board Composition:
@@ -61,11 +50,7 @@ bfloat16 (Part A baseline),P7,"The Securities and Exchange Board of India (SEBI)
 
 ### Independent Director Requirements:
 - **Definition of Independence**: An independent director is someone who does not hold any other position with the company or its subsidiaries that would interfere with their ability to act independently.
-- **Qualifications**: The independence requirement can vary based on the nature of the business but generally includes having no material relationship with the company's management or employees.
-- **Selection Process**: Independent directors should be selected through an open process, ensuring transparency and fairness.
-
-### Additional Guidelines:
-- **Audit Committee**: There should be an Audit Committee",200,56.284,3.55,5.65
+- **Qualifications**: The independence requirement can vary based on the nature of the business",150,7.547,19.88,5.64
 bfloat16 (Part A baseline),P8,"The Reserve Bank of India's (RBI) Master Direction on Credit Card and Debit Card Issuance and Conduct (2025), also known as the ""Master Direction,"" outlines several key principles for credit card and debit card issuers to ensure fair practices and consumer protection. Here’s an overview of the customer consent, billing transparency, and grievance redressal safeguards that are part of this direction:
 
 ### Customer Consent
@@ -74,9 +59,7 @@ bfloat16 (Part A baseline),P8,"The Reserve Bank of India's (RBI) Master Directio
    
 2. **Opt-In Mechanism**: Customers should be able to opt-in voluntarily for any additional services offered by the issuer.
 
-3. **Consent Documentation**: There should be proper documentation of the customer's consent, including acknowledgment of receipt of information about the terms and conditions.
-
-4. **Age Appropriate Information**: For minors, issuers must provide age-appropriate information and obtain parental consent where necessary.",200,56.89,3.52,5.65
+3. **Consent Documentation",150,7.592,19.76,5.64
 bfloat16 (Part A baseline),P9,"Submitting a Suspicious Transaction Report (STR) is an essential part of maintaining robust Anti-Money Laundering (AML) and Counter-Terrorist Financing (CTF) compliance within financial institutions. Here’s a step-by-step outline of the obligations for a reporting entity:
 
 ### 1. **Identify Suspected Activity**
@@ -84,18 +67,12 @@ bfloat16 (Part A baseline),P9,"Submitting a Suspicious Transaction Report (STR) 
    - **Know Your Customer (KYC):** Maintain thorough records on customers to understand their background, activities, and relationships with other parties.
 
 ### 2. **Document and Analyze Data**
-   - **Collect Relevant Information:** Gather detailed information about suspicious transactions, including amounts involved, dates, locations, and identities of individuals involved.
-   - **Analyze Patterns:** Use analytical tools and techniques to identify trends, anomalies, or connections between different pieces of data that suggest criminal activity.
-
-### 3. **Determine Whether",200,56.662,3.53,5.65
+   - **Collect Relevant Information:** Gather detailed information about suspicious transactions, including amounts",150,7.573,19.81,5.64
 bfloat16 (Part A baseline),P10,"Basel III introduced two key buffers to enhance the resilience of banks: the Capital Conservation Buffer (CCB) and the Countercyclical Capital Buffer (CCyBC). These buffers serve different purposes and are activated under distinct circumstances.
 
 1. **Capital Conservation Buffer (CCB):**
    - **Purpose:** The CCB is designed to ensure that banks maintain a minimum level of capital against losses during periods of stress or crisis. It aims to protect depositors by requiring banks to hold additional capital above their risk-weighted assets.
-   - **Activation:** The CCB is automatically triggered when the bank's risk-weighted assets exceed 2.5% of its Tier 1 capital. This means that if a bank experiences significant economic downturns or other adverse events, it must increase its capital ratio to meet this requirement.
-   - **Duration:** Once activated, the CCB remains in place until the bank returns to normal operating conditions without experiencing another period of stress.
-
-2. **Counterc",200,60.139,3.33,5.64
+   - **Activation:** The CCB is automatically triggered when the bank's risk-weighted assets exceed 2.5% of its Tier 1 capital. This means that if a bank experiences significant economic downturns",150,7.305,20.53,5.64
 4-bit NF4 quantized,P1,"The Basel III framework is designed to enhance the safety and soundness of banks by increasing their capital buffers through stricter regulations on minimum capital ratios for Tier 1 (common equity) and Tier 2 (subordinated debt and perpetual debt) capital. It also introduces new requirements for operational stress testing and enhanced disclosure.
 
 Key Requirements:
@@ -103,69 +80,47 @@ Key Requirements:
 1. **Minimum Capital Ratios:**
    - The framework establishes higher minimum capital ratios for both Tier 1 and Tier 2 capital.
    - For common equity Tier 1 (CET1), the minimum requirement increases from 4% under Basel II to 6% under Basel III.
-   - For total capital (Tier 1 + Tier 2), the minimum requirement rises from 8% to 10%.
-
-2. **Liquidity Risk Management:**
-   - Banks must maintain sufficient liquidity to meet short-term funding needs during stressed conditions.
-   - This includes setting up a Liquidity Coverage Ratio (LCR) and a Net Stable Funding",200,70.195,2.85,3.84
+   - For total capital (Tier 1 + Tier 2), the minimum requirement rises from 8% to",150,9.307,16.12,3.84
 4-bit NF4 quantized,P2,"Customer Due Diligence (CDD) plays a crucial role in Anti-Money Laundering (AML) compliance by helping financial institutions identify and verify customers to prevent money laundering and terrorist financing activities. The primary goal of CDD is to gather sufficient information about an individual or entity to determine whether they are associated with any known or suspected criminal activity.
 
 Here’s how CDD contributes to AML compliance:
 
 1. **Identification**: CDD involves gathering detailed personal information such as name, address, date of birth, occupation, and identification documents like passports or driver's licenses. This helps in establishing the identity of individuals and entities.
 
-2. **Verification**: Once identified, verification processes ensure that the provided information matches what is on record. This includes checking for discrepancies between different pieces of information and cross-referencing against public records.
-
-3. **Monitoring Transactions**: After initial identification and verification, ongoing monitoring of transactions is essential. This involves tracking unusual patterns or transactions that might indicate suspicious behavior.
-
-The",200,63.508,3.15,3.84
+2. **Verification**: Once identified, verification processes ensure that the provided information matches what is on record. This includes",150,9.141,16.41,3.84
 4-bit NF4 quantized,P3,"Under the Securities and Exchange Board of India (SEBI) regulations, ""unpublished price-sensitive information"" refers to any material, non-public information that is likely to have a significant impact on the price or value of an issue. This includes financial statements, earnings reports, strategic plans, mergers and acquisitions, and other critical business developments.
 
 The importance of restricting trading when one possesses this type of information lies in several key aspects:
 
 1. **Market Integrity**: By preventing insiders from profiting from their knowledge, the regulation aims to maintain fair and transparent markets. It helps prevent manipulation and ensures that all participants can access the same information at the same time.
 
-2. **Protection of Investors**: Insider trading undermines investor confidence by allowing individuals who know more than others about company performance to take advantage of it. The restriction on trading prevents these advantages, thereby protecting investors' interests.
-
-3. **Regulatory Compliance**: SEBI enforces these rules to ensure that the securities market operates within legal boundaries. Violations",200,65.85,3.04,3.84
+2. **Protection of Investors**: Insider trading undermines investor confidence by allowing individuals who know more than",150,8.934,16.79,3.84
 4-bit NF4 quantized,P4,"The Reserve Bank of India's (RBI) Master Direction on Know Your Customer (KYC) has been updated to align with evolving customer risk profiles. The direction aims to enhance transparency and accountability in financial transactions by requiring banks to perform enhanced due diligence for higher-risk customers. Here’s an overview of how these requirements might differ between low-risk, medium-risk, and high-risk customers during periodic KYC updates:
 
 ### Low-Risk Customers:
 - **Customer Due Diligence (CDD):** For low-risk customers, the CDD process is typically more streamlined. Banks may focus on verifying basic identity information such as name, address, date of birth, and occupation.
-- **Periodic Updates:** These customers would likely have their KYC documents reviewed annually or biannually, depending on the bank's policy. The review will primarily focus on confirming that no significant changes have occurred since the last update.
-
-### Medium-Risk Customers:
-- **Customer Due Diligence (CDD):**",200,66.905,2.99,3.85
+- **Periodic Updates:** These customers would likely have their KYC documents",150,9.48,15.82,3.84
 4-bit NF4 quantized,P5,"The Financial Action Task Force (FATF), an international body that sets global standards to combat money laundering, terrorist financing, and other related threats, has developed recommendations designed to prevent financial institutions from engaging with Politically Exposed Persons (PEPs). These recommendations include several critical preventive measures aimed at safeguarding against potential risks associated with PEPs:
 
 1. **Know Your Customer (KYC)**: Implement robust customer identification procedures to verify the identity of individuals who establish or maintain a business relationship with a financial institution.
 
 2. **Enhanced Due Diligence**: Conduct thorough due diligence on PEPs before establishing any type of business relationship, including correspondent banking arrangements.
 
-3. **Risk-Based Approach**: Apply a risk-based approach to assess the level of risk posed by each individual or entity involved in a transaction or relationship.
-
-4. **Prohibition of Transactions with High-Risk Individuals**: Prohibit transactions involving high-risk individuals as defined by FATF guidelines.
-
-5. **Strict Monitoring and Reporting",200,70.33,2.84,3.84
+3. **Risk-Based Approach**: Apply a risk-based approach to assess the",150,9.232,16.25,3.84
 4-bit NF4 quantized,P6,"Under the Basel III framework, both the Liquidity Coverage Ratio (LCR) and the Net Stable Funding Ratio (NSFR) are designed to enhance financial stability by ensuring that banks have sufficient liquid assets to meet their liquidity needs during stress periods.
 
 **Liquidity Coverage Ratio (LCR):**
 - **Time Horizon:** The LCR is typically assessed over a 30-day period.
 - **Objective:** The primary goal of the LCR is to ensure that commercial banks maintain an adequate level of liquid assets relative to their expected future liabilities. It aims to provide a buffer against unexpected cash outflows or other sources of funding shortfalls.
   
-The LCR measures the ratio of a bank's high-quality liquid assets (HQLA) to its projected net cash outflow for the next 30 days. This ensures that banks can meet their liquidity obligations without needing to sell off more liquid assets than necessary.
-
-**Net Stable Funding Ratio (NSFR):**
-- **Time Horizon:** Similar",200,67.258,2.97,3.84
+The LCR measures the ratio of a bank's high-quality liquid assets (HQLA) to",150,9.829,15.26,3.84
 4-bit NF4 quantized,P7,"The Securities and Exchange Board of India (SEBI) has implemented several regulations to ensure transparency, accountability, and fairness in the capital markets through its Lodha Committee Report on Listing Obligations and Disclosure Requirements (LODOR). The SEBI LODR Regulations, 2015, set forth specific requirements for listed entities regarding their governance structure and disclosure practices.
 
 Key components include:
 
 1. **Board Composition**: Listed entities must have at least one Independent Director (ID), who is not an employee or related party of the company. This ID should be appointed by the Board of Directors based on criteria that do not favor any particular stakeholder group.
 
-2. **Independent Director Qualifications**: The ID must meet certain qualifications such as having relevant experience in financial services, accounting, law, or other fields pertinent to the business activities of the entity. They also need to possess integrity and independence from management and stakeholders.
-
-3. **Role and Responsibilities**: The ID's role includes providing advice on corporate governance",200,60.507,3.31,3.84
+2. **Independent Director Qualifications**: The ID must meet certain qualifications such as having relevant experience",150,9.019,16.63,3.84
 4-bit NF4 quantized,P8,"The Reserve Bank of India's (RBI) Master Direction on Credit Card and Debit Card Issuance and Conduct (2025) aims to enhance consumer protection by ensuring fair practices and transparent dealings. Here’s an overview of the key elements that apply regarding customer consent, billing transparency, and grievance redressal:
 
 ### Customer Consent
@@ -174,51 +129,40 @@ Key components include:
    
 2. **Clear Communication**: Banks should provide clear information about the benefits and risks associated with credit cards before obtaining consent.
 
-3. **Transparency**: There is a requirement for transparency in the marketing materials used to promote credit cards. These materials should clearly disclose the terms and conditions, including interest rates, fees, and charges.
-
-4. **Choice**: Consumers should be able to choose between different types of credit products (e.g., personal loans,",200,38.156,5.24,3.84
+3. **Transparency**: There is a requirement for transparency in the marketing",150,8.801,17.04,3.84
 4-bit NF4 quantized,P9,"When a reporting entity is required to submit a Suspicious Transaction Report (STR) under Anti-Money Laundering (AML)/Countering Financing of Terrorism (CFT) regulations, it must follow these steps:
 
 1. **Identify Suspected Activity**: The first step involves recognizing that an STR should be submitted if suspicious activity or transactions are detected. This could include unusual patterns of financial dealings, high-value transactions, or transactions involving individuals or entities with no apparent legitimate purpose.
 
 2. **Document Information**: Collect all relevant information about the transaction(s). This includes details such as the date, amount, parties involved, location, and any other pertinent facts. Ensure that this information is accurate and complete.
 
-3. **Review Compliance Standards**: Review your institution's internal policies and procedures regarding STR submission. Understand what constitutes a ""suspicious"" transaction according to your organization’s guidelines.
-
-4. **Prepare the STR**: Prepare the Suspicious Transaction Report (STR). This typically includes filling out the report",200,12.704,15.74,3.84
+3. **Review Compliance Standards**: Review your",150,9.045,16.58,3.84
 4-bit NF4 quantized,P10,"The Basel III framework introduces two important concepts: the Capital Conservation Buffer (CCB) and the Countercyclical Capital Buffer (CCCB). These buffers aim to enhance financial stability by providing additional protection against systemic risk.
 
 1. **Capital Conservation Buffer (CCB):**
    - **Purpose:** The CCB is designed to ensure that banks maintain sufficient capital levels during normal times to absorb losses without needing to raise additional equity or debt.
-   - **Activation:** It is activated when banks' CET1 (Common Equity Tier 1) ratio falls below a certain threshold set by regulators. This threshold varies across countries but generally ranges between 7% and 8%. Once this threshold is reached, banks must either increase their CET1 ratio through raising additional capital or reduce their exposure to credit risks.
-   - **Impact on Banks:** Activating the CCB can lead to higher costs for banks as they may need to issue new shares or borrow at higher interest rates to meet the required capital level.",200,12.717,15.73,3.84
+   - **Activation:** It is activated when banks' CET1 (Common Equity Tier 1) ratio falls below a certain threshold set by regulators. This threshold varies across countries but generally ranges between 7% and 8%. Once this threshold is reached, banks must either increase their CET1 ratio through raising",150,9.414,15.93,3.84
 4-bit + Speculative Decoding (Step 2),P1,"The Basel III framework is designed to enhance the safety and soundness of banks by improving their capital adequacy ratios, reducing credit risks through enhanced collateral standards, and increasing transparency regarding bank activities. It also aims to reduce systemic risk by requiring banks to hold more capital against their assets.
 
 Key Requirements:
 
 1. **Capital Adequacy Ratio**: Banks must maintain a minimum Tier 1 (core) capital ratio of at least 4% and a total capital ratio of at least 6%. This ensures that banks have enough capital to absorb losses without needing to raise additional equity or debt financing.
 
-2. **Leverage Ratio**: The Leverage Ratio measures how much capital a bank has relative to its total assets. It should be maintained above 3%, which helps prevent banks from becoming overly leveraged and potentially leading to financial instability if they face significant asset write-downs.
-
-3. **Risk Weighted Assets**: Banks need to adjust the value of their assets based on the level of risk associated with",200,27.067,7.39,4.81
+2. **Leverage Ratio**: The Leverage Ratio measures how much capital a bank has relative to its total assets. It should be maintained above 3",150,15.948,9.41,4.81
 4-bit + Speculative Decoding (Step 2),P2,"Customer Due Diligence (CDD) plays a crucial role in Anti-Money Laundering (AML) compliance by helping financial institutions identify and verify the identities of their clients to prevent money laundering and terrorist financing activities. The primary goal of CDD is to ensure that financial institutions have sufficient information about their clients to detect any unusual or suspicious activity.
 
 Here's how CDD contributes to AML compliance:
 
 1. **Identification**: CDD involves gathering detailed information on each client, including their name, address, date of birth, occupation, and purpose of the transaction. This helps in understanding the nature and intent behind the transaction.
 
-2. **Verification**: Once identified, the information gathered through CDD must be verified against official records such as government databases, tax records, and other relevant sources. Verification ensures that the information provided by the client is accurate and up-to-date.
-
-3. **Monitoring Transactions**: After identification and verification, ongoing monitoring of transactions is essential. Financial institutions should closely monitor high",200,16.729,11.96,4.83
+2. **Verification**: Once identified, the information gathered through CDD must be verified against official records such as government",150,13.395,11.2,4.82
 4-bit + Speculative Decoding (Step 2),P3,"Under the Securities and Exchange Board of India (SEBI) regulations, ""unpublished price-sensitive information"" refers to any material, non-public information that is likely to have a significant impact on the price or value of an issue. This includes financial data, company news, and other types of information that could influence investors' decisions.
 
 The importance of restricting trading when one possesses this type of information lies in several key aspects:
 
 1. **Market Integrity**: By prohibiting the use of such information before it becomes public, the securities market aims to maintain its integrity and fairness. It prevents manipulation by insiders who might try to take advantage of their knowledge about upcoming events.
 
-2. **Protection Against Fraud**: Insider trading can be used as a tool for fraud. By not allowing traders with inside information to trade during certain periods, the regulator seeks to prevent these fraudulent activities.
-
-3. **Preventing Market Manipulation**: Information that affects the market but remains undisclosed until after the fact can lead to speculative behavior among investors.",200,19.55,10.23,4.81
+2. **Protection Against Fraud**: Insider trading can be used as a tool for fraud. By",150,15.319,9.79,4.81
 4-bit + Speculative Decoding (Step 2),P4,"The Reserve Bank of India's (RBI) Master Direction on Know Your Customer (KYC) has been revised to align with evolving regulatory standards and customer risk profiles. The direction aims to enhance transparency and accountability in financial transactions by requiring banks to perform due diligence on their customers more rigorously based on their perceived risk profile.
 
 ### Low-Risk Customers:
@@ -227,57 +171,40 @@ The importance of restricting trading when one possesses this type of informatio
   - This includes ongoing monitoring of account activity, but no new or enhanced due diligence measures are typically required unless there are specific concerns about money laundering or terrorist financing.
   
 - **Periodic KYC Updation:**
-  - Periodic updates for low-risk customers would be minimal, focusing on re-evaluating the need for ongoing monitoring rather than conducting comprehensive due diligence.
-
-### Medium-Risk Customers:
-- **Customer Due Diligence Requirements:**
-  - For medium-risk customers,",200,14.727,13.58,4.81
+  - Periodic",150,12.028,12.47,4.81
 4-bit + Speculative Decoding (Step 2),P5,"The Financial Action Task Force (FATF), an international organization that sets global standards to combat money laundering, terrorist financing, and other related threats, has developed recommendations aimed at preventing financial institutions from engaging with Politically Exposed Persons (PEPs). These recommendations include several key preventive measures designed to protect against illicit activities and ensure transparency and integrity in financial transactions.
 
 1. **Know Your Customer (KYC)**: This is fundamental to understanding the identity of individuals or entities seeking to open accounts. It involves collecting information on PEPs and their associates, including their names, addresses, occupation, nationality, date of birth, and any relevant identification documents.
 
-2. **Enhanced Due Diligence (EDD)**: Beyond basic KYC requirements, EDD includes more extensive scrutiny of potential clients' backgrounds, assets, and transactions. This can involve requesting additional documentation, conducting interviews, and reviewing transaction histories.
-
-3. **Risk-Based Approach**: Implementing a risk-based approach means tailoring due",200,14.734,13.57,4.79
+2. **Enhanced Due Diligence (EDD)**: Beyond basic KYC requirements",150,11.43,13.12,4.79
 4-bit + Speculative Decoding (Step 2),P6,"Under the Basel III framework, both the Liquidity Coverage Ratio (LCR) and the Net Stable Funding Ratio (NSFR) are designed to enhance the resilience of banks' liquidity positions during stress periods. However, they differ in their time horizons and objectives.
 
 **Liquidity Coverage Ratio (LCR):**
 - **Time Horizon:** The LCR is typically assessed on a quarterly basis.
-- **Objective:** The primary goal of the LCR is to ensure that commercial banks have sufficient liquid assets to meet their short-term funding needs for at least 30 days. This ratio aims to protect against liquidity risks by ensuring that banks maintain an adequate level of high-quality liquid assets relative to their expected future liabilities over the next 30 days.
-  
-**Net Stable Funding Ratio (NSFR):**
-- **Time Horizon:** The NSFR is also assessed on a quarterly basis.
-- **Objective:** The main aim of the NSFR is to assess whether banks can continue to fund their operations",200,14.619,13.68,4.83
+- **Objective:** The primary goal of the LCR is to ensure that commercial banks have sufficient liquid assets to meet their short-term funding needs for at least 30 days. This ratio aims to protect against liquidity risks by ensuring that banks maintain an adequate level of high-quality liquid assets relative to their expected future liabilities over the next 30 days",150,12.06,12.44,4.83
 4-bit + Speculative Decoding (Step 2),P7,"The Securities and Exchange Board of India (SEBI) has implemented the Lodha Committee's recommendations to enhance corporate governance standards through its Listing Obligations and Disclosure Requirements (LODR) Regulations, 2015. The regulations aim to improve transparency, accountability, and investor protection by enhancing the governance structure of listed companies.
 
 ### Key Board Composition:
 
 1. **Board of Directors**: The company must have at least one independent director on the board. This is a fundamental requirement under the LODR Regulations.
    
-2. **Independent Director**: An independent director is someone who does not hold any position or shareholding with the company but can be related to it through family ties or other business interests. They should not be part of the management team and should not receive remuneration from the company.
-
-3. **Minimum Number of Independent Directors**: At least two-thirds of the directors on the board must be independent.
-
-4. **Non-Management Representation**: All members of the board, including non-independent",200,15.819,12.64,4.82
+2. **Independent Director**: An independent director is someone who does not hold any position or shareholding with the company but can be related to it through family ties or other business interests. They should not be part of the management team and",150,13.409,11.19,4.82
 4-bit + Speculative Decoding (Step 2),P8,"Under the RBI's Master Direction on Credit Card and Debit Card Issuance and Conduct (2025), several key principles and requirements have been established to ensure fair practices and consumer protection. These include:
 
 1. **Customer Consent**: The direction emphasizes that all credit card applications must be made through an online application process with clear information about the terms of use, including charges for late payments or defaulting on the account. This ensures that customers understand their obligations before they agree to any transaction.
 
 2. **Billing Transparency**: Customers should receive detailed statements from their banks at least once every month, showing all transactions, fees, interest rates, and minimum payment amounts. This helps them manage their finances effectively and avoid surprises when making purchases.
 
-3. **Grievance Redressal Safeguards**: The direction mandates that there is a mechanism for resolving disputes between consumers and financial institutions regarding issues such as incorrect charges, missed payments, or fraudulent activities. Consumers should be able to file complaints easily",200,15.144,13.21,4.84
+3.",150,12.78,11.74,4.84
 4-bit + Speculative Decoding (Step 2),P9,"When a reporting entity is required to submit a Suspicious Transaction Report (STR), it must follow specific steps to ensure compliance with AML/CFT regulations. Here’s a step-by-step outline:
 
 1. **Identify Suspected Activity**: The first step involves recognizing that an STR should be submitted if suspicious activity is observed or suspected. This could include unusual transactions, large-scale transfers, or patterns of behavior that raise red flags.
 
 2. **Document Observations**: Keep detailed records of all observations made during the course of business. These documents will serve as evidence for the report submission process.
 
-3. **Review Compliance Guidelines**: Review the relevant AML/CFT guidelines provided by your jurisdiction's financial intelligence unit (FIU). Understand what constitutes a suspicious transaction and how to document it.
-
-4. **Prepare the STR**: Prepare the Suspicious Transaction Report according to the FIU’s requirements. Ensure that the report includes all necessary information such as date, time, location, parties involved, amount, nature",200,16.211,12.34,4.82
+3. **Review Compliance Guidelines**: Review the relevant AML/CFT guidelines provided by your jurisdiction's financial intelligence unit (FIU). Understand what constitutes a suspicious",150,14.134,10.61,4.82
 4-bit + Speculative Decoding (Step 2),P10,"The Basel III framework introduces two important buffers to enhance the resilience of banks: the Capital Conservation Buffer (CCB) and the Countercyclical Capital Buffer (CCCB). These buffers serve different purposes and are activated under distinct conditions.
 
 1. **Capital Conservation Buffer (CCB):**
    - **Purpose:** The CCB is designed to ensure that banks maintain sufficient capital levels during normal times. It aims to protect against losses when market stress or economic downturns occur.
-   - **Activation:** The CCB is activated when the risk-weighted assets (RWA) exceed 2.5% of risk-free interest rates for long-term debt. This means it becomes effective when banks' RWA reach this threshold, indicating they have insufficient capital to cover potential losses due to adverse market conditions.
-   - **Impact:** When the CCB is activated, banks must increase their Tier 1 capital ratio by at least 0.62 percentage points above the minimum required level set by Basel III",200,14.948,13.38,4.83
+   - **Activation:** The CCB is activated when the risk-weighted assets (RWA) exceed 2.5% of risk-free interest rates for long-term debt. This means it becomes effective when banks' RWA reach this threshold, indicating they have insufficient capital",150,12.634,11.87,4.82

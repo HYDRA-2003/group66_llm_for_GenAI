@@ -1,30 +1,24 @@
 Prompt_ID,Prompt,Time_s,Throughput_tok_s,Peak_VRAM_GB,Baseline_Output
-Prompt 1,"Explain the purpose of the Basel III framework. Discuss its key requirements relating to capital adequacy, leverage ratio, and liquidity risk management. Provide a structured answer.",9.288,21.53,2.9,"The Basel III framework is a set of international standards for bank regulation and supervision that was introduced by the Basel Committee on Banking Supervision (BCBS) in 2010 as part of efforts to enhance global financial stability. The primary goal of Basel III is to strengthen banks' resilience against risks such as credit, market, operational, and liquidity risks.
+Prompt 1,"Explain the purpose of the Basel III framework. Discuss its key requirements relating to capital adequacy, leverage ratio, and liquidity risk management. Provide a structured answer.",7.483,20.05,2.9,"The Basel III framework is a set of international standards for bank regulation and supervision that was introduced by the Basel Committee on Banking Supervision (BCBS) in 2010 as part of efforts to enhance global financial stability. The primary goal of Basel III is to strengthen banks' resilience against risks such as credit, market, operational, and liquidity risks.
 
 ### Key Requirements:
 
 #### Capital Adequacy:
 Basel III introduces three new minimum capital ratios: Common Equity Tier 1 (CET1), Additional Tier 1 (AT1), and Total Risk-Weighted Assets (RWA). These ratios aim to ensure that banks have sufficient capital buffers to absorb losses during periods of stress or crisis.
 
-1. **Common Equity Tier 1 (CET1):** This includes common equity, retained earnings, and certain other sources of long-term funding.
-   - **Minimum Requirement:** 4.5% of RWA.
-   
-2. **Additional Tier 1 (AT1):"
-Prompt 2,What is the role of customer due diligence (CDD) in anti-money laundering compliance? Explain the importance of identifying and verifying customers and monitoring their transactions.,9.741,20.53,2.9,"Customer Due Diligence (CDD) plays a crucial role in anti-money laundering (AML) compliance by helping financial institutions to identify, verify, and monitor potential risks associated with their clients. The primary goal of CDD is to ensure that financial institutions have sufficient information about their customers to detect and prevent money laundering and terrorist financing activities.
+1. **Common Equity Tier 1"
+Prompt 2,What is the role of customer due diligence (CDD) in anti-money laundering compliance? Explain the importance of identifying and verifying customers and monitoring their transactions.,7.683,19.52,2.9,"Customer Due Diligence (CDD) plays a crucial role in anti-money laundering (AML) compliance by helping financial institutions to identify, verify, and monitor potential risks associated with their clients. The primary goal of CDD is to ensure that financial institutions have sufficient information about their customers to detect and prevent money laundering and terrorist financing activities.
 
 **Identification and Verification:**
 1. **Identification:** This involves gathering all necessary personal identification documents from customers to confirm their identity.
 2. **Verification:** Beyond just confirming identity, verification ensures that the provided information is accurate and up-to-date. It may involve additional steps such as checking against public records or conducting background checks.
 
 **Importance of Monitoring Transactions:**
-1. **Risk Assessment:** Regularly monitoring transactions helps financial institutions assess the risk level associated with each client based on their activity patterns, geographical location, and other factors.
-2. **Suspicious Activity Reporting:** By continuously monitoring transactions, financial institutions can quickly identify unusual or suspicious behavior indicative of money"
-Prompt 3,Explain the concept of unpublished price sensitive information under SEBI's insider trading regulatory framework. Why are restrictions on trading while possessing such information important for securities market integrity?,10.476,19.09,2.9,"Unpublished price-sensitive information (USPI) is a critical component of SEBI’s insider trading regulations designed to protect the integrity of the securities markets by preventing insiders from using non-public material information to their advantage before it becomes public. This type of information includes financial data that could affect the value or price of a company's shares.
+1. **Risk Assessment:** Regularly monitoring"
+Prompt 3,Explain the concept of unpublished price sensitive information under SEBI's insider trading regulatory framework. Why are restrictions on trading while possessing such information important for securities market integrity?,7.272,20.63,2.9,"Unpublished price-sensitive information (USPI) is a critical component of SEBI’s insider trading regulations designed to protect the integrity of the securities markets by preventing insiders from using non-public material information to their advantage before it becomes public. This type of information includes financial data that could affect the value or price of a company's shares.
 
 ### Key Points About Unpublished Price-Sensitive Information:
 
 1. **Definition**: USPI refers to any information about a company's business operations, financial condition, or prospects that has not been made available to the general public but which would be likely to influence the price of its securities if disclosed.
    
-2. **Purpose**: The primary purpose of restricting access to USPI is to prevent insider traders from exploiting this information to make trades at an unfair advantage over other investors who do not have access to this information.
-
-3. **Regulatory Framework**: Under SEBI's guidelines, individuals and entities must refrain from engaging in transactions involving securities issued by companies where they hold undisclosed material"
+2. **Purpose**: The primary purpose of restricting access to USPI is to prevent insider traders from exploiting this information to"

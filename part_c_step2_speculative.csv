@@ -1,26 +1,22 @@
 Prompt_ID,Baseline_Time_s,Speculative_Time_s,Baseline_tok_s,Speculative_tok_s,Speedup_x,Peak_VRAM_GB,Exact_Match_vs_Greedy,Speculative_Output
-Prompt 1,10.04,14.059,19.92,14.23,0.71,6.65,False,"The Basel III framework is a set of international standards for bank regulation and supervision that was introduced by the Basel Committee on Banking Supervision (BCBS) in 2010 as part of efforts to enhance global financial stability. The primary goal of Basel III is to strengthen banks' resilience against risks such as credit, market, operational, and liquidity risks.
+Prompt 1,7.374,22.364,20.34,6.71,0.33,6.62,True,"The Basel III framework is a set of international standards for bank regulation and supervision that was introduced by the Basel Committee on Banking Supervision (BCBS) in 2010 as part of efforts to enhance global financial stability. The primary goal of Basel III is to strengthen banks' resilience against risks such as credit, market, operational, and liquidity risks.
 
 ### Key Requirements:
 
 #### Capital Adequacy:
 Basel III introduces three new minimum capital ratios: Common Equity Tier 1 (CET1), Additional Tier 1 (AT1), and Total Risk-Weighted Assets (RWA). These ratios aim to ensure that banks have sufficient capital buffers to absorb losses during periods of stress or crisis.
 
-1. **Common Equity Tier 1 (CET1):** This includes common equity shares and retained earnings. It must be at least 4.5% of RWA.
-2. **Additional Tier 1 (AT1):** This includes preferred shares with certain characteristics. It"
-Prompt 2,9.539,13.872,20.97,14.42,0.69,6.61,False,"Customer Due Diligence (CDD) plays a crucial role in anti-money laundering (AML) compliance by helping financial institutions to identify, verify, and monitor potential risks associated with their clients. The primary goal of CDD is to ensure that financial institutions have sufficient information about their customers to detect and prevent money laundering and terrorist financing activities.
+1. **Common Equity Tier 1"
+Prompt 2,7.403,28.679,20.26,5.23,0.26,6.61,False,"Customer Due Diligence (CDD) plays a crucial role in anti-money laundering (AML) compliance by helping financial institutions to identify, verify, and monitor potential risks associated with their clients. The primary goal of CDD is to ensure that financial institutions have sufficient information about their customers to detect and prevent money laundering and terrorist financing activities.
 
 **Identification and Verification:**
 The identification process involves gathering detailed personal information from customers, including but not limited to name, address, date of birth, occupation, nationality, and contact details. This helps in building an accurate profile of each client, which can be used for ongoing verification over time. Verification ensures that the provided information matches what was initially reported and confirms the identity of the individual or entity.
 
-**Importance of Monitoring Transactions:**
-Monitoring transactions is essential because it allows financial institutions to track changes in customer behavior and activity patterns. By continuously observing how a customer's accounts interact with other parties, institutions can detect unusual or suspicious activities that might indicate money laundering"
-Prompt 3,9.49,26.375,21.07,7.58,0.36,6.65,False,"Unpublished price-sensitive information (USPI) is a critical component of SEBI’s insider trading regulations designed to protect the integrity of the securities markets by preventing insiders from using non-public material information to their advantage before it becomes public. This type of information includes financial data that could affect stock prices or other market conditions.
+**Import"
+Prompt 3,7.666,23.545,19.57,6.37,0.33,6.65,False,"Unpublished price-sensitive information (USPI) is a critical component of SEBI’s insider trading regulations designed to protect the integrity of the securities markets by preventing insiders from using non-public material information to their advantage before it becomes public. This type of information includes financial data that could affect stock prices or other market conditions.
 
 ### Key Points About Unpublished Price-Sensitive Information:
 
 1. **Definition**: USPI refers to any information about an issuer's business operations, financial condition, or prospects that has not been made available to the general public through official channels like press releases, earnings reports, or annual/quarterly statements.
    
-2. **Purpose**: The primary purpose of restricting access to USPI is to prevent insider traders from exploiting this information to make trades at favorable times. It aims to ensure fair pricing and maintain transparency in the market.
-
-3. **Regulatory Framework**: Under SEBI’s guidelines, individuals who possess USPI must refrain from engaging in transactions involving the shares of the company where the"
+2. **Purpose**: The primary purpose of restricting access to USPI is to prevent insider traders from exploiting this information to make"
